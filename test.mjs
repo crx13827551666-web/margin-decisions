@@ -1,0 +1,229 @@
+import { test } from 'node:test'
+import { strict as assert } from 'node:assert'
+import { spawn } from 'node:child_process'
+import { once } from 'node:events'
+import { mkdtemp,rm,writeFile } from 'node:fs/promises'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { createInterface } from 'node:readline'
+import { createServer } from 'node:http'
+import { createHash } from 'node:crypto'
+import { meko } from './meko.mjs'
+
+const root=fileURLToPath(new URL('./',import.meta.url))
+const environment={PATH:process.env.PATH,PORT:'0'}
+async function stop(child) {
+  if (child?.exitCode===null && child?.signalCode===null) { child.kill(); await once(child,'exit') }
+}
+
+async function service(t,legacy) {
+  const dir=await mkdtemp(join(tmpdir(),'margin-'))
+  let child,base
+  t.after(async()=>{await stop(child);await rm(dir,{recursive:true,force:true})})
+  if (legacy) await writeFile(join(dir,'memory.json'),JSON.stringify(legacy))
+  async function start() {
+    child=spawn(process.execPath,['server.mjs'],{cwd:root,env:{...environment,DATA_DIR:dir},stdio:['ignore','pipe','inherit']})
+    const lines=createInterface({input:child.stdout})
+    base=(await Promise.race([once(lines,'line'),once(child,'exit').then(()=>[''])]))[0]
+    assert.match(base,/^http:\/\/127\.0\.0\.1:\d+$/)
+  }
+  async function post(action,data={},status=200) {
+    const res=await fetch(base+'/'+action,{method:'POST',headers:{'Content-Type':'application/json',origin:base},body:JSON.stringify(data)})
+    const output=await res.json()
+    assert.equal(res.status,status,JSON.stringify(output))
+    return output
+  }
+  await start()
+  return {post,base,restart:async()=>{await stop(child);await start()}}
+}
+const source={title:'Operations interview',quote:'Launch in Harbor, Linden and Orchard.',scope:['Harbor','Linden','Orchard'],kind:'source'}
+const first={...source,version:0,question:'Where should we pilot?'}
+test('real entries survive restart, replay a correction and resolve an independent conflict',async t=>{
+  const {base,post,restart}=await service(t)
+  assert.match(await (await fetch(base)).text(),/Margin/)
+  assert.equal((await (await fetch(base+'/history')).json()).version,0)
+  const a=await post('record',first)
+  const caseId=a.caseId
+  assert.equal(a.status,'ready')
+  const b=await post('record',{caseId,version:1,kind:'correction',target:a.current[0],title:'Correction',quote:'Keep the two smaller sites.',scope:['Harbor','Linden']})
+  await restart()
+  const revised=await post('plan',{caseId})
+  assert.notEqual(b.session,revised.session)
+  assert.deepEqual(revised.scope,['Harbor','Linden'])
+  assert.equal(revised.records[0].quote,source.quote)
+  assert.deepEqual((await post('plan',{caseId,version:1})).scope,source.scope)
+  const c=await post('record',{caseId,version:2,kind:'source',title:'Regional brief',quote:'Only Orchard.',scope:['Orchard']})
+  assert.deepEqual(c.scope,[])
+  assert.equal(c.status,'blocked')
+  assert.deepEqual(c.trace.at(-1).active,[b.current[0],c.records[2].id])
+  const d=await post('record',{caseId,version:3,kind:'ruling',title:'Owner',quote:'Orchard has the only permit.',scope:['Orchard']})
+  assert.deepEqual(d.scope,['Orchard'])
+  assert.deepEqual(d.records[3].replaces,c.current)
+  assert.equal(d.trace[3].actor,'project owner')
+  assert.equal(d.trace[1].tool,'local.append')
+  assert.equal(d.trace.at(-2).tool,'local.read')
+  assert.equal((await post('plan',{caseId,version:3})).status,'blocked')
+  const e=await post('record',{caseId,version:4,...source,scope:['orchard']})
+  assert.equal(e.status,'ready')
+  assert.equal(e.current.length,2)
+})
+test('independent scopes match as sets, stale writes and cross-decision edits are rejected',async t=>{
+  const {post,base}=await service(t)
+  const a=await post('record',first)
+  const other=await post('record',{...first,question:'谁将参与复审？',scope:['宁波','苏州'],quote:'小组复审',title:'调研'})
+  assert.equal(other.cases.length,2)
+  const draft={...source,caseId:a.caseId,version:1,scope:['Orchard','Harbor','LINDEN']}
+  await post('record',{...draft,kind:'correction',target:other.current[0]},400)
+  await post('record',{...draft,kind:'ruling'},400)
+  const submit=()=>fetch(base+'/record',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(draft)})
+  const results=await Promise.all([submit(),submit()])
+  assert.deepEqual(results.map(r=>r.status).sort(),[200,409])
+  await post('record',draft,409)
+  const agreed=await post('plan',{caseId:a.caseId})
+  assert.equal(agreed.status,'ready')
+  assert.equal(agreed.current.length,2)
+  assert.equal(agreed.version,2)
+  assert.equal((await post('plan',{caseId:other.caseId})).version,1)
+  await post('plan',{caseId:a.caseId,version:3},400)
+  await post('plan',{caseId:'missing'},404)
+  await post('archive',{caseId:a.caseId,version:2},400)
+})
+test('rejects incomplete entries, duplicate names, forged identities and cross-origin writes',async t=>{
+  const {post,base}=await service(t)
+  for (const bad of [{},{...first,quote:' '},{...first,scope:[]},{...first,scope:['Oak','oak']},{...first,id:'A'},null]) await post('record',bad,400)
+  const denied=await fetch(base+'/record',{method:'POST',headers:{origin:'https://other.invalid','Content-Type':'application/json'},body:JSON.stringify(first)})
+  assert.equal(denied.status,403)
+  assert.equal((await post('plan')).status,'empty')
+})
+test('a saved v1 correction remains readable after appending a new source and restarting',async t=>{
+  const {post,restart}=await service(t,[
+    {id:'A',at:new Date().toISOString(),quote:'We need nightly exports for all eight stores.'},
+    {id:'B',at:new Date().toISOString(),quote:'Correction to the interview. Start nightly exports at Harbor and Linden only.'}
+  ])
+  assert.deepEqual((await post('plan')).scope,['Harbor','Linden'])
+  await post('record',{...source,version:2,caseId:'A'})
+  await restart()
+  assert.equal((await post('plan')).version,3)
+})
+test('explicit Meko mode cannot become a local ledger when configuration is incomplete',async()=>{
+  const p=spawn(process.execPath,['server.mjs'],{cwd:root,env:{...environment,MEMORY_MODE:'meko'}})
+  let error=''
+  p.stderr.on('data',b=>error+=b)
+  const timeout=setTimeout(()=>p.kill(),3000)
+  const [code]=await once(p,'exit')
+  clearTimeout(timeout)
+  assert.equal(code,1)
+  assert.match(error,/MEKO_DATAPACK_ID/)
+})
+async function launchMeko(t,dir,redirect) {
+  const env={...environment,TMPDIR:dir,TEMP:dir,TMP:dir,MEMORY_MODE:'meko',MEKO_KEY:'fake-test',MEKO_DATAPACK_ID:'dedicated-test'}
+  const rewrite='const send=globalThis.fetch;globalThis.fetch=(_,options)=>send('+JSON.stringify(redirect)+',options)'
+  const child=spawn(process.execPath,['--import','data:text/javascript,'+encodeURIComponent(rewrite),'server.mjs'],{cwd:root,env})
+  t.after(()=>stop(child))
+  let error=''
+  child.stderr.on('data',chunk=>error+=chunk)
+  const lines=createInterface({input:child.stdout})
+  const [base]=await Promise.race([once(lines,'line'),once(child,'exit')])
+  return {base,error,child}
+}
+test('a dedicated Meko datapack has one local writer and a crash releases its lock',async t=>{
+  const dir=await mkdtemp(join(tmpdir(),'margin-lock-'))
+  t.after(()=>rm(dir,{recursive:true,force:true}))
+  const writer=await launchMeko(t,dir)
+  assert.match(writer.base,/^http:/)
+  const other=await launchMeko(t,dir)
+  assert.equal(other.base,1)
+  assert.match(other.error,/another Margin server/i)
+  writer.child.kill('SIGKILL')
+  await once(writer.child,'exit')
+  const next=await launchMeko(t,dir)
+  assert.match(next.base,/^http:/)
+  await stop(next.child)
+})
+test('loopback MCP contract covers session headers, SSE, paging, archive verification and incomplete history',async t=>{
+  const rows=[]
+  let artifact,corrupt=false,omit=false,contradiction=false,change=''
+  const inputs={
+    memory_add:['text'],memory_get_all:['page','page_size'],artifact_put:['filename','content_base64','content_type'],artifact_get:['content_hash']
+  }
+  const tools=Object.entries(inputs).map(([name,keys])=>({name,inputSchema:{properties:Object.fromEntries([...keys,'agent_id','datapack_id'].map(key=>[key,{}]))}}))
+  const server=createServer(async(req,res)=>{
+    let text=''
+    for await (const chunk of req) text+=chunk
+    const {id,method,params}=JSON.parse(text)
+    const ok=(result,sse=false)=>{
+      const msg=JSON.stringify({jsonrpc:'2.0',id,result})
+      res.setHeader('content-type',sse?'text/event-stream':'application/json')
+      res.end(sse?'event: message\r\ndata: '+msg+'\r\n\r\n':msg)
+    }
+    assert.equal(req.headers.authorization,'Bearer fake-test')
+    if (method==='initialize') {
+      res.setHeader('Mcp-Session-Id','test-session')
+      return ok({protocolVersion:'2025-06-18'})
+    }
+    assert.equal(req.headers['mcp-session-id'],'test-session')
+    assert.equal(req.headers['mcp-protocol-version'],'2025-06-18')
+    if (method==='notifications/initialized') return res.writeHead(202).end()
+    if (method==='tools/list') return ok({tools},true)
+    assert.equal(method,'tools/call')
+    const {name,arguments:a}=params
+    assert.equal(a.datapack_id,'dedicated-test')
+    if (name==='memory_add') {
+      assert.equal(a.agent_id,'margin-researcher')
+      const text=change==='quote'?a.text.replace(source.quote,'Different evidence.'):
+        change==='scope'?a.text.replace(JSON.stringify(source.scope),'["Changed"]'):a.text
+      rows.unshift({memory:text})
+      return ok({structuredContent:{success:true}})
+    }
+    if (name==='memory_get_all') {
+      assert.equal(a.agent_id,'margin-planner')
+      const body={total:rows.length,total_pages:rows.length,memories:omit?[]:rows.slice(a.page-1,a.page)}
+      if (contradiction) { delete body.total; body.has_more=true; body.total_pages=1 }
+      return ok({content:[{type:'text',text:JSON.stringify(body)}]},true)
+    }
+    if (name==='artifact_put') {
+      artifact=a.content_base64
+      return ok({structuredContent:{content_hash:createHash('sha256').update(Buffer.from(artifact,'base64')).digest('hex')}})
+    }
+    assert.equal(name,'artifact_get')
+    assert.equal(a.agent_id,'margin-auditor')
+    return ok({structuredContent:{content_base64:corrupt?'dGVzdA==':artifact}})
+  })
+  server.listen(0,'127.0.0.1')
+  await once(server,'listening')
+  t.after(()=>server.close())
+  const url='http://127.0.0.1:'+server.address().port
+  const adapter=meko({MEKO_KEY:'fake-test',MEKO_DATAPACK_ID:'dedicated-test'},(_,params)=>fetch(url,params))
+  assert.deepEqual(await adapter.read(),[])
+  await adapter.add([],{id:'source-1'})
+  await adapter.add(await adapter.read(),{id:'source-2'})
+  assert.deepEqual((await adapter.read()).map(r=>r.id),['source-1','source-2'])
+  const trace={caseId:'test',version:2,trace:['Synthetic trace']}
+  assert.equal((await adapter.archive(trace)).filename,'margin-test-v2.json')
+  corrupt=true
+  await assert.rejects(adapter.archive(trace))
+  omit=true
+  await assert.rejects(adapter.read())
+  omit=false
+  rows[0]={memory:'Not a Margin record'}
+  await assert.rejects(adapter.read())
+  rows.length=0
+  await Promise.all([adapter.add([],{id:'a'}),adapter.add([],{id:'b'})])
+  await assert.rejects(adapter.read())
+  rows.length=0
+  const dir=await mkdtemp(join(tmpdir(),'margin-receipt-'))
+  t.after(()=>rm(dir,{recursive:true,force:true}))
+  const live=await launchMeko(t,dir,url)
+  for (change of ['quote','scope']) {
+    const write=await fetch(live.base+'/record',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(first)})
+    assert.equal(write.status,503)
+    const received=await (await fetch(live.base+'/history')).json()
+    assert.equal(received.version,1)
+    assert.notDeepEqual(received.records[0][change],source[change])
+    rows.length=0
+  }
+  await stop(live.child)
+  contradiction=true
+  await assert.rejects(adapter.read())
+})

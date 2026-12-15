@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123f37">
+  <title>Margin · Decision journal</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <aside id="library">
+    <div class="brand"><svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true"><path fill="currentColor" d="M1 29V7l9-5v22zm12 5V12l9-5v22zm12-5V7l9-5v22z"/></svg>Margin</div>
+    <button class="add" id="new" type="button"><span>＋</span> New decision</button>
+    <div class="library-label small">Decisions <span id="count"></span></div>
+    <nav id="cases" aria-label="Saved decisions"></nav>
+    <div class="library-end"><svg viewBox="0 0 220 65" aria-hidden="true"><g fill="none" stroke="currentColor">
+      <path d="M-8 54C32 13 58 8 106 33S189 67 235 3"/><path d="M-8 61C32 20 58 15 106 40S189 74 235 10"/><path d="M-8 68C32 27 58 22 106 47S189 81 235 17"/>
+      <path d="M-8 47C32 6 58 1 106 26S189 60 235-4"/><path d="M-8 40C32-1 58-6 106 19S189 53 235-11"/><path d="M-8 33C32-8 58-13 106 12S189 46 235-18"/>
+    </g></svg><div>Research &nbsp; / &nbsp; Decision journal</div></div>
+  </aside>
+  <main id="workspace">
+    <div class="topbar">
+      <button class="ghost" id="menu" aria-controls="library" aria-expanded="false">☰ &nbsp;Margin</button>
+      <span class="small" id="crumb">Decision journal</span>
+      <div class="top-actions"><span id="mode" role="status">Connecting…</span><button class="ghost" type="button" id="reload">↻ &nbsp;Refresh</button></div>
+    </div>
+    <div class="page">
+      <div id="error" class="error" role="alert" hidden></div>
+      <div id="welcome" hidden>
+        <div class="eyebrow small">New decision</div>
+        <h1>What needs a decision?</h1>
+        <div class="grid">
+          <section class="sheet" id="first"></section>
+          <section class="explain">
+            <svg viewBox="0 0 340 198" aria-hidden="true">
+              <defs><pattern id="dots" patternUnits="userSpaceOnUse" width="13" height="13"><circle cx="6" cy="6" r=".85" fill="#a59372"/></pattern></defs>
+              <rect width="340" height="198" fill="url(#dots)" opacity=".56"/>
+              <g stroke="#183e34" stroke-width="1.7" fill="none"><path d="M72 58H140Q159 58 159 77V121Q159 140 140 140H72M159 99H269"/>
+                <g transform="rotate(-8 76 61)"><rect x="32" y="24" width="79" height="61" rx="3" fill="#37624d"/><rect x="28" y="20" width="79" height="61" rx="3" fill="#fffcef"/>
+                  <path d="M40 37H75M40 51H93M40 63H81"/></g>
+                <g transform="rotate(6 76 142)"><rect x="37" y="116" width="79" height="61" rx="3" fill="#37624d"/><rect x="33" y="112" width="79" height="61" rx="3" fill="#fffcef"/><path d="M45 130H80M45 143H99M45 155H88"/></g>
+                <circle cx="159" cy="99" r="6" fill="#efb15c"/>
+                <rect x="216" y="56" width="89" height="105" rx="4" fill="#37624d"/><rect x="210" y="50" width="89" height="105" rx="4" fill="#ffcc7c"/>
+                <path d="M224 68H260M224 81H286M224 94H274"/><circle cx="268" cy="126" r="16" fill="#1b4a3d"/><path stroke="#fff6cd" stroke-width="2.3" d="m260 126 6 6 10-13"/>
+              </g>
+            </svg>
+            <h2>A record you can retrace.</h2>
+            <p>Give each source a list of items it supports. Margin compares those lists as sets.</p>
+            <p>When sources disagree, the planner waits for a correction or an owner’s ruling. Every revision stays available.</p>
+          </section>
+        </div>
+      </div>
+      <div id="decision" hidden>
+        <div class="heading">
+          <div><div class="eyebrow small" id="revision"></div><h1 id="question"></h1></div>
+          <button class="primary" id="open">＋ &nbsp;Add evidence</button>
+        </div>
+        <div class="timeline">
+          <label for="versions" class="small">Replay</label>
+          <div class="picker"><button id="prev" aria-label="Previous revision">←</button><select id="versions" aria-label="Revision"></select><button id="next" aria-label="Next revision">→</button></div>
+          <button id="latest" class="link" hidden>Back to latest →</button>
+          <span id="stamp"></span>
+        </div>
+        <div class="grid">
+          <section class="journal"><div class="row"><h2>Source history</h2><span id="active" class="small"></span></div><div id="records"></div></section>
+          <div id="result" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <dialog id="editor" aria-labelledby="dialog-title">
+    <div class="row"><h2 id="dialog-title">Add evidence</h2><button class="ghost" id="close" aria-label="Close editor">✕</button></div>
+    <div id="editError" class="error" role="alert" hidden></div>
+    <div id="editBody"></div>
+  </dialog>
+  <template id="entry">
+    <form id="form" autocomplete="off">
+      <div id="createFields"><label for="subject">Decision question</label><input id="subject" required maxlength="180" placeholder="Which branches should join the pilot?"></div>
+      <div id="editFields" hidden>
+        <fieldset class="switch"><legend class="sr">Entry type</legend>
+          <label><input type="radio" name="kind" value="source" checked>Source</label>
+          <label><input type="radio" name="kind" value="correction">Correction</label>
+          <label><input type="radio" name="kind" value="ruling">Owner ruling</label>
+        </fieldset>
+        <p id="hint"></p>
+        <div id="targetWrap" hidden><label for="target">Source to replace</label><select id="target"></select></div>
+        <div id="options"></div>
+      </div>
+      <label for="title">Source name</label><input id="title" required maxlength="120" placeholder="Operations interview, 15 Dec">
+      <label for="quote" id="quoteLabel">Evidence</label><textarea id="quote" required maxlength="2000" rows="3" placeholder="Capture the exact quote or the reason for this decision."></textarea>
+      <label for="scope">Scope <span>Separate items with a comma or line break</span></label>
+      <textarea id="scope" rows="2" required maxlength="4100" placeholder="Harbor, Linden, Orchard"></textarea>
+      <p class="storage" id="destination"></p>
+      <div class="row form-end"><button class="ghost" id="cancel" type="button">Cancel</button><button id="save" class="primary" type="submit">Create decision →</button></div>
+    </form>
+  </template>
+</body>
+</html>
