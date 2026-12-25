@@ -1,0 +1,702 @@
+{
+  "number": 10,
+  "label": "Bin-count training",
+  "question": "Which practice modules should new hires complete?",
+  "expected": [
+    "Scan",
+    "Recount"
+  ],
+  "events": [
+    {
+      "started": "2026-12-25T08:26:52.655+00:00",
+      "action": "record",
+      "request": {
+        "kind": "source",
+        "title": "Trainer notes",
+        "quote": "Begin with Scan, Recount and Transfer.",
+        "scope": [
+          "Scan",
+          "Recount",
+          "Transfer"
+        ],
+        "question": "Which practice modules should new hires complete?",
+        "version": 0
+      },
+      "code": 200,
+      "elapsedMs": 0.796,
+      "output": {
+        "mode": "local",
+        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+        "question": "Which practice modules should new hires complete?",
+        "session": "699c0c8f-455a-4780-8a41-8e63722518a5",
+        "readAt": "2026-12-25T08:26:52.656Z",
+        "version": 1,
+        "total": 1,
+        "records": [
+          {
+            "id": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "question": "Which practice modules should new hires complete?",
+            "at": "2026-12-25T08:26:52.656Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Trainer notes",
+            "quote": "Begin with Scan, Recount and Transfer.",
+            "scope": [
+              "Scan",
+              "Recount",
+              "Transfer"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+        ],
+        "scope": [
+          "Scan",
+          "Recount",
+          "Transfer"
+        ],
+        "status": "ready",
+        "reason": "One active source defines the current scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.656Z",
+            "tool": "local.append",
+            "source": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.656Z",
+            "tool": "local.read",
+            "retrieved": 1,
+            "through": 1
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Scan",
+              "Recount",
+              "Transfer"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.656+00:00",
+      "action": "record",
+      "request": {
+        "kind": "correction",
+        "title": "Training update",
+        "quote": "Transfer is for supervisors. Keep Scan and Recount.",
+        "scope": [
+          "Scan",
+          "Recount"
+        ],
+        "target": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+        "version": 1
+      },
+      "code": 200,
+      "elapsedMs": 0.661,
+      "output": {
+        "mode": "local",
+        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+        "question": "Which practice modules should new hires complete?",
+        "session": "8231525c-d8fc-4066-a707-f17c88aed4a2",
+        "readAt": "2026-12-25T08:26:52.657Z",
+        "version": 2,
+        "total": 2,
+        "records": [
+          {
+            "id": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "question": "Which practice modules should new hires complete?",
+            "at": "2026-12-25T08:26:52.656Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Trainer notes",
+            "quote": "Begin with Scan, Recount and Transfer.",
+            "scope": [
+              "Scan",
+              "Recount",
+              "Transfer"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "b6336e64-33ed-42c5-a610-05fda936f93a",
+            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "question": "Which practice modules should new hires complete?",
+            "at": "2026-12-25T08:26:52.656Z",
+            "kind": "correction",
+            "replaces": [
+              "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+            ],
+            "title": "Training update",
+            "quote": "Transfer is for supervisors. Keep Scan and Recount.",
+            "scope": [
+              "Scan",
+              "Recount"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "b6336e64-33ed-42c5-a610-05fda936f93a"
+        ],
+        "scope": [
+          "Scan",
+          "Recount"
+        ],
+        "status": "ready",
+        "reason": "The correction replaces the selected source. The original is kept for review.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.656Z",
+            "tool": "local.append",
+            "source": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.656Z",
+            "tool": "local.append",
+            "source": "b6336e64-33ed-42c5-a610-05fda936f93a",
+            "revision": 2,
+            "replaces": [
+              "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+            ]
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.657Z",
+            "tool": "local.read",
+            "retrieved": 2,
+            "through": 2
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "b6336e64-33ed-42c5-a610-05fda936f93a"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Scan",
+              "Recount"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.657+00:00",
+      "action": "record",
+      "request": {
+        "kind": "correction",
+        "title": "Course administrator",
+        "quote": "The final order is Recount followed by Scan. Both modules are required.",
+        "scope": [
+          "Recount",
+          "Scan"
+        ],
+        "target": "b6336e64-33ed-42c5-a610-05fda936f93a",
+        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+        "version": 2
+      },
+      "code": 200,
+      "elapsedMs": 0.74,
+      "output": {
+        "mode": "local",
+        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+        "question": "Which practice modules should new hires complete?",
+        "session": "8175e0e2-0347-438b-b721-8d32ae5e432b",
+        "readAt": "2026-12-25T08:26:52.658Z",
+        "version": 3,
+        "total": 3,
+        "records": [
+          {
+            "id": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "question": "Which practice modules should new hires complete?",
+            "at": "2026-12-25T08:26:52.656Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Trainer notes",
+            "quote": "Begin with Scan, Recount and Transfer.",
+            "scope": [
+              "Scan",
+              "Recount",
+              "Transfer"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "b6336e64-33ed-42c5-a610-05fda936f93a",
+            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "question": "Which practice modules should new hires complete?",
+            "at": "2026-12-25T08:26:52.656Z",
+            "kind": "correction",
+            "replaces": [
+              "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+            ],
+            "title": "Training update",
+            "quote": "Transfer is for supervisors. Keep Scan and Recount.",
+            "scope": [
+              "Scan",
+              "Recount"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "f06ced78-68f2-48b0-b61a-13c3a4170f61",
+            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "question": "Which practice modules should new hires complete?",
+            "at": "2026-12-25T08:26:52.657Z",
+            "kind": "correction",
+            "replaces": [
+              "b6336e64-33ed-42c5-a610-05fda936f93a"
+            ],
+            "title": "Course administrator",
+            "quote": "The final order is Recount followed by Scan. Both modules are required.",
+            "scope": [
+              "Recount",
+              "Scan"
+            ],
+            "revision": 3,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "f06ced78-68f2-48b0-b61a-13c3a4170f61"
+        ],
+        "scope": [
+          "Recount",
+          "Scan"
+        ],
+        "status": "ready",
+        "reason": "The correction replaces the selected source. The original is kept for review.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.656Z",
+            "tool": "local.append",
+            "source": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.656Z",
+            "tool": "local.append",
+            "source": "b6336e64-33ed-42c5-a610-05fda936f93a",
+            "revision": 2,
+            "replaces": [
+              "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+            ]
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.657Z",
+            "tool": "local.append",
+            "source": "f06ced78-68f2-48b0-b61a-13c3a4170f61",
+            "revision": 3,
+            "replaces": [
+              "b6336e64-33ed-42c5-a610-05fda936f93a"
+            ]
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.658Z",
+            "tool": "local.read",
+            "retrieved": 3,
+            "through": 3
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "f06ced78-68f2-48b0-b61a-13c3a4170f61"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Recount",
+              "Scan"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+  "replays": [
+    {
+      "started": "2026-12-25T08:26:52.729+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+        "version": 1
+      },
+      "code": 200,
+      "elapsedMs": 0.299,
+      "output": {
+        "mode": "local",
+        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+        "question": "Which practice modules should new hires complete?",
+        "session": "d6dd3cce-7d07-4a76-9dbe-daec1230e734",
+        "readAt": "2026-12-25T08:26:52.729Z",
+        "version": 1,
+        "total": 3,
+        "records": [
+          {
+            "id": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "question": "Which practice modules should new hires complete?",
+            "at": "2026-12-25T08:26:52.656Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Trainer notes",
+            "quote": "Begin with Scan, Recount and Transfer.",
+            "scope": [
+              "Scan",
+              "Recount",
+              "Transfer"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+        ],
+        "scope": [
+          "Scan",
+          "Recount",
+          "Transfer"
+        ],
+        "status": "ready",
+        "reason": "One active source defines the current scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.656Z",
+            "tool": "local.append",
+            "source": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.729Z",
+            "tool": "local.read",
+            "retrieved": 3,
+            "through": 1
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Scan",
+              "Recount",
+              "Transfer"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.729+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+        "version": 2
+      },
+      "code": 200,
+      "elapsedMs": 0.338,
+      "output": {
+        "mode": "local",
+        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+        "question": "Which practice modules should new hires complete?",
+        "session": "28e2a38a-2506-4e35-bb60-b936cbcab2db",
+        "readAt": "2026-12-25T08:26:52.730Z",
+        "version": 2,
+        "total": 3,
+        "records": [
+          {
+            "id": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "question": "Which practice modules should new hires complete?",
+            "at": "2026-12-25T08:26:52.656Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Trainer notes",
+            "quote": "Begin with Scan, Recount and Transfer.",
+            "scope": [
+              "Scan",
+              "Recount",
+              "Transfer"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "b6336e64-33ed-42c5-a610-05fda936f93a",
+            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "question": "Which practice modules should new hires complete?",
+            "at": "2026-12-25T08:26:52.656Z",
+            "kind": "correction",
+            "replaces": [
+              "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+            ],
+            "title": "Training update",
+            "quote": "Transfer is for supervisors. Keep Scan and Recount.",
+            "scope": [
+              "Scan",
+              "Recount"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "b6336e64-33ed-42c5-a610-05fda936f93a"
+        ],
+        "scope": [
+          "Scan",
+          "Recount"
+        ],
+        "status": "ready",
+        "reason": "The correction replaces the selected source. The original is kept for review.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.656Z",
+            "tool": "local.append",
+            "source": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.656Z",
+            "tool": "local.append",
+            "source": "b6336e64-33ed-42c5-a610-05fda936f93a",
+            "revision": 2,
+            "replaces": [
+              "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+            ]
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.730Z",
+            "tool": "local.read",
+            "retrieved": 3,
+            "through": 2
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "b6336e64-33ed-42c5-a610-05fda936f93a"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Scan",
+              "Recount"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.730+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+        "version": 3
+      },
+      "code": 200,
+      "elapsedMs": 0.264,
+      "output": {
+        "mode": "local",
+        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+        "question": "Which practice modules should new hires complete?",
+        "session": "479a2155-487c-4882-84e5-6b31fddd2793",
+        "readAt": "2026-12-25T08:26:52.730Z",
+        "version": 3,
+        "total": 3,
+        "records": [
+          {
+            "id": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "question": "Which practice modules should new hires complete?",
+            "at": "2026-12-25T08:26:52.656Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Trainer notes",
+            "quote": "Begin with Scan, Recount and Transfer.",
+            "scope": [
+              "Scan",
+              "Recount",
+              "Transfer"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "b6336e64-33ed-42c5-a610-05fda936f93a",
+            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "question": "Which practice modules should new hires complete?",
+            "at": "2026-12-25T08:26:52.656Z",
+            "kind": "correction",
+            "replaces": [
+              "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+            ],
+            "title": "Training update",
+            "quote": "Transfer is for supervisors. Keep Scan and Recount.",
+            "scope": [
+              "Scan",
+              "Recount"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "f06ced78-68f2-48b0-b61a-13c3a4170f61",
+            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "question": "Which practice modules should new hires complete?",
+            "at": "2026-12-25T08:26:52.657Z",
+            "kind": "correction",
+            "replaces": [
+              "b6336e64-33ed-42c5-a610-05fda936f93a"
+            ],
+            "title": "Course administrator",
+            "quote": "The final order is Recount followed by Scan. Both modules are required.",
+            "scope": [
+              "Recount",
+              "Scan"
+            ],
+            "revision": 3,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "f06ced78-68f2-48b0-b61a-13c3a4170f61"
+        ],
+        "scope": [
+          "Recount",
+          "Scan"
+        ],
+        "status": "ready",
+        "reason": "The correction replaces the selected source. The original is kept for review.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.656Z",
+            "tool": "local.append",
+            "source": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.656Z",
+            "tool": "local.append",
+            "source": "b6336e64-33ed-42c5-a610-05fda936f93a",
+            "revision": 2,
+            "replaces": [
+              "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+            ]
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.657Z",
+            "tool": "local.append",
+            "source": "f06ced78-68f2-48b0-b61a-13c3a4170f61",
+            "revision": 3,
+            "replaces": [
+              "b6336e64-33ed-42c5-a610-05fda936f93a"
+            ]
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.730Z",
+            "tool": "local.read",
+            "retrieved": 3,
+            "through": 3
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "f06ced78-68f2-48b0-b61a-13c3a4170f61"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Recount",
+              "Scan"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

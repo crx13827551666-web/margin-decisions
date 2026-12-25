@@ -1,0 +1,963 @@
+{
+  "number": 11,
+  "label": "Pilot rollout",
+  "question": "Which branches move to the second wave?",
+  "expected": [],
+  "events": [
+    {
+      "started": "2026-12-25T08:26:52.658+00:00",
+      "action": "record",
+      "request": {
+        "kind": "source",
+        "title": "Capacity check",
+        "quote": "Only Birch can release staff next Friday.",
+        "scope": [
+          "Birch"
+        ],
+        "question": "Which branches move to the second wave?",
+        "version": 0
+      },
+      "code": 200,
+      "elapsedMs": 0.61,
+      "output": {
+        "mode": "local",
+        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "question": "Which branches move to the second wave?",
+        "session": "3348c546-4d15-4b6b-8168-60b63860dff7",
+        "readAt": "2026-12-25T08:26:52.658Z",
+        "version": 1,
+        "total": 1,
+        "records": [
+          {
+            "id": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "question": "Which branches move to the second wave?",
+            "at": "2026-12-25T08:26:52.658Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Capacity check",
+            "quote": "Only Birch can release staff next Friday.",
+            "scope": [
+              "Birch"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "238e08d2-1dbd-4435-9650-1bc4458db6be"
+        ],
+        "scope": [
+          "Birch"
+        ],
+        "status": "ready",
+        "reason": "One active source defines the current scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.658Z",
+            "tool": "local.append",
+            "source": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.658Z",
+            "tool": "local.read",
+            "retrieved": 1,
+            "through": 1
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "238e08d2-1dbd-4435-9650-1bc4458db6be"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Birch"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.658+00:00",
+      "action": "record",
+      "request": {
+        "kind": "source",
+        "title": "Delivery check",
+        "quote": "The driver can reach Moor only.",
+        "scope": [
+          "Moor"
+        ],
+        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "version": 1
+      },
+      "code": 200,
+      "elapsedMs": 0.622,
+      "output": {
+        "mode": "local",
+        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "question": "Which branches move to the second wave?",
+        "session": "00062429-86ae-4870-9d8b-bc90ae03aedd",
+        "readAt": "2026-12-25T08:26:52.659Z",
+        "version": 2,
+        "total": 2,
+        "records": [
+          {
+            "id": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "question": "Which branches move to the second wave?",
+            "at": "2026-12-25T08:26:52.658Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Capacity check",
+            "quote": "Only Birch can release staff next Friday.",
+            "scope": [
+              "Birch"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
+            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "question": "Which branches move to the second wave?",
+            "at": "2026-12-25T08:26:52.659Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Delivery check",
+            "quote": "The driver can reach Moor only.",
+            "scope": [
+              "Moor"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "238e08d2-1dbd-4435-9650-1bc4458db6be",
+          "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+        ],
+        "scope": [],
+        "status": "blocked",
+        "reason": "Active sources name different scopes. Resolve the conflict before acting.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.658Z",
+            "tool": "local.append",
+            "source": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.659Z",
+            "tool": "local.append",
+            "source": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.659Z",
+            "tool": "local.read",
+            "retrieved": 2,
+            "through": 2
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "238e08d2-1dbd-4435-9650-1bc4458db6be",
+              "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+            ],
+            "decision": "blocked",
+            "scope": []
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.659+00:00",
+      "action": "record",
+      "request": {
+        "kind": "ruling",
+        "title": "Programme owner",
+        "quote": "Start at Birch with a local driver.",
+        "scope": [
+          "Birch"
+        ],
+        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "version": 2
+      },
+      "code": 200,
+      "elapsedMs": 0.619,
+      "output": {
+        "mode": "local",
+        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "question": "Which branches move to the second wave?",
+        "session": "4109ef61-3705-4d08-a3b9-8963fa447e7c",
+        "readAt": "2026-12-25T08:26:52.659Z",
+        "version": 3,
+        "total": 3,
+        "records": [
+          {
+            "id": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "question": "Which branches move to the second wave?",
+            "at": "2026-12-25T08:26:52.658Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Capacity check",
+            "quote": "Only Birch can release staff next Friday.",
+            "scope": [
+              "Birch"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
+            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "question": "Which branches move to the second wave?",
+            "at": "2026-12-25T08:26:52.659Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Delivery check",
+            "quote": "The driver can reach Moor only.",
+            "scope": [
+              "Moor"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "71d46e94-b735-41b4-b4e0-bb6d88efe701",
+            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "question": "Which branches move to the second wave?",
+            "at": "2026-12-25T08:26:52.659Z",
+            "kind": "ruling",
+            "replaces": [
+              "238e08d2-1dbd-4435-9650-1bc4458db6be",
+              "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+            ],
+            "title": "Programme owner",
+            "quote": "Start at Birch with a local driver.",
+            "scope": [
+              "Birch"
+            ],
+            "revision": 3,
+            "actor": "project owner",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "71d46e94-b735-41b4-b4e0-bb6d88efe701"
+        ],
+        "scope": [
+          "Birch"
+        ],
+        "status": "ready",
+        "reason": "The owner settled the conflict and replaced all disputed sources.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.658Z",
+            "tool": "local.append",
+            "source": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.659Z",
+            "tool": "local.append",
+            "source": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "project owner",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.659Z",
+            "tool": "local.append",
+            "source": "71d46e94-b735-41b4-b4e0-bb6d88efe701",
+            "revision": 3,
+            "replaces": [
+              "238e08d2-1dbd-4435-9650-1bc4458db6be",
+              "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+            ]
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.659Z",
+            "tool": "local.read",
+            "retrieved": 3,
+            "through": 3
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "71d46e94-b735-41b4-b4e0-bb6d88efe701"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Birch"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.660+00:00",
+      "action": "record",
+      "request": {
+        "kind": "source",
+        "title": "Updated venue check",
+        "quote": "Birch will be closed next Friday. Only Moor is open.",
+        "scope": [
+          "Moor"
+        ],
+        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "version": 3
+      },
+      "code": 200,
+      "elapsedMs": 0.603,
+      "output": {
+        "mode": "local",
+        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "question": "Which branches move to the second wave?",
+        "session": "d1b4d2b5-7155-4a0e-94dd-14e0be265b83",
+        "readAt": "2026-12-25T08:26:52.660Z",
+        "version": 4,
+        "total": 4,
+        "records": [
+          {
+            "id": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "question": "Which branches move to the second wave?",
+            "at": "2026-12-25T08:26:52.658Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Capacity check",
+            "quote": "Only Birch can release staff next Friday.",
+            "scope": [
+              "Birch"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
+            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "question": "Which branches move to the second wave?",
+            "at": "2026-12-25T08:26:52.659Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Delivery check",
+            "quote": "The driver can reach Moor only.",
+            "scope": [
+              "Moor"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "71d46e94-b735-41b4-b4e0-bb6d88efe701",
+            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "question": "Which branches move to the second wave?",
+            "at": "2026-12-25T08:26:52.659Z",
+            "kind": "ruling",
+            "replaces": [
+              "238e08d2-1dbd-4435-9650-1bc4458db6be",
+              "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+            ],
+            "title": "Programme owner",
+            "quote": "Start at Birch with a local driver.",
+            "scope": [
+              "Birch"
+            ],
+            "revision": 3,
+            "actor": "project owner",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "7062df11-5f7f-4522-bc9d-ee1152421531",
+            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "question": "Which branches move to the second wave?",
+            "at": "2026-12-25T08:26:52.660Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Updated venue check",
+            "quote": "Birch will be closed next Friday. Only Moor is open.",
+            "scope": [
+              "Moor"
+            ],
+            "revision": 4,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "71d46e94-b735-41b4-b4e0-bb6d88efe701",
+          "7062df11-5f7f-4522-bc9d-ee1152421531"
+        ],
+        "scope": [],
+        "status": "blocked",
+        "reason": "Active sources name different scopes. Resolve the conflict before acting.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.658Z",
+            "tool": "local.append",
+            "source": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.659Z",
+            "tool": "local.append",
+            "source": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "project owner",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.659Z",
+            "tool": "local.append",
+            "source": "71d46e94-b735-41b4-b4e0-bb6d88efe701",
+            "revision": 3,
+            "replaces": [
+              "238e08d2-1dbd-4435-9650-1bc4458db6be",
+              "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+            ]
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.660Z",
+            "tool": "local.append",
+            "source": "7062df11-5f7f-4522-bc9d-ee1152421531",
+            "revision": 4,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.660Z",
+            "tool": "local.read",
+            "retrieved": 4,
+            "through": 4
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "71d46e94-b735-41b4-b4e0-bb6d88efe701",
+              "7062df11-5f7f-4522-bc9d-ee1152421531"
+            ],
+            "decision": "blocked",
+            "scope": []
+          }
+        ]
+      }
+    }
+  ],
+  "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+  "replays": [
+    {
+      "started": "2026-12-25T08:26:52.731+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "version": 1
+      },
+      "code": 200,
+      "elapsedMs": 0.33,
+      "output": {
+        "mode": "local",
+        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "question": "Which branches move to the second wave?",
+        "session": "5e4cd896-6c57-4438-b44b-67345b68e65b",
+        "readAt": "2026-12-25T08:26:52.731Z",
+        "version": 1,
+        "total": 4,
+        "records": [
+          {
+            "id": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "question": "Which branches move to the second wave?",
+            "at": "2026-12-25T08:26:52.658Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Capacity check",
+            "quote": "Only Birch can release staff next Friday.",
+            "scope": [
+              "Birch"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "238e08d2-1dbd-4435-9650-1bc4458db6be"
+        ],
+        "scope": [
+          "Birch"
+        ],
+        "status": "ready",
+        "reason": "One active source defines the current scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.658Z",
+            "tool": "local.append",
+            "source": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.731Z",
+            "tool": "local.read",
+            "retrieved": 4,
+            "through": 1
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "238e08d2-1dbd-4435-9650-1bc4458db6be"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Birch"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.731+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "version": 2
+      },
+      "code": 200,
+      "elapsedMs": 0.26,
+      "output": {
+        "mode": "local",
+        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "question": "Which branches move to the second wave?",
+        "session": "3519a54f-6fde-4ae3-abf2-a6725cc18e7f",
+        "readAt": "2026-12-25T08:26:52.731Z",
+        "version": 2,
+        "total": 4,
+        "records": [
+          {
+            "id": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "question": "Which branches move to the second wave?",
+            "at": "2026-12-25T08:26:52.658Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Capacity check",
+            "quote": "Only Birch can release staff next Friday.",
+            "scope": [
+              "Birch"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
+            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "question": "Which branches move to the second wave?",
+            "at": "2026-12-25T08:26:52.659Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Delivery check",
+            "quote": "The driver can reach Moor only.",
+            "scope": [
+              "Moor"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "238e08d2-1dbd-4435-9650-1bc4458db6be",
+          "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+        ],
+        "scope": [],
+        "status": "blocked",
+        "reason": "Active sources name different scopes. Resolve the conflict before acting.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.658Z",
+            "tool": "local.append",
+            "source": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.659Z",
+            "tool": "local.append",
+            "source": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.731Z",
+            "tool": "local.read",
+            "retrieved": 4,
+            "through": 2
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "238e08d2-1dbd-4435-9650-1bc4458db6be",
+              "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+            ],
+            "decision": "blocked",
+            "scope": []
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.731+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "version": 3
+      },
+      "code": 200,
+      "elapsedMs": 0.249,
+      "output": {
+        "mode": "local",
+        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "question": "Which branches move to the second wave?",
+        "session": "ad5247cf-1733-4890-a32b-76a53fecec49",
+        "readAt": "2026-12-25T08:26:52.731Z",
+        "version": 3,
+        "total": 4,
+        "records": [
+          {
+            "id": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "question": "Which branches move to the second wave?",
+            "at": "2026-12-25T08:26:52.658Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Capacity check",
+            "quote": "Only Birch can release staff next Friday.",
+            "scope": [
+              "Birch"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
+            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "question": "Which branches move to the second wave?",
+            "at": "2026-12-25T08:26:52.659Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Delivery check",
+            "quote": "The driver can reach Moor only.",
+            "scope": [
+              "Moor"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "71d46e94-b735-41b4-b4e0-bb6d88efe701",
+            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "question": "Which branches move to the second wave?",
+            "at": "2026-12-25T08:26:52.659Z",
+            "kind": "ruling",
+            "replaces": [
+              "238e08d2-1dbd-4435-9650-1bc4458db6be",
+              "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+            ],
+            "title": "Programme owner",
+            "quote": "Start at Birch with a local driver.",
+            "scope": [
+              "Birch"
+            ],
+            "revision": 3,
+            "actor": "project owner",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "71d46e94-b735-41b4-b4e0-bb6d88efe701"
+        ],
+        "scope": [
+          "Birch"
+        ],
+        "status": "ready",
+        "reason": "The owner settled the conflict and replaced all disputed sources.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.658Z",
+            "tool": "local.append",
+            "source": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.659Z",
+            "tool": "local.append",
+            "source": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "project owner",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.659Z",
+            "tool": "local.append",
+            "source": "71d46e94-b735-41b4-b4e0-bb6d88efe701",
+            "revision": 3,
+            "replaces": [
+              "238e08d2-1dbd-4435-9650-1bc4458db6be",
+              "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+            ]
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.731Z",
+            "tool": "local.read",
+            "retrieved": 4,
+            "through": 3
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "71d46e94-b735-41b4-b4e0-bb6d88efe701"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Birch"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.731+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "version": 4
+      },
+      "code": 200,
+      "elapsedMs": 0.328,
+      "output": {
+        "mode": "local",
+        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "question": "Which branches move to the second wave?",
+        "session": "51da48a8-b958-4ba8-91d4-ca5e0b434481",
+        "readAt": "2026-12-25T08:26:52.732Z",
+        "version": 4,
+        "total": 4,
+        "records": [
+          {
+            "id": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "question": "Which branches move to the second wave?",
+            "at": "2026-12-25T08:26:52.658Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Capacity check",
+            "quote": "Only Birch can release staff next Friday.",
+            "scope": [
+              "Birch"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
+            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "question": "Which branches move to the second wave?",
+            "at": "2026-12-25T08:26:52.659Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Delivery check",
+            "quote": "The driver can reach Moor only.",
+            "scope": [
+              "Moor"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "71d46e94-b735-41b4-b4e0-bb6d88efe701",
+            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "question": "Which branches move to the second wave?",
+            "at": "2026-12-25T08:26:52.659Z",
+            "kind": "ruling",
+            "replaces": [
+              "238e08d2-1dbd-4435-9650-1bc4458db6be",
+              "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+            ],
+            "title": "Programme owner",
+            "quote": "Start at Birch with a local driver.",
+            "scope": [
+              "Birch"
+            ],
+            "revision": 3,
+            "actor": "project owner",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "7062df11-5f7f-4522-bc9d-ee1152421531",
+            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "question": "Which branches move to the second wave?",
+            "at": "2026-12-25T08:26:52.660Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Updated venue check",
+            "quote": "Birch will be closed next Friday. Only Moor is open.",
+            "scope": [
+              "Moor"
+            ],
+            "revision": 4,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "71d46e94-b735-41b4-b4e0-bb6d88efe701",
+          "7062df11-5f7f-4522-bc9d-ee1152421531"
+        ],
+        "scope": [],
+        "status": "blocked",
+        "reason": "Active sources name different scopes. Resolve the conflict before acting.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.658Z",
+            "tool": "local.append",
+            "source": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.659Z",
+            "tool": "local.append",
+            "source": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "project owner",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.659Z",
+            "tool": "local.append",
+            "source": "71d46e94-b735-41b4-b4e0-bb6d88efe701",
+            "revision": 3,
+            "replaces": [
+              "238e08d2-1dbd-4435-9650-1bc4458db6be",
+              "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+            ]
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.660Z",
+            "tool": "local.append",
+            "source": "7062df11-5f7f-4522-bc9d-ee1152421531",
+            "revision": 4,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.732Z",
+            "tool": "local.read",
+            "retrieved": 4,
+            "through": 4
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "71d46e94-b735-41b4-b4e0-bb6d88efe701",
+              "7062df11-5f7f-4522-bc9d-ee1152421531"
+            ],
+            "decision": "blocked",
+            "scope": []
+          }
+        ]
+      }
+    }
+  ]
+}

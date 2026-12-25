@@ -1,0 +1,987 @@
+{
+  "number": 9,
+  "label": "Signage translation",
+  "question": "Which languages will the pilot signs include?",
+  "expected": [
+    "English",
+    "French"
+  ],
+  "events": [
+    {
+      "started": "2026-12-25T08:26:52.653+00:00",
+      "action": "record",
+      "request": {
+        "kind": "source",
+        "title": "Customer desk",
+        "quote": "Use English and French.",
+        "scope": [
+          "English",
+          "French"
+        ],
+        "question": "Which languages will the pilot signs include?",
+        "version": 0
+      },
+      "code": 200,
+      "elapsedMs": 0.805,
+      "output": {
+        "mode": "local",
+        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "question": "Which languages will the pilot signs include?",
+        "session": "240ad2a0-87bf-4c7f-a606-0e82e285a6d2",
+        "readAt": "2026-12-25T08:26:52.653Z",
+        "version": 1,
+        "total": 1,
+        "records": [
+          {
+            "id": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "question": "Which languages will the pilot signs include?",
+            "at": "2026-12-25T08:26:52.653Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Customer desk",
+            "quote": "Use English and French.",
+            "scope": [
+              "English",
+              "French"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "dfafc6bf-1434-4267-8e75-0e5356132a37"
+        ],
+        "scope": [
+          "English",
+          "French"
+        ],
+        "status": "ready",
+        "reason": "One active source defines the current scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.653Z",
+            "tool": "local.append",
+            "source": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.653Z",
+            "tool": "local.read",
+            "retrieved": 1,
+            "through": 1
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "dfafc6bf-1434-4267-8e75-0e5356132a37"
+            ],
+            "decision": "ready",
+            "scope": [
+              "English",
+              "French"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.653+00:00",
+      "action": "record",
+      "request": {
+        "kind": "source",
+        "title": "Design brief",
+        "quote": "The mockup contains English only.",
+        "scope": [
+          "English"
+        ],
+        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "version": 1
+      },
+      "code": 200,
+      "elapsedMs": 0.633,
+      "output": {
+        "mode": "local",
+        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "question": "Which languages will the pilot signs include?",
+        "session": "37e45719-e1f9-4fd9-bdcb-59f43775776b",
+        "readAt": "2026-12-25T08:26:52.654Z",
+        "version": 2,
+        "total": 2,
+        "records": [
+          {
+            "id": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "question": "Which languages will the pilot signs include?",
+            "at": "2026-12-25T08:26:52.653Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Customer desk",
+            "quote": "Use English and French.",
+            "scope": [
+              "English",
+              "French"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "question": "Which languages will the pilot signs include?",
+            "at": "2026-12-25T08:26:52.654Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Design brief",
+            "quote": "The mockup contains English only.",
+            "scope": [
+              "English"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "dfafc6bf-1434-4267-8e75-0e5356132a37",
+          "61e85d8d-7e51-4017-adbc-bda897d7f57b"
+        ],
+        "scope": [],
+        "status": "blocked",
+        "reason": "Active sources name different scopes. Resolve the conflict before acting.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.653Z",
+            "tool": "local.append",
+            "source": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.654Z",
+            "tool": "local.append",
+            "source": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.654Z",
+            "tool": "local.read",
+            "retrieved": 2,
+            "through": 2
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "dfafc6bf-1434-4267-8e75-0e5356132a37",
+              "61e85d8d-7e51-4017-adbc-bda897d7f57b"
+            ],
+            "decision": "blocked",
+            "scope": []
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.654+00:00",
+      "action": "record",
+      "request": {
+        "kind": "source",
+        "title": "Local partner",
+        "quote": "The signed wording is available in English and French.",
+        "scope": [
+          "English",
+          "French"
+        ],
+        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "version": 2
+      },
+      "code": 200,
+      "elapsedMs": 0.635,
+      "output": {
+        "mode": "local",
+        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "question": "Which languages will the pilot signs include?",
+        "session": "a492d8a8-22be-422e-8e5b-9445871a00de",
+        "readAt": "2026-12-25T08:26:52.655Z",
+        "version": 3,
+        "total": 3,
+        "records": [
+          {
+            "id": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "question": "Which languages will the pilot signs include?",
+            "at": "2026-12-25T08:26:52.653Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Customer desk",
+            "quote": "Use English and French.",
+            "scope": [
+              "English",
+              "French"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "question": "Which languages will the pilot signs include?",
+            "at": "2026-12-25T08:26:52.654Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Design brief",
+            "quote": "The mockup contains English only.",
+            "scope": [
+              "English"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "069db59e-357f-41d2-ae71-c9e290d6d39d",
+            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "question": "Which languages will the pilot signs include?",
+            "at": "2026-12-25T08:26:52.654Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Local partner",
+            "quote": "The signed wording is available in English and French.",
+            "scope": [
+              "English",
+              "French"
+            ],
+            "revision": 3,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "dfafc6bf-1434-4267-8e75-0e5356132a37",
+          "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+          "069db59e-357f-41d2-ae71-c9e290d6d39d"
+        ],
+        "scope": [],
+        "status": "blocked",
+        "reason": "Active sources name different scopes. Resolve the conflict before acting.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.653Z",
+            "tool": "local.append",
+            "source": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.654Z",
+            "tool": "local.append",
+            "source": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.654Z",
+            "tool": "local.append",
+            "source": "069db59e-357f-41d2-ae71-c9e290d6d39d",
+            "revision": 3,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.655Z",
+            "tool": "local.read",
+            "retrieved": 3,
+            "through": 3
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "dfafc6bf-1434-4267-8e75-0e5356132a37",
+              "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+              "069db59e-357f-41d2-ae71-c9e290d6d39d"
+            ],
+            "decision": "blocked",
+            "scope": []
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.655+00:00",
+      "action": "record",
+      "request": {
+        "kind": "ruling",
+        "title": "Communications owner",
+        "quote": "The approved bilingual proof includes English and French. Print that version.",
+        "scope": [
+          "English",
+          "French"
+        ],
+        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "version": 3
+      },
+      "code": 200,
+      "elapsedMs": 0.559,
+      "output": {
+        "mode": "local",
+        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "question": "Which languages will the pilot signs include?",
+        "session": "b0824239-a152-4b18-a2ab-32bffc10b4f3",
+        "readAt": "2026-12-25T08:26:52.655Z",
+        "version": 4,
+        "total": 4,
+        "records": [
+          {
+            "id": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "question": "Which languages will the pilot signs include?",
+            "at": "2026-12-25T08:26:52.653Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Customer desk",
+            "quote": "Use English and French.",
+            "scope": [
+              "English",
+              "French"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "question": "Which languages will the pilot signs include?",
+            "at": "2026-12-25T08:26:52.654Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Design brief",
+            "quote": "The mockup contains English only.",
+            "scope": [
+              "English"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "069db59e-357f-41d2-ae71-c9e290d6d39d",
+            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "question": "Which languages will the pilot signs include?",
+            "at": "2026-12-25T08:26:52.654Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Local partner",
+            "quote": "The signed wording is available in English and French.",
+            "scope": [
+              "English",
+              "French"
+            ],
+            "revision": 3,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "5cf0dbee-0d3b-4fb2-b4f7-1d268d629b2a",
+            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "question": "Which languages will the pilot signs include?",
+            "at": "2026-12-25T08:26:52.655Z",
+            "kind": "ruling",
+            "replaces": [
+              "dfafc6bf-1434-4267-8e75-0e5356132a37",
+              "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+              "069db59e-357f-41d2-ae71-c9e290d6d39d"
+            ],
+            "title": "Communications owner",
+            "quote": "The approved bilingual proof includes English and French. Print that version.",
+            "scope": [
+              "English",
+              "French"
+            ],
+            "revision": 4,
+            "actor": "project owner",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "5cf0dbee-0d3b-4fb2-b4f7-1d268d629b2a"
+        ],
+        "scope": [
+          "English",
+          "French"
+        ],
+        "status": "ready",
+        "reason": "The owner settled the conflict and replaced all disputed sources.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.653Z",
+            "tool": "local.append",
+            "source": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.654Z",
+            "tool": "local.append",
+            "source": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.654Z",
+            "tool": "local.append",
+            "source": "069db59e-357f-41d2-ae71-c9e290d6d39d",
+            "revision": 3,
+            "replaces": []
+          },
+          {
+            "actor": "project owner",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.655Z",
+            "tool": "local.append",
+            "source": "5cf0dbee-0d3b-4fb2-b4f7-1d268d629b2a",
+            "revision": 4,
+            "replaces": [
+              "dfafc6bf-1434-4267-8e75-0e5356132a37",
+              "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+              "069db59e-357f-41d2-ae71-c9e290d6d39d"
+            ]
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.655Z",
+            "tool": "local.read",
+            "retrieved": 4,
+            "through": 4
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "5cf0dbee-0d3b-4fb2-b4f7-1d268d629b2a"
+            ],
+            "decision": "ready",
+            "scope": [
+              "English",
+              "French"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+  "replays": [
+    {
+      "started": "2026-12-25T08:26:52.727+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "version": 1
+      },
+      "code": 200,
+      "elapsedMs": 0.34,
+      "output": {
+        "mode": "local",
+        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "question": "Which languages will the pilot signs include?",
+        "session": "c3598e65-598a-483c-913a-09df4699c09d",
+        "readAt": "2026-12-25T08:26:52.728Z",
+        "version": 1,
+        "total": 4,
+        "records": [
+          {
+            "id": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "question": "Which languages will the pilot signs include?",
+            "at": "2026-12-25T08:26:52.653Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Customer desk",
+            "quote": "Use English and French.",
+            "scope": [
+              "English",
+              "French"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "dfafc6bf-1434-4267-8e75-0e5356132a37"
+        ],
+        "scope": [
+          "English",
+          "French"
+        ],
+        "status": "ready",
+        "reason": "One active source defines the current scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.653Z",
+            "tool": "local.append",
+            "source": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.728Z",
+            "tool": "local.read",
+            "retrieved": 4,
+            "through": 1
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "dfafc6bf-1434-4267-8e75-0e5356132a37"
+            ],
+            "decision": "ready",
+            "scope": [
+              "English",
+              "French"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.728+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "version": 2
+      },
+      "code": 200,
+      "elapsedMs": 0.314,
+      "output": {
+        "mode": "local",
+        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "question": "Which languages will the pilot signs include?",
+        "session": "b71e2481-fb9d-41ec-bbb1-927ca2e1ae0d",
+        "readAt": "2026-12-25T08:26:52.728Z",
+        "version": 2,
+        "total": 4,
+        "records": [
+          {
+            "id": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "question": "Which languages will the pilot signs include?",
+            "at": "2026-12-25T08:26:52.653Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Customer desk",
+            "quote": "Use English and French.",
+            "scope": [
+              "English",
+              "French"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "question": "Which languages will the pilot signs include?",
+            "at": "2026-12-25T08:26:52.654Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Design brief",
+            "quote": "The mockup contains English only.",
+            "scope": [
+              "English"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "dfafc6bf-1434-4267-8e75-0e5356132a37",
+          "61e85d8d-7e51-4017-adbc-bda897d7f57b"
+        ],
+        "scope": [],
+        "status": "blocked",
+        "reason": "Active sources name different scopes. Resolve the conflict before acting.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.653Z",
+            "tool": "local.append",
+            "source": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.654Z",
+            "tool": "local.append",
+            "source": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.728Z",
+            "tool": "local.read",
+            "retrieved": 4,
+            "through": 2
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "dfafc6bf-1434-4267-8e75-0e5356132a37",
+              "61e85d8d-7e51-4017-adbc-bda897d7f57b"
+            ],
+            "decision": "blocked",
+            "scope": []
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.728+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "version": 3
+      },
+      "code": 200,
+      "elapsedMs": 0.294,
+      "output": {
+        "mode": "local",
+        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "question": "Which languages will the pilot signs include?",
+        "session": "02d358cb-97ea-4931-a316-aa162706e39b",
+        "readAt": "2026-12-25T08:26:52.728Z",
+        "version": 3,
+        "total": 4,
+        "records": [
+          {
+            "id": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "question": "Which languages will the pilot signs include?",
+            "at": "2026-12-25T08:26:52.653Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Customer desk",
+            "quote": "Use English and French.",
+            "scope": [
+              "English",
+              "French"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "question": "Which languages will the pilot signs include?",
+            "at": "2026-12-25T08:26:52.654Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Design brief",
+            "quote": "The mockup contains English only.",
+            "scope": [
+              "English"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "069db59e-357f-41d2-ae71-c9e290d6d39d",
+            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "question": "Which languages will the pilot signs include?",
+            "at": "2026-12-25T08:26:52.654Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Local partner",
+            "quote": "The signed wording is available in English and French.",
+            "scope": [
+              "English",
+              "French"
+            ],
+            "revision": 3,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "dfafc6bf-1434-4267-8e75-0e5356132a37",
+          "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+          "069db59e-357f-41d2-ae71-c9e290d6d39d"
+        ],
+        "scope": [],
+        "status": "blocked",
+        "reason": "Active sources name different scopes. Resolve the conflict before acting.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.653Z",
+            "tool": "local.append",
+            "source": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.654Z",
+            "tool": "local.append",
+            "source": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.654Z",
+            "tool": "local.append",
+            "source": "069db59e-357f-41d2-ae71-c9e290d6d39d",
+            "revision": 3,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.728Z",
+            "tool": "local.read",
+            "retrieved": 4,
+            "through": 3
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "dfafc6bf-1434-4267-8e75-0e5356132a37",
+              "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+              "069db59e-357f-41d2-ae71-c9e290d6d39d"
+            ],
+            "decision": "blocked",
+            "scope": []
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.728+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "version": 4
+      },
+      "code": 200,
+      "elapsedMs": 0.277,
+      "output": {
+        "mode": "local",
+        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "question": "Which languages will the pilot signs include?",
+        "session": "8ca96d34-5cce-4fd2-9cb5-09a382e4832d",
+        "readAt": "2026-12-25T08:26:52.728Z",
+        "version": 4,
+        "total": 4,
+        "records": [
+          {
+            "id": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "question": "Which languages will the pilot signs include?",
+            "at": "2026-12-25T08:26:52.653Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Customer desk",
+            "quote": "Use English and French.",
+            "scope": [
+              "English",
+              "French"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "question": "Which languages will the pilot signs include?",
+            "at": "2026-12-25T08:26:52.654Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Design brief",
+            "quote": "The mockup contains English only.",
+            "scope": [
+              "English"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "069db59e-357f-41d2-ae71-c9e290d6d39d",
+            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "question": "Which languages will the pilot signs include?",
+            "at": "2026-12-25T08:26:52.654Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Local partner",
+            "quote": "The signed wording is available in English and French.",
+            "scope": [
+              "English",
+              "French"
+            ],
+            "revision": 3,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "5cf0dbee-0d3b-4fb2-b4f7-1d268d629b2a",
+            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "question": "Which languages will the pilot signs include?",
+            "at": "2026-12-25T08:26:52.655Z",
+            "kind": "ruling",
+            "replaces": [
+              "dfafc6bf-1434-4267-8e75-0e5356132a37",
+              "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+              "069db59e-357f-41d2-ae71-c9e290d6d39d"
+            ],
+            "title": "Communications owner",
+            "quote": "The approved bilingual proof includes English and French. Print that version.",
+            "scope": [
+              "English",
+              "French"
+            ],
+            "revision": 4,
+            "actor": "project owner",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "5cf0dbee-0d3b-4fb2-b4f7-1d268d629b2a"
+        ],
+        "scope": [
+          "English",
+          "French"
+        ],
+        "status": "ready",
+        "reason": "The owner settled the conflict and replaced all disputed sources.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.653Z",
+            "tool": "local.append",
+            "source": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.654Z",
+            "tool": "local.append",
+            "source": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.654Z",
+            "tool": "local.append",
+            "source": "069db59e-357f-41d2-ae71-c9e290d6d39d",
+            "revision": 3,
+            "replaces": []
+          },
+          {
+            "actor": "project owner",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.655Z",
+            "tool": "local.append",
+            "source": "5cf0dbee-0d3b-4fb2-b4f7-1d268d629b2a",
+            "revision": 4,
+            "replaces": [
+              "dfafc6bf-1434-4267-8e75-0e5356132a37",
+              "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+              "069db59e-357f-41d2-ae71-c9e290d6d39d"
+            ]
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.728Z",
+            "tool": "local.read",
+            "retrieved": 4,
+            "through": 4
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "5cf0dbee-0d3b-4fb2-b4f7-1d268d629b2a"
+            ],
+            "decision": "ready",
+            "scope": [
+              "English",
+              "French"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

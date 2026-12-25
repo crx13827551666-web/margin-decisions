@@ -16,11 +16,13 @@ Replay revision 3 in Margin. Both sources are still active, so the planner withh
 
 Reviewers can export the evidence, revision links, tool calls and outcome for that question alone. A fresh session can reconstruct the decision without the original chat.
 
+The included audit report covers 12 distinct fictional retail decisions. Nine finish with a recommendation and three stay on hold. The planner reproduced all 37 historical revisions. In one case, the service rejected a stale ruling. After a restart the conflict was still visible, and the owner could review it before deciding.
+
 Margin uses deterministic rules for three roles. People supply each quote and the list of stores it supports. In Meko mode, the researcher saves each entry to a dedicated datapack through MCP. The planner reads every page of memory to avoid missing a correction that ranks low in search. It can archive the trace as a Meko artifact for the auditor to retrieve and verify byte for byte.
 
 The demo uses local SQLite. A local test exercised the MCP protocol. Live Meko Cloud verification is still pending.
 
-Codex assisted with development, testing and documentation.
+Codex assisted with development, testing and documentation. The local walkthrough includes AI-generated narration.
 
 ## Challenge
 

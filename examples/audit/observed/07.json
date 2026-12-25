@@ -1,0 +1,647 @@
+{
+  "number": 7,
+  "label": "Courier pickup",
+  "question": "Which pickup windows should appear on the kiosk?",
+  "expected": [],
+  "events": [
+    {
+      "started": "2026-12-25T08:26:52.649+00:00",
+      "action": "record",
+      "request": {
+        "kind": "source",
+        "title": "Store calendar",
+        "quote": "Show 10 AM and 2 PM.",
+        "scope": [
+          "10 AM",
+          "2 PM"
+        ],
+        "question": "Which pickup windows should appear on the kiosk?",
+        "version": 0
+      },
+      "code": 200,
+      "elapsedMs": 0.555,
+      "output": {
+        "mode": "local",
+        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+        "question": "Which pickup windows should appear on the kiosk?",
+        "session": "ed447950-a569-403a-9741-69d8d1d92801",
+        "readAt": "2026-12-25T08:26:52.649Z",
+        "version": 1,
+        "total": 1,
+        "records": [
+          {
+            "id": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "question": "Which pickup windows should appear on the kiosk?",
+            "at": "2026-12-25T08:26:52.649Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Store calendar",
+            "quote": "Show 10 AM and 2 PM.",
+            "scope": [
+              "10 AM",
+              "2 PM"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "d916680d-9a0c-486f-869a-3a66a3ef1b70"
+        ],
+        "scope": [
+          "10 AM",
+          "2 PM"
+        ],
+        "status": "ready",
+        "reason": "One active source defines the current scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.649Z",
+            "tool": "local.append",
+            "source": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.649Z",
+            "tool": "local.read",
+            "retrieved": 1,
+            "through": 1
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "d916680d-9a0c-486f-869a-3a66a3ef1b70"
+            ],
+            "decision": "ready",
+            "scope": [
+              "10 AM",
+              "2 PM"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.649+00:00",
+      "action": "record",
+      "request": {
+        "kind": "source",
+        "title": "Courier sheet",
+        "quote": "The route only supports 2 PM.",
+        "scope": [
+          "2 PM"
+        ],
+        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+        "version": 1
+      },
+      "code": 200,
+      "elapsedMs": 0.683,
+      "output": {
+        "mode": "local",
+        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+        "question": "Which pickup windows should appear on the kiosk?",
+        "session": "7a030359-2daf-4e5a-94ba-b32ef4ca0c92",
+        "readAt": "2026-12-25T08:26:52.650Z",
+        "version": 2,
+        "total": 2,
+        "records": [
+          {
+            "id": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "question": "Which pickup windows should appear on the kiosk?",
+            "at": "2026-12-25T08:26:52.649Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Store calendar",
+            "quote": "Show 10 AM and 2 PM.",
+            "scope": [
+              "10 AM",
+              "2 PM"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
+            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "question": "Which pickup windows should appear on the kiosk?",
+            "at": "2026-12-25T08:26:52.650Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Courier sheet",
+            "quote": "The route only supports 2 PM.",
+            "scope": [
+              "2 PM"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+          "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d"
+        ],
+        "scope": [],
+        "status": "blocked",
+        "reason": "Active sources name different scopes. Resolve the conflict before acting.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.649Z",
+            "tool": "local.append",
+            "source": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.650Z",
+            "tool": "local.append",
+            "source": "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.650Z",
+            "tool": "local.read",
+            "retrieved": 2,
+            "through": 2
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+              "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d"
+            ],
+            "decision": "blocked",
+            "scope": []
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.650+00:00",
+      "action": "record",
+      "request": {
+        "kind": "correction",
+        "title": "Store correction",
+        "quote": "The training calendar was wrong. The store can now offer only 10 AM.",
+        "scope": [
+          "10 AM"
+        ],
+        "target": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+        "version": 2
+      },
+      "code": 200,
+      "elapsedMs": 0.605,
+      "output": {
+        "mode": "local",
+        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+        "question": "Which pickup windows should appear on the kiosk?",
+        "session": "02800c05-7a9a-41b5-92b6-d42949cc14ce",
+        "readAt": "2026-12-25T08:26:52.651Z",
+        "version": 3,
+        "total": 3,
+        "records": [
+          {
+            "id": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "question": "Which pickup windows should appear on the kiosk?",
+            "at": "2026-12-25T08:26:52.649Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Store calendar",
+            "quote": "Show 10 AM and 2 PM.",
+            "scope": [
+              "10 AM",
+              "2 PM"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
+            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "question": "Which pickup windows should appear on the kiosk?",
+            "at": "2026-12-25T08:26:52.650Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Courier sheet",
+            "quote": "The route only supports 2 PM.",
+            "scope": [
+              "2 PM"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "b809a4c8-4f44-437d-aa2e-cc891460217d",
+            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "question": "Which pickup windows should appear on the kiosk?",
+            "at": "2026-12-25T08:26:52.650Z",
+            "kind": "correction",
+            "replaces": [
+              "d916680d-9a0c-486f-869a-3a66a3ef1b70"
+            ],
+            "title": "Store correction",
+            "quote": "The training calendar was wrong. The store can now offer only 10 AM.",
+            "scope": [
+              "10 AM"
+            ],
+            "revision": 3,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
+          "b809a4c8-4f44-437d-aa2e-cc891460217d"
+        ],
+        "scope": [],
+        "status": "blocked",
+        "reason": "Active sources name different scopes. Resolve the conflict before acting.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.649Z",
+            "tool": "local.append",
+            "source": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.650Z",
+            "tool": "local.append",
+            "source": "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.650Z",
+            "tool": "local.append",
+            "source": "b809a4c8-4f44-437d-aa2e-cc891460217d",
+            "revision": 3,
+            "replaces": [
+              "d916680d-9a0c-486f-869a-3a66a3ef1b70"
+            ]
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.651Z",
+            "tool": "local.read",
+            "retrieved": 3,
+            "through": 3
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
+              "b809a4c8-4f44-437d-aa2e-cc891460217d"
+            ],
+            "decision": "blocked",
+            "scope": []
+          }
+        ]
+      }
+    }
+  ],
+  "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+  "replays": [
+    {
+      "started": "2026-12-25T08:26:52.724+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+        "version": 1
+      },
+      "code": 200,
+      "elapsedMs": 0.32,
+      "output": {
+        "mode": "local",
+        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+        "question": "Which pickup windows should appear on the kiosk?",
+        "session": "38df335c-6a4d-4414-aea8-64d5b21481e2",
+        "readAt": "2026-12-25T08:26:52.725Z",
+        "version": 1,
+        "total": 3,
+        "records": [
+          {
+            "id": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "question": "Which pickup windows should appear on the kiosk?",
+            "at": "2026-12-25T08:26:52.649Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Store calendar",
+            "quote": "Show 10 AM and 2 PM.",
+            "scope": [
+              "10 AM",
+              "2 PM"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "d916680d-9a0c-486f-869a-3a66a3ef1b70"
+        ],
+        "scope": [
+          "10 AM",
+          "2 PM"
+        ],
+        "status": "ready",
+        "reason": "One active source defines the current scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.649Z",
+            "tool": "local.append",
+            "source": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.725Z",
+            "tool": "local.read",
+            "retrieved": 3,
+            "through": 1
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "d916680d-9a0c-486f-869a-3a66a3ef1b70"
+            ],
+            "decision": "ready",
+            "scope": [
+              "10 AM",
+              "2 PM"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.725+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+        "version": 2
+      },
+      "code": 200,
+      "elapsedMs": 0.311,
+      "output": {
+        "mode": "local",
+        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+        "question": "Which pickup windows should appear on the kiosk?",
+        "session": "c054979d-b834-486a-8ac8-f467df7ba044",
+        "readAt": "2026-12-25T08:26:52.725Z",
+        "version": 2,
+        "total": 3,
+        "records": [
+          {
+            "id": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "question": "Which pickup windows should appear on the kiosk?",
+            "at": "2026-12-25T08:26:52.649Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Store calendar",
+            "quote": "Show 10 AM and 2 PM.",
+            "scope": [
+              "10 AM",
+              "2 PM"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
+            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "question": "Which pickup windows should appear on the kiosk?",
+            "at": "2026-12-25T08:26:52.650Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Courier sheet",
+            "quote": "The route only supports 2 PM.",
+            "scope": [
+              "2 PM"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+          "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d"
+        ],
+        "scope": [],
+        "status": "blocked",
+        "reason": "Active sources name different scopes. Resolve the conflict before acting.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.649Z",
+            "tool": "local.append",
+            "source": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.650Z",
+            "tool": "local.append",
+            "source": "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.725Z",
+            "tool": "local.read",
+            "retrieved": 3,
+            "through": 2
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+              "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d"
+            ],
+            "decision": "blocked",
+            "scope": []
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.725+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+        "version": 3
+      },
+      "code": 200,
+      "elapsedMs": 0.274,
+      "output": {
+        "mode": "local",
+        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+        "question": "Which pickup windows should appear on the kiosk?",
+        "session": "09b6fabe-8074-4b46-859f-033b3b012fd4",
+        "readAt": "2026-12-25T08:26:52.725Z",
+        "version": 3,
+        "total": 3,
+        "records": [
+          {
+            "id": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "question": "Which pickup windows should appear on the kiosk?",
+            "at": "2026-12-25T08:26:52.649Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Store calendar",
+            "quote": "Show 10 AM and 2 PM.",
+            "scope": [
+              "10 AM",
+              "2 PM"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
+            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "question": "Which pickup windows should appear on the kiosk?",
+            "at": "2026-12-25T08:26:52.650Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Courier sheet",
+            "quote": "The route only supports 2 PM.",
+            "scope": [
+              "2 PM"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "b809a4c8-4f44-437d-aa2e-cc891460217d",
+            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "question": "Which pickup windows should appear on the kiosk?",
+            "at": "2026-12-25T08:26:52.650Z",
+            "kind": "correction",
+            "replaces": [
+              "d916680d-9a0c-486f-869a-3a66a3ef1b70"
+            ],
+            "title": "Store correction",
+            "quote": "The training calendar was wrong. The store can now offer only 10 AM.",
+            "scope": [
+              "10 AM"
+            ],
+            "revision": 3,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
+          "b809a4c8-4f44-437d-aa2e-cc891460217d"
+        ],
+        "scope": [],
+        "status": "blocked",
+        "reason": "Active sources name different scopes. Resolve the conflict before acting.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.649Z",
+            "tool": "local.append",
+            "source": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.650Z",
+            "tool": "local.append",
+            "source": "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.650Z",
+            "tool": "local.append",
+            "source": "b809a4c8-4f44-437d-aa2e-cc891460217d",
+            "revision": 3,
+            "replaces": [
+              "d916680d-9a0c-486f-869a-3a66a3ef1b70"
+            ]
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.725Z",
+            "tool": "local.read",
+            "retrieved": 3,
+            "through": 3
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
+              "b809a4c8-4f44-437d-aa2e-cc891460217d"
+            ],
+            "decision": "blocked",
+            "scope": []
+          }
+        ]
+      }
+    }
+  ]
+}

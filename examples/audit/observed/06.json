@@ -1,0 +1,656 @@
+{
+  "number": 6,
+  "label": "Window display",
+  "question": "Which branches get a new window display on Monday?",
+  "expected": [
+    "Quarry"
+  ],
+  "events": [
+    {
+      "started": "2026-12-25T08:26:52.647+00:00",
+      "action": "record",
+      "request": {
+        "kind": "source",
+        "title": "Creative brief",
+        "quote": "Put the display in Harbor and Quarry.",
+        "scope": [
+          "Harbor",
+          "Quarry"
+        ],
+        "question": "Which branches get a new window display on Monday?",
+        "version": 0
+      },
+      "code": 200,
+      "elapsedMs": 0.557,
+      "output": {
+        "mode": "local",
+        "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+        "question": "Which branches get a new window display on Monday?",
+        "session": "96c90725-8335-4ac7-84f3-6a69ae75183e",
+        "readAt": "2026-12-25T08:26:52.647Z",
+        "version": 1,
+        "total": 1,
+        "records": [
+          {
+            "id": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "question": "Which branches get a new window display on Monday?",
+            "at": "2026-12-25T08:26:52.647Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Creative brief",
+            "quote": "Put the display in Harbor and Quarry.",
+            "scope": [
+              "Harbor",
+              "Quarry"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e"
+        ],
+        "scope": [
+          "Harbor",
+          "Quarry"
+        ],
+        "status": "ready",
+        "reason": "One active source defines the current scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.647Z",
+            "tool": "local.append",
+            "source": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.647Z",
+            "tool": "local.read",
+            "retrieved": 1,
+            "through": 1
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Harbor",
+              "Quarry"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.647+00:00",
+      "action": "record",
+      "request": {
+        "kind": "source",
+        "title": "Installer schedule",
+        "quote": "Only Quarry has a free morning slot.",
+        "scope": [
+          "Quarry"
+        ],
+        "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+        "version": 1
+      },
+      "code": 200,
+      "elapsedMs": 0.602,
+      "output": {
+        "mode": "local",
+        "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+        "question": "Which branches get a new window display on Monday?",
+        "session": "e121999f-b7c6-487f-b229-509e264d41ec",
+        "readAt": "2026-12-25T08:26:52.648Z",
+        "version": 2,
+        "total": 2,
+        "records": [
+          {
+            "id": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "question": "Which branches get a new window display on Monday?",
+            "at": "2026-12-25T08:26:52.647Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Creative brief",
+            "quote": "Put the display in Harbor and Quarry.",
+            "scope": [
+              "Harbor",
+              "Quarry"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "33dde9e1-0bfa-4ca6-93ce-268d25db3751",
+            "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "question": "Which branches get a new window display on Monday?",
+            "at": "2026-12-25T08:26:52.648Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Installer schedule",
+            "quote": "Only Quarry has a free morning slot.",
+            "scope": [
+              "Quarry"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+          "33dde9e1-0bfa-4ca6-93ce-268d25db3751"
+        ],
+        "scope": [],
+        "status": "blocked",
+        "reason": "Active sources name different scopes. Resolve the conflict before acting.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.647Z",
+            "tool": "local.append",
+            "source": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.648Z",
+            "tool": "local.append",
+            "source": "33dde9e1-0bfa-4ca6-93ce-268d25db3751",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.648Z",
+            "tool": "local.read",
+            "retrieved": 2,
+            "through": 2
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+              "33dde9e1-0bfa-4ca6-93ce-268d25db3751"
+            ],
+            "decision": "blocked",
+            "scope": []
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.648+00:00",
+      "action": "record",
+      "request": {
+        "kind": "ruling",
+        "title": "Launch manager",
+        "quote": "Use the booked installer slot at Quarry. Harbor moves to Thursday.",
+        "scope": [
+          "Quarry"
+        ],
+        "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+        "version": 2
+      },
+      "code": 200,
+      "elapsedMs": 0.629,
+      "output": {
+        "mode": "local",
+        "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+        "question": "Which branches get a new window display on Monday?",
+        "session": "7f1b7865-9636-4cb6-808c-2243073f8fbf",
+        "readAt": "2026-12-25T08:26:52.649Z",
+        "version": 3,
+        "total": 3,
+        "records": [
+          {
+            "id": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "question": "Which branches get a new window display on Monday?",
+            "at": "2026-12-25T08:26:52.647Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Creative brief",
+            "quote": "Put the display in Harbor and Quarry.",
+            "scope": [
+              "Harbor",
+              "Quarry"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "33dde9e1-0bfa-4ca6-93ce-268d25db3751",
+            "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "question": "Which branches get a new window display on Monday?",
+            "at": "2026-12-25T08:26:52.648Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Installer schedule",
+            "quote": "Only Quarry has a free morning slot.",
+            "scope": [
+              "Quarry"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "a9b9f8d4-3d93-4efa-82e9-b95101e2658d",
+            "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "question": "Which branches get a new window display on Monday?",
+            "at": "2026-12-25T08:26:52.648Z",
+            "kind": "ruling",
+            "replaces": [
+              "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+              "33dde9e1-0bfa-4ca6-93ce-268d25db3751"
+            ],
+            "title": "Launch manager",
+            "quote": "Use the booked installer slot at Quarry. Harbor moves to Thursday.",
+            "scope": [
+              "Quarry"
+            ],
+            "revision": 3,
+            "actor": "project owner",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "a9b9f8d4-3d93-4efa-82e9-b95101e2658d"
+        ],
+        "scope": [
+          "Quarry"
+        ],
+        "status": "ready",
+        "reason": "The owner settled the conflict and replaced all disputed sources.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.647Z",
+            "tool": "local.append",
+            "source": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.648Z",
+            "tool": "local.append",
+            "source": "33dde9e1-0bfa-4ca6-93ce-268d25db3751",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "project owner",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.648Z",
+            "tool": "local.append",
+            "source": "a9b9f8d4-3d93-4efa-82e9-b95101e2658d",
+            "revision": 3,
+            "replaces": [
+              "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+              "33dde9e1-0bfa-4ca6-93ce-268d25db3751"
+            ]
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.649Z",
+            "tool": "local.read",
+            "retrieved": 3,
+            "through": 3
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "a9b9f8d4-3d93-4efa-82e9-b95101e2658d"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Quarry"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+  "replays": [
+    {
+      "started": "2026-12-25T08:26:52.723+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+        "version": 1
+      },
+      "code": 200,
+      "elapsedMs": 0.308,
+      "output": {
+        "mode": "local",
+        "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+        "question": "Which branches get a new window display on Monday?",
+        "session": "16bd67b5-9f75-43fa-ae5e-9d75c447c6f3",
+        "readAt": "2026-12-25T08:26:52.723Z",
+        "version": 1,
+        "total": 3,
+        "records": [
+          {
+            "id": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "question": "Which branches get a new window display on Monday?",
+            "at": "2026-12-25T08:26:52.647Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Creative brief",
+            "quote": "Put the display in Harbor and Quarry.",
+            "scope": [
+              "Harbor",
+              "Quarry"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e"
+        ],
+        "scope": [
+          "Harbor",
+          "Quarry"
+        ],
+        "status": "ready",
+        "reason": "One active source defines the current scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.647Z",
+            "tool": "local.append",
+            "source": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.723Z",
+            "tool": "local.read",
+            "retrieved": 3,
+            "through": 1
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Harbor",
+              "Quarry"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.723+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+        "version": 2
+      },
+      "code": 200,
+      "elapsedMs": 0.296,
+      "output": {
+        "mode": "local",
+        "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+        "question": "Which branches get a new window display on Monday?",
+        "session": "d4ca5af6-19ac-4a77-a8bf-d2492f68a293",
+        "readAt": "2026-12-25T08:26:52.723Z",
+        "version": 2,
+        "total": 3,
+        "records": [
+          {
+            "id": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "question": "Which branches get a new window display on Monday?",
+            "at": "2026-12-25T08:26:52.647Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Creative brief",
+            "quote": "Put the display in Harbor and Quarry.",
+            "scope": [
+              "Harbor",
+              "Quarry"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "33dde9e1-0bfa-4ca6-93ce-268d25db3751",
+            "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "question": "Which branches get a new window display on Monday?",
+            "at": "2026-12-25T08:26:52.648Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Installer schedule",
+            "quote": "Only Quarry has a free morning slot.",
+            "scope": [
+              "Quarry"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+          "33dde9e1-0bfa-4ca6-93ce-268d25db3751"
+        ],
+        "scope": [],
+        "status": "blocked",
+        "reason": "Active sources name different scopes. Resolve the conflict before acting.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.647Z",
+            "tool": "local.append",
+            "source": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.648Z",
+            "tool": "local.append",
+            "source": "33dde9e1-0bfa-4ca6-93ce-268d25db3751",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.723Z",
+            "tool": "local.read",
+            "retrieved": 3,
+            "through": 2
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+              "33dde9e1-0bfa-4ca6-93ce-268d25db3751"
+            ],
+            "decision": "blocked",
+            "scope": []
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.724+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+        "version": 3
+      },
+      "code": 200,
+      "elapsedMs": 0.338,
+      "output": {
+        "mode": "local",
+        "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+        "question": "Which branches get a new window display on Monday?",
+        "session": "06161498-a05f-4531-b474-90ab8a18ec9a",
+        "readAt": "2026-12-25T08:26:52.724Z",
+        "version": 3,
+        "total": 3,
+        "records": [
+          {
+            "id": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "question": "Which branches get a new window display on Monday?",
+            "at": "2026-12-25T08:26:52.647Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Creative brief",
+            "quote": "Put the display in Harbor and Quarry.",
+            "scope": [
+              "Harbor",
+              "Quarry"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "33dde9e1-0bfa-4ca6-93ce-268d25db3751",
+            "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "question": "Which branches get a new window display on Monday?",
+            "at": "2026-12-25T08:26:52.648Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Installer schedule",
+            "quote": "Only Quarry has a free morning slot.",
+            "scope": [
+              "Quarry"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "a9b9f8d4-3d93-4efa-82e9-b95101e2658d",
+            "caseId": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "question": "Which branches get a new window display on Monday?",
+            "at": "2026-12-25T08:26:52.648Z",
+            "kind": "ruling",
+            "replaces": [
+              "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+              "33dde9e1-0bfa-4ca6-93ce-268d25db3751"
+            ],
+            "title": "Launch manager",
+            "quote": "Use the booked installer slot at Quarry. Harbor moves to Thursday.",
+            "scope": [
+              "Quarry"
+            ],
+            "revision": 3,
+            "actor": "project owner",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "a9b9f8d4-3d93-4efa-82e9-b95101e2658d"
+        ],
+        "scope": [
+          "Quarry"
+        ],
+        "status": "ready",
+        "reason": "The owner settled the conflict and replaced all disputed sources.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.647Z",
+            "tool": "local.append",
+            "source": "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.648Z",
+            "tool": "local.append",
+            "source": "33dde9e1-0bfa-4ca6-93ce-268d25db3751",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "project owner",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.648Z",
+            "tool": "local.append",
+            "source": "a9b9f8d4-3d93-4efa-82e9-b95101e2658d",
+            "revision": 3,
+            "replaces": [
+              "fa68f38b-0e3a-4015-8d09-1b20c0b8b33e",
+              "33dde9e1-0bfa-4ca6-93ce-268d25db3751"
+            ]
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.724Z",
+            "tool": "local.read",
+            "retrieved": 3,
+            "through": 3
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "a9b9f8d4-3d93-4efa-82e9-b95101e2658d"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Quarry"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

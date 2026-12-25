@@ -1,0 +1,697 @@
+{
+  "number": 8,
+  "label": "Deposit bins",
+  "question": "Which branches have space for return bins?",
+  "expected": [
+    "Birch",
+    "Moor"
+  ],
+  "events": [
+    {
+      "started": "2026-12-25T08:26:52.651+00:00",
+      "action": "record",
+      "request": {
+        "kind": "source",
+        "title": "Floor survey",
+        "quote": "Birch, Moor and Bay have room by the doors.",
+        "scope": [
+          "Birch",
+          "Moor",
+          "Bay"
+        ],
+        "question": "Which branches have space for return bins?",
+        "version": 0
+      },
+      "code": 200,
+      "elapsedMs": 0.587,
+      "output": {
+        "mode": "local",
+        "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+        "question": "Which branches have space for return bins?",
+        "session": "0f9c683f-2d4c-43d4-a029-2311b593baad",
+        "readAt": "2026-12-25T08:26:52.651Z",
+        "version": 1,
+        "total": 1,
+        "records": [
+          {
+            "id": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "question": "Which branches have space for return bins?",
+            "at": "2026-12-25T08:26:52.651Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Floor survey",
+            "quote": "Birch, Moor and Bay have room by the doors.",
+            "scope": [
+              "Birch",
+              "Moor",
+              "Bay"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "e34b7fda-3602-4f9d-89cd-610e2f8fff1f"
+        ],
+        "scope": [
+          "Birch",
+          "Moor",
+          "Bay"
+        ],
+        "status": "ready",
+        "reason": "One active source defines the current scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.651Z",
+            "tool": "local.append",
+            "source": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.651Z",
+            "tool": "local.read",
+            "retrieved": 1,
+            "through": 1
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "e34b7fda-3602-4f9d-89cd-610e2f8fff1f"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Birch",
+              "Moor",
+              "Bay"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.651+00:00",
+      "action": "record",
+      "request": {
+        "kind": "correction",
+        "title": "Second measurement",
+        "quote": "Bay needs the doorway clear. Reserve space at Birch and Moor.",
+        "scope": [
+          "Birch",
+          "Moor"
+        ],
+        "target": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+        "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+        "version": 1
+      },
+      "code": 200,
+      "elapsedMs": 0.559,
+      "output": {
+        "mode": "local",
+        "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+        "question": "Which branches have space for return bins?",
+        "session": "0febac52-b1af-496b-a5ef-666e27e8ca2a",
+        "readAt": "2026-12-25T08:26:52.652Z",
+        "version": 2,
+        "total": 2,
+        "records": [
+          {
+            "id": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "question": "Which branches have space for return bins?",
+            "at": "2026-12-25T08:26:52.651Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Floor survey",
+            "quote": "Birch, Moor and Bay have room by the doors.",
+            "scope": [
+              "Birch",
+              "Moor",
+              "Bay"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "7f8809cb-254f-41ed-aa7f-42003760e389",
+            "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "question": "Which branches have space for return bins?",
+            "at": "2026-12-25T08:26:52.652Z",
+            "kind": "correction",
+            "replaces": [
+              "e34b7fda-3602-4f9d-89cd-610e2f8fff1f"
+            ],
+            "title": "Second measurement",
+            "quote": "Bay needs the doorway clear. Reserve space at Birch and Moor.",
+            "scope": [
+              "Birch",
+              "Moor"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "7f8809cb-254f-41ed-aa7f-42003760e389"
+        ],
+        "scope": [
+          "Birch",
+          "Moor"
+        ],
+        "status": "ready",
+        "reason": "The correction replaces the selected source. The original is kept for review.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.651Z",
+            "tool": "local.append",
+            "source": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.652Z",
+            "tool": "local.append",
+            "source": "7f8809cb-254f-41ed-aa7f-42003760e389",
+            "revision": 2,
+            "replaces": [
+              "e34b7fda-3602-4f9d-89cd-610e2f8fff1f"
+            ]
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.652Z",
+            "tool": "local.read",
+            "retrieved": 2,
+            "through": 2
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "7f8809cb-254f-41ed-aa7f-42003760e389"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Birch",
+              "Moor"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.652+00:00",
+      "action": "record",
+      "request": {
+        "kind": "source",
+        "title": "Fittings checklist",
+        "quote": "Moor and Birch fit the new bin frame.",
+        "scope": [
+          "Moor",
+          "Birch"
+        ],
+        "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+        "version": 2
+      },
+      "code": 200,
+      "elapsedMs": 0.601,
+      "output": {
+        "mode": "local",
+        "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+        "question": "Which branches have space for return bins?",
+        "session": "51903493-3751-4b0c-8b23-7b7e51d26680",
+        "readAt": "2026-12-25T08:26:52.653Z",
+        "version": 3,
+        "total": 3,
+        "records": [
+          {
+            "id": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "question": "Which branches have space for return bins?",
+            "at": "2026-12-25T08:26:52.651Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Floor survey",
+            "quote": "Birch, Moor and Bay have room by the doors.",
+            "scope": [
+              "Birch",
+              "Moor",
+              "Bay"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "7f8809cb-254f-41ed-aa7f-42003760e389",
+            "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "question": "Which branches have space for return bins?",
+            "at": "2026-12-25T08:26:52.652Z",
+            "kind": "correction",
+            "replaces": [
+              "e34b7fda-3602-4f9d-89cd-610e2f8fff1f"
+            ],
+            "title": "Second measurement",
+            "quote": "Bay needs the doorway clear. Reserve space at Birch and Moor.",
+            "scope": [
+              "Birch",
+              "Moor"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "ba030f44-003b-4132-bde3-65b3c353ce4f",
+            "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "question": "Which branches have space for return bins?",
+            "at": "2026-12-25T08:26:52.652Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Fittings checklist",
+            "quote": "Moor and Birch fit the new bin frame.",
+            "scope": [
+              "Moor",
+              "Birch"
+            ],
+            "revision": 3,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "7f8809cb-254f-41ed-aa7f-42003760e389",
+          "ba030f44-003b-4132-bde3-65b3c353ce4f"
+        ],
+        "scope": [
+          "Moor",
+          "Birch"
+        ],
+        "status": "ready",
+        "reason": "Every active source names the same scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.651Z",
+            "tool": "local.append",
+            "source": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.652Z",
+            "tool": "local.append",
+            "source": "7f8809cb-254f-41ed-aa7f-42003760e389",
+            "revision": 2,
+            "replaces": [
+              "e34b7fda-3602-4f9d-89cd-610e2f8fff1f"
+            ]
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.652Z",
+            "tool": "local.append",
+            "source": "ba030f44-003b-4132-bde3-65b3c353ce4f",
+            "revision": 3,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.653Z",
+            "tool": "local.read",
+            "retrieved": 3,
+            "through": 3
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "7f8809cb-254f-41ed-aa7f-42003760e389",
+              "ba030f44-003b-4132-bde3-65b3c353ce4f"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Moor",
+              "Birch"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+  "replays": [
+    {
+      "started": "2026-12-25T08:26:52.726+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+        "version": 1
+      },
+      "code": 200,
+      "elapsedMs": 0.321,
+      "output": {
+        "mode": "local",
+        "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+        "question": "Which branches have space for return bins?",
+        "session": "e903aa81-a335-4f67-a781-7e42e8fd83a9",
+        "readAt": "2026-12-25T08:26:52.726Z",
+        "version": 1,
+        "total": 3,
+        "records": [
+          {
+            "id": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "question": "Which branches have space for return bins?",
+            "at": "2026-12-25T08:26:52.651Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Floor survey",
+            "quote": "Birch, Moor and Bay have room by the doors.",
+            "scope": [
+              "Birch",
+              "Moor",
+              "Bay"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "e34b7fda-3602-4f9d-89cd-610e2f8fff1f"
+        ],
+        "scope": [
+          "Birch",
+          "Moor",
+          "Bay"
+        ],
+        "status": "ready",
+        "reason": "One active source defines the current scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.651Z",
+            "tool": "local.append",
+            "source": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.726Z",
+            "tool": "local.read",
+            "retrieved": 3,
+            "through": 1
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "e34b7fda-3602-4f9d-89cd-610e2f8fff1f"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Birch",
+              "Moor",
+              "Bay"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.726+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+        "version": 2
+      },
+      "code": 200,
+      "elapsedMs": 0.416,
+      "output": {
+        "mode": "local",
+        "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+        "question": "Which branches have space for return bins?",
+        "session": "348d05f3-6e44-41a0-9aed-88d99fce9f1a",
+        "readAt": "2026-12-25T08:26:52.726Z",
+        "version": 2,
+        "total": 3,
+        "records": [
+          {
+            "id": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "question": "Which branches have space for return bins?",
+            "at": "2026-12-25T08:26:52.651Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Floor survey",
+            "quote": "Birch, Moor and Bay have room by the doors.",
+            "scope": [
+              "Birch",
+              "Moor",
+              "Bay"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "7f8809cb-254f-41ed-aa7f-42003760e389",
+            "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "question": "Which branches have space for return bins?",
+            "at": "2026-12-25T08:26:52.652Z",
+            "kind": "correction",
+            "replaces": [
+              "e34b7fda-3602-4f9d-89cd-610e2f8fff1f"
+            ],
+            "title": "Second measurement",
+            "quote": "Bay needs the doorway clear. Reserve space at Birch and Moor.",
+            "scope": [
+              "Birch",
+              "Moor"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "7f8809cb-254f-41ed-aa7f-42003760e389"
+        ],
+        "scope": [
+          "Birch",
+          "Moor"
+        ],
+        "status": "ready",
+        "reason": "The correction replaces the selected source. The original is kept for review.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.651Z",
+            "tool": "local.append",
+            "source": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.652Z",
+            "tool": "local.append",
+            "source": "7f8809cb-254f-41ed-aa7f-42003760e389",
+            "revision": 2,
+            "replaces": [
+              "e34b7fda-3602-4f9d-89cd-610e2f8fff1f"
+            ]
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.726Z",
+            "tool": "local.read",
+            "retrieved": 3,
+            "through": 2
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "7f8809cb-254f-41ed-aa7f-42003760e389"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Birch",
+              "Moor"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.727+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+        "version": 3
+      },
+      "code": 200,
+      "elapsedMs": 0.339,
+      "output": {
+        "mode": "local",
+        "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+        "question": "Which branches have space for return bins?",
+        "session": "0c9c5d26-6cd3-48bc-84a1-56872ceccb13",
+        "readAt": "2026-12-25T08:26:52.727Z",
+        "version": 3,
+        "total": 3,
+        "records": [
+          {
+            "id": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "question": "Which branches have space for return bins?",
+            "at": "2026-12-25T08:26:52.651Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Floor survey",
+            "quote": "Birch, Moor and Bay have room by the doors.",
+            "scope": [
+              "Birch",
+              "Moor",
+              "Bay"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "7f8809cb-254f-41ed-aa7f-42003760e389",
+            "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "question": "Which branches have space for return bins?",
+            "at": "2026-12-25T08:26:52.652Z",
+            "kind": "correction",
+            "replaces": [
+              "e34b7fda-3602-4f9d-89cd-610e2f8fff1f"
+            ],
+            "title": "Second measurement",
+            "quote": "Bay needs the doorway clear. Reserve space at Birch and Moor.",
+            "scope": [
+              "Birch",
+              "Moor"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "ba030f44-003b-4132-bde3-65b3c353ce4f",
+            "caseId": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "question": "Which branches have space for return bins?",
+            "at": "2026-12-25T08:26:52.652Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Fittings checklist",
+            "quote": "Moor and Birch fit the new bin frame.",
+            "scope": [
+              "Moor",
+              "Birch"
+            ],
+            "revision": 3,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "7f8809cb-254f-41ed-aa7f-42003760e389",
+          "ba030f44-003b-4132-bde3-65b3c353ce4f"
+        ],
+        "scope": [
+          "Moor",
+          "Birch"
+        ],
+        "status": "ready",
+        "reason": "Every active source names the same scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.651Z",
+            "tool": "local.append",
+            "source": "e34b7fda-3602-4f9d-89cd-610e2f8fff1f",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.652Z",
+            "tool": "local.append",
+            "source": "7f8809cb-254f-41ed-aa7f-42003760e389",
+            "revision": 2,
+            "replaces": [
+              "e34b7fda-3602-4f9d-89cd-610e2f8fff1f"
+            ]
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.652Z",
+            "tool": "local.append",
+            "source": "ba030f44-003b-4132-bde3-65b3c353ce4f",
+            "revision": 3,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.727Z",
+            "tool": "local.read",
+            "retrieved": 3,
+            "through": 3
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "7f8809cb-254f-41ed-aa7f-42003760e389",
+              "ba030f44-003b-4132-bde3-65b3c353ce4f"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Moor",
+              "Birch"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

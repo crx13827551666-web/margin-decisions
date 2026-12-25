@@ -1,0 +1,395 @@
+{
+  "number": 4,
+  "label": "Label printing",
+  "question": "Which counters can print the new shelf labels?",
+  "expected": [
+    "West desk"
+  ],
+  "events": [
+    {
+      "started": "2026-12-25T08:26:52.643+00:00",
+      "action": "record",
+      "request": {
+        "kind": "source",
+        "title": "Printer list",
+        "quote": "East desk and West desk have compatible printers.",
+        "scope": [
+          "East desk",
+          "West desk"
+        ],
+        "question": "Which counters can print the new shelf labels?",
+        "version": 0
+      },
+      "code": 200,
+      "elapsedMs": 0.71,
+      "output": {
+        "mode": "local",
+        "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+        "question": "Which counters can print the new shelf labels?",
+        "session": "6b44132e-88ed-48f3-ae6b-17b1a2a60faa",
+        "readAt": "2026-12-25T08:26:52.644Z",
+        "version": 1,
+        "total": 1,
+        "records": [
+          {
+            "id": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "question": "Which counters can print the new shelf labels?",
+            "at": "2026-12-25T08:26:52.644Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Printer list",
+            "quote": "East desk and West desk have compatible printers.",
+            "scope": [
+              "East desk",
+              "West desk"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "809b470a-88ab-4fda-ad65-0b53efc39df1"
+        ],
+        "scope": [
+          "East desk",
+          "West desk"
+        ],
+        "status": "ready",
+        "reason": "One active source defines the current scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.644Z",
+            "tool": "local.append",
+            "source": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.644Z",
+            "tool": "local.read",
+            "retrieved": 1,
+            "through": 1
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "809b470a-88ab-4fda-ad65-0b53efc39df1"
+            ],
+            "decision": "ready",
+            "scope": [
+              "East desk",
+              "West desk"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.644+00:00",
+      "action": "record",
+      "request": {
+        "kind": "correction",
+        "title": "Print test",
+        "quote": "The East desk printer clipped the bar code. Only West desk passed.",
+        "scope": [
+          "West desk"
+        ],
+        "target": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+        "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+        "version": 1
+      },
+      "code": 200,
+      "elapsedMs": 0.736,
+      "output": {
+        "mode": "local",
+        "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+        "question": "Which counters can print the new shelf labels?",
+        "session": "3a3e5856-6133-4967-b8fb-d9aba4235762",
+        "readAt": "2026-12-25T08:26:52.645Z",
+        "version": 2,
+        "total": 2,
+        "records": [
+          {
+            "id": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "question": "Which counters can print the new shelf labels?",
+            "at": "2026-12-25T08:26:52.644Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Printer list",
+            "quote": "East desk and West desk have compatible printers.",
+            "scope": [
+              "East desk",
+              "West desk"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "1e4a3ade-2719-4a33-a734-2f84a300ba62",
+            "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "question": "Which counters can print the new shelf labels?",
+            "at": "2026-12-25T08:26:52.644Z",
+            "kind": "correction",
+            "replaces": [
+              "809b470a-88ab-4fda-ad65-0b53efc39df1"
+            ],
+            "title": "Print test",
+            "quote": "The East desk printer clipped the bar code. Only West desk passed.",
+            "scope": [
+              "West desk"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "1e4a3ade-2719-4a33-a734-2f84a300ba62"
+        ],
+        "scope": [
+          "West desk"
+        ],
+        "status": "ready",
+        "reason": "The correction replaces the selected source. The original is kept for review.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.644Z",
+            "tool": "local.append",
+            "source": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.644Z",
+            "tool": "local.append",
+            "source": "1e4a3ade-2719-4a33-a734-2f84a300ba62",
+            "revision": 2,
+            "replaces": [
+              "809b470a-88ab-4fda-ad65-0b53efc39df1"
+            ]
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.645Z",
+            "tool": "local.read",
+            "retrieved": 2,
+            "through": 2
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "1e4a3ade-2719-4a33-a734-2f84a300ba62"
+            ],
+            "decision": "ready",
+            "scope": [
+              "West desk"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+  "replays": [
+    {
+      "started": "2026-12-25T08:26:52.720+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+        "version": 1
+      },
+      "code": 200,
+      "elapsedMs": 0.395,
+      "output": {
+        "mode": "local",
+        "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+        "question": "Which counters can print the new shelf labels?",
+        "session": "4d117baf-4ddb-4363-9a13-56453e91c6ac",
+        "readAt": "2026-12-25T08:26:52.720Z",
+        "version": 1,
+        "total": 2,
+        "records": [
+          {
+            "id": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "question": "Which counters can print the new shelf labels?",
+            "at": "2026-12-25T08:26:52.644Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Printer list",
+            "quote": "East desk and West desk have compatible printers.",
+            "scope": [
+              "East desk",
+              "West desk"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "809b470a-88ab-4fda-ad65-0b53efc39df1"
+        ],
+        "scope": [
+          "East desk",
+          "West desk"
+        ],
+        "status": "ready",
+        "reason": "One active source defines the current scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.644Z",
+            "tool": "local.append",
+            "source": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.720Z",
+            "tool": "local.read",
+            "retrieved": 2,
+            "through": 1
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "809b470a-88ab-4fda-ad65-0b53efc39df1"
+            ],
+            "decision": "ready",
+            "scope": [
+              "East desk",
+              "West desk"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.721+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+        "version": 2
+      },
+      "code": 200,
+      "elapsedMs": 0.377,
+      "output": {
+        "mode": "local",
+        "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+        "question": "Which counters can print the new shelf labels?",
+        "session": "440bad85-ece0-46ad-be06-1c5c93fad29f",
+        "readAt": "2026-12-25T08:26:52.721Z",
+        "version": 2,
+        "total": 2,
+        "records": [
+          {
+            "id": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "question": "Which counters can print the new shelf labels?",
+            "at": "2026-12-25T08:26:52.644Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Printer list",
+            "quote": "East desk and West desk have compatible printers.",
+            "scope": [
+              "East desk",
+              "West desk"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "1e4a3ade-2719-4a33-a734-2f84a300ba62",
+            "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "question": "Which counters can print the new shelf labels?",
+            "at": "2026-12-25T08:26:52.644Z",
+            "kind": "correction",
+            "replaces": [
+              "809b470a-88ab-4fda-ad65-0b53efc39df1"
+            ],
+            "title": "Print test",
+            "quote": "The East desk printer clipped the bar code. Only West desk passed.",
+            "scope": [
+              "West desk"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "1e4a3ade-2719-4a33-a734-2f84a300ba62"
+        ],
+        "scope": [
+          "West desk"
+        ],
+        "status": "ready",
+        "reason": "The correction replaces the selected source. The original is kept for review.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.644Z",
+            "tool": "local.append",
+            "source": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.644Z",
+            "tool": "local.append",
+            "source": "1e4a3ade-2719-4a33-a734-2f84a300ba62",
+            "revision": 2,
+            "replaces": [
+              "809b470a-88ab-4fda-ad65-0b53efc39df1"
+            ]
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.721Z",
+            "tool": "local.read",
+            "retrieved": 2,
+            "through": 2
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "1e4a3ade-2719-4a33-a734-2f84a300ba62"
+            ],
+            "decision": "ready",
+            "scope": [
+              "West desk"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

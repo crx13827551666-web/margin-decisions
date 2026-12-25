@@ -8,6 +8,12 @@ Keep a separate journal for each question. A correction retires a specific sourc
 
 Watch two sources put a decision on hold, then rewind the ruling. The recording uses a fictional SQLite case. Live Meko Cloud verification is pending. The video includes AI-generated narration.
 
+## Audit twelve decisions
+
+The [audit report and raw traces](examples/audit/README.md) cover twelve distinct fictional retail decisions. Nine finish with a recommendation, and three stay on hold. Compare decision 01, where a stale approval failed before a restart, with decision 11, where a later report reopened an earlier ruling.
+
+Download the repository and open `examples/audit/Margin-Audit.html` locally. Verify the 37 recorded revisions with `node examples/audit/report.mjs --check`. The report is based on local HTTP responses. It includes the submitted evidence, source links, observed request timings and the planner’s decision for each turn.
+
 ## Why did Orchard drop out?
 
 Read [the two active claims at revision 3](examples/v3-replayed.json) and [the owner’s ruling at revision 4](examples/v4-restored.json). Both examples come from the same fictional SQLite case, after a restart. In v3 the pilot is on hold. In v4 only Harbor and Linden proceed. [Follow the evidence through both restarts](examples/README.md).

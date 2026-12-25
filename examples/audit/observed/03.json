@@ -1,0 +1,383 @@
+{
+  "number": 3,
+  "label": "Scanner loan",
+  "question": "Which sites should receive the two loan scanners?",
+  "expected": [],
+  "events": [
+    {
+      "started": "2026-12-25T08:26:52.642+00:00",
+      "action": "record",
+      "request": {
+        "kind": "source",
+        "title": "Repairs queue",
+        "quote": "Quarry and Bay have the oldest broken scanners.",
+        "scope": [
+          "Quarry",
+          "Bay"
+        ],
+        "question": "Which sites should receive the two loan scanners?",
+        "version": 0
+      },
+      "code": 200,
+      "elapsedMs": 0.834,
+      "output": {
+        "mode": "local",
+        "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+        "question": "Which sites should receive the two loan scanners?",
+        "session": "5a9261fa-618d-4a72-b4d6-825fd6054982",
+        "readAt": "2026-12-25T08:26:52.643Z",
+        "version": 1,
+        "total": 1,
+        "records": [
+          {
+            "id": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "question": "Which sites should receive the two loan scanners?",
+            "at": "2026-12-25T08:26:52.642Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Repairs queue",
+            "quote": "Quarry and Bay have the oldest broken scanners.",
+            "scope": [
+              "Quarry",
+              "Bay"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "44fa59ec-a433-4bf1-aaa0-370ce805accf"
+        ],
+        "scope": [
+          "Quarry",
+          "Bay"
+        ],
+        "status": "ready",
+        "reason": "One active source defines the current scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.642Z",
+            "tool": "local.append",
+            "source": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.643Z",
+            "tool": "local.read",
+            "retrieved": 1,
+            "through": 1
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "44fa59ec-a433-4bf1-aaa0-370ce805accf"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Quarry",
+              "Bay"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.643+00:00",
+      "action": "record",
+      "request": {
+        "kind": "source",
+        "title": "Peak season request",
+        "quote": "Reserve both units for Harbor and Bay this weekend.",
+        "scope": [
+          "Harbor",
+          "Bay"
+        ],
+        "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+        "version": 1
+      },
+      "code": 200,
+      "elapsedMs": 0.703,
+      "output": {
+        "mode": "local",
+        "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+        "question": "Which sites should receive the two loan scanners?",
+        "session": "452cc20a-2096-4ab8-8ee3-1ec6c031cb1f",
+        "readAt": "2026-12-25T08:26:52.643Z",
+        "version": 2,
+        "total": 2,
+        "records": [
+          {
+            "id": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "question": "Which sites should receive the two loan scanners?",
+            "at": "2026-12-25T08:26:52.642Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Repairs queue",
+            "quote": "Quarry and Bay have the oldest broken scanners.",
+            "scope": [
+              "Quarry",
+              "Bay"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "06c16bab-62d8-4909-a5e9-b79e3fe35c17",
+            "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "question": "Which sites should receive the two loan scanners?",
+            "at": "2026-12-25T08:26:52.643Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Peak season request",
+            "quote": "Reserve both units for Harbor and Bay this weekend.",
+            "scope": [
+              "Harbor",
+              "Bay"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+          "06c16bab-62d8-4909-a5e9-b79e3fe35c17"
+        ],
+        "scope": [],
+        "status": "blocked",
+        "reason": "Active sources name different scopes. Resolve the conflict before acting.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.642Z",
+            "tool": "local.append",
+            "source": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.643Z",
+            "tool": "local.append",
+            "source": "06c16bab-62d8-4909-a5e9-b79e3fe35c17",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.643Z",
+            "tool": "local.read",
+            "retrieved": 2,
+            "through": 2
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+              "06c16bab-62d8-4909-a5e9-b79e3fe35c17"
+            ],
+            "decision": "blocked",
+            "scope": []
+          }
+        ]
+      }
+    }
+  ],
+  "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+  "replays": [
+    {
+      "started": "2026-12-25T08:26:52.719+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+        "version": 1
+      },
+      "code": 200,
+      "elapsedMs": 0.475,
+      "output": {
+        "mode": "local",
+        "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+        "question": "Which sites should receive the two loan scanners?",
+        "session": "dbd6dd97-61fc-45d5-8292-67559b53cc87",
+        "readAt": "2026-12-25T08:26:52.719Z",
+        "version": 1,
+        "total": 2,
+        "records": [
+          {
+            "id": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "question": "Which sites should receive the two loan scanners?",
+            "at": "2026-12-25T08:26:52.642Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Repairs queue",
+            "quote": "Quarry and Bay have the oldest broken scanners.",
+            "scope": [
+              "Quarry",
+              "Bay"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "44fa59ec-a433-4bf1-aaa0-370ce805accf"
+        ],
+        "scope": [
+          "Quarry",
+          "Bay"
+        ],
+        "status": "ready",
+        "reason": "One active source defines the current scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.642Z",
+            "tool": "local.append",
+            "source": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.719Z",
+            "tool": "local.read",
+            "retrieved": 2,
+            "through": 1
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "44fa59ec-a433-4bf1-aaa0-370ce805accf"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Quarry",
+              "Bay"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.719+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+        "version": 2
+      },
+      "code": 200,
+      "elapsedMs": 0.46,
+      "output": {
+        "mode": "local",
+        "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+        "question": "Which sites should receive the two loan scanners?",
+        "session": "58cee73b-229b-4e3c-9edc-89421013be48",
+        "readAt": "2026-12-25T08:26:52.720Z",
+        "version": 2,
+        "total": 2,
+        "records": [
+          {
+            "id": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "question": "Which sites should receive the two loan scanners?",
+            "at": "2026-12-25T08:26:52.642Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Repairs queue",
+            "quote": "Quarry and Bay have the oldest broken scanners.",
+            "scope": [
+              "Quarry",
+              "Bay"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "06c16bab-62d8-4909-a5e9-b79e3fe35c17",
+            "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "question": "Which sites should receive the two loan scanners?",
+            "at": "2026-12-25T08:26:52.643Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Peak season request",
+            "quote": "Reserve both units for Harbor and Bay this weekend.",
+            "scope": [
+              "Harbor",
+              "Bay"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+          "06c16bab-62d8-4909-a5e9-b79e3fe35c17"
+        ],
+        "scope": [],
+        "status": "blocked",
+        "reason": "Active sources name different scopes. Resolve the conflict before acting.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.642Z",
+            "tool": "local.append",
+            "source": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.643Z",
+            "tool": "local.append",
+            "source": "06c16bab-62d8-4909-a5e9-b79e3fe35c17",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.720Z",
+            "tool": "local.read",
+            "retrieved": 2,
+            "through": 2
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+              "06c16bab-62d8-4909-a5e9-b79e3fe35c17"
+            ],
+            "decision": "blocked",
+            "scope": []
+          }
+        ]
+      }
+    }
+  ]
+}

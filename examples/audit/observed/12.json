@@ -1,0 +1,1011 @@
+{
+  "number": 12,
+  "label": "Sample pack",
+  "question": "Which product families belong in the sample box?",
+  "expected": [
+    "Tea",
+    "Cocoa"
+  ],
+  "events": [
+    {
+      "started": "2026-12-25T08:26:52.660+00:00",
+      "action": "record",
+      "request": {
+        "kind": "source",
+        "title": "Buyer note",
+        "quote": "Include Tea and Coffee.",
+        "scope": [
+          "Tea",
+          "Coffee"
+        ],
+        "question": "Which product families belong in the sample box?",
+        "version": 0
+      },
+      "code": 200,
+      "elapsedMs": 0.952,
+      "output": {
+        "mode": "local",
+        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "question": "Which product families belong in the sample box?",
+        "session": "873784ce-7e19-4872-b138-0a72c0605f97",
+        "readAt": "2026-12-25T08:26:52.661Z",
+        "version": 1,
+        "total": 1,
+        "records": [
+          {
+            "id": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "question": "Which product families belong in the sample box?",
+            "at": "2026-12-25T08:26:52.660Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Buyer note",
+            "quote": "Include Tea and Coffee.",
+            "scope": [
+              "Tea",
+              "Coffee"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+        ],
+        "scope": [
+          "Tea",
+          "Coffee"
+        ],
+        "status": "ready",
+        "reason": "One active source defines the current scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.660Z",
+            "tool": "local.append",
+            "source": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.661Z",
+            "tool": "local.read",
+            "retrieved": 1,
+            "through": 1
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Tea",
+              "Coffee"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.661+00:00",
+      "action": "record",
+      "request": {
+        "kind": "source",
+        "title": "Stock count",
+        "quote": "Only Tea and Cocoa have enough samples.",
+        "scope": [
+          "Tea",
+          "Cocoa"
+        ],
+        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "version": 1
+      },
+      "code": 200,
+      "elapsedMs": 0.64,
+      "output": {
+        "mode": "local",
+        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "question": "Which product families belong in the sample box?",
+        "session": "7882fa27-82e2-45b8-8cae-53dfaea5ad48",
+        "readAt": "2026-12-25T08:26:52.662Z",
+        "version": 2,
+        "total": 2,
+        "records": [
+          {
+            "id": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "question": "Which product families belong in the sample box?",
+            "at": "2026-12-25T08:26:52.660Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Buyer note",
+            "quote": "Include Tea and Coffee.",
+            "scope": [
+              "Tea",
+              "Coffee"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "question": "Which product families belong in the sample box?",
+            "at": "2026-12-25T08:26:52.661Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Stock count",
+            "quote": "Only Tea and Cocoa have enough samples.",
+            "scope": [
+              "Tea",
+              "Cocoa"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+          "3c0c0e65-3ada-4053-87a6-a647b0c9753c"
+        ],
+        "scope": [],
+        "status": "blocked",
+        "reason": "Active sources name different scopes. Resolve the conflict before acting.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.660Z",
+            "tool": "local.append",
+            "source": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.661Z",
+            "tool": "local.append",
+            "source": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.662Z",
+            "tool": "local.read",
+            "retrieved": 2,
+            "through": 2
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+              "3c0c0e65-3ada-4053-87a6-a647b0c9753c"
+            ],
+            "decision": "blocked",
+            "scope": []
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.662+00:00",
+      "action": "record",
+      "request": {
+        "kind": "correction",
+        "title": "Buyer revision",
+        "quote": "Coffee ran out. Tea and Cocoa are approved.",
+        "scope": [
+          "Tea",
+          "Cocoa"
+        ],
+        "target": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "version": 2
+      },
+      "code": 200,
+      "elapsedMs": 0.66,
+      "output": {
+        "mode": "local",
+        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "question": "Which product families belong in the sample box?",
+        "session": "7a9e8068-a659-48cb-b980-34fd0b7a1063",
+        "readAt": "2026-12-25T08:26:52.662Z",
+        "version": 3,
+        "total": 3,
+        "records": [
+          {
+            "id": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "question": "Which product families belong in the sample box?",
+            "at": "2026-12-25T08:26:52.660Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Buyer note",
+            "quote": "Include Tea and Coffee.",
+            "scope": [
+              "Tea",
+              "Coffee"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "question": "Which product families belong in the sample box?",
+            "at": "2026-12-25T08:26:52.661Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Stock count",
+            "quote": "Only Tea and Cocoa have enough samples.",
+            "scope": [
+              "Tea",
+              "Cocoa"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
+            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "question": "Which product families belong in the sample box?",
+            "at": "2026-12-25T08:26:52.662Z",
+            "kind": "correction",
+            "replaces": [
+              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+            ],
+            "title": "Buyer revision",
+            "quote": "Coffee ran out. Tea and Cocoa are approved.",
+            "scope": [
+              "Tea",
+              "Cocoa"
+            ],
+            "revision": 3,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+          "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44"
+        ],
+        "scope": [
+          "Tea",
+          "Cocoa"
+        ],
+        "status": "ready",
+        "reason": "Every active source names the same scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.660Z",
+            "tool": "local.append",
+            "source": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.661Z",
+            "tool": "local.append",
+            "source": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.662Z",
+            "tool": "local.append",
+            "source": "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
+            "revision": 3,
+            "replaces": [
+              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+            ]
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.662Z",
+            "tool": "local.read",
+            "retrieved": 3,
+            "through": 3
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+              "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Tea",
+              "Cocoa"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.663+00:00",
+      "action": "record",
+      "request": {
+        "kind": "source",
+        "title": "Packing slip",
+        "quote": "Cocoa and Tea are in the sealed carton.",
+        "scope": [
+          "Cocoa",
+          "Tea"
+        ],
+        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "version": 3
+      },
+      "code": 200,
+      "elapsedMs": 0.615,
+      "output": {
+        "mode": "local",
+        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "question": "Which product families belong in the sample box?",
+        "session": "bac53318-3045-4630-9851-5ec0ab2dec20",
+        "readAt": "2026-12-25T08:26:52.663Z",
+        "version": 4,
+        "total": 4,
+        "records": [
+          {
+            "id": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "question": "Which product families belong in the sample box?",
+            "at": "2026-12-25T08:26:52.660Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Buyer note",
+            "quote": "Include Tea and Coffee.",
+            "scope": [
+              "Tea",
+              "Coffee"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "question": "Which product families belong in the sample box?",
+            "at": "2026-12-25T08:26:52.661Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Stock count",
+            "quote": "Only Tea and Cocoa have enough samples.",
+            "scope": [
+              "Tea",
+              "Cocoa"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
+            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "question": "Which product families belong in the sample box?",
+            "at": "2026-12-25T08:26:52.662Z",
+            "kind": "correction",
+            "replaces": [
+              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+            ],
+            "title": "Buyer revision",
+            "quote": "Coffee ran out. Tea and Cocoa are approved.",
+            "scope": [
+              "Tea",
+              "Cocoa"
+            ],
+            "revision": 3,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "f8fc5889-0b1b-4c2d-b516-ae3310588d9e",
+            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "question": "Which product families belong in the sample box?",
+            "at": "2026-12-25T08:26:52.663Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Packing slip",
+            "quote": "Cocoa and Tea are in the sealed carton.",
+            "scope": [
+              "Cocoa",
+              "Tea"
+            ],
+            "revision": 4,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+          "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
+          "f8fc5889-0b1b-4c2d-b516-ae3310588d9e"
+        ],
+        "scope": [
+          "Cocoa",
+          "Tea"
+        ],
+        "status": "ready",
+        "reason": "Every active source names the same scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.660Z",
+            "tool": "local.append",
+            "source": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.661Z",
+            "tool": "local.append",
+            "source": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.662Z",
+            "tool": "local.append",
+            "source": "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
+            "revision": 3,
+            "replaces": [
+              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+            ]
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.663Z",
+            "tool": "local.append",
+            "source": "f8fc5889-0b1b-4c2d-b516-ae3310588d9e",
+            "revision": 4,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.663Z",
+            "tool": "local.read",
+            "retrieved": 4,
+            "through": 4
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+              "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
+              "f8fc5889-0b1b-4c2d-b516-ae3310588d9e"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Cocoa",
+              "Tea"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+  "replays": [
+    {
+      "started": "2026-12-25T08:26:52.732+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "version": 1
+      },
+      "code": 200,
+      "elapsedMs": 0.321,
+      "output": {
+        "mode": "local",
+        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "question": "Which product families belong in the sample box?",
+        "session": "a43be317-6a7a-419d-a36b-f7f18c0a3192",
+        "readAt": "2026-12-25T08:26:52.733Z",
+        "version": 1,
+        "total": 4,
+        "records": [
+          {
+            "id": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "question": "Which product families belong in the sample box?",
+            "at": "2026-12-25T08:26:52.660Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Buyer note",
+            "quote": "Include Tea and Coffee.",
+            "scope": [
+              "Tea",
+              "Coffee"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+        ],
+        "scope": [
+          "Tea",
+          "Coffee"
+        ],
+        "status": "ready",
+        "reason": "One active source defines the current scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.660Z",
+            "tool": "local.append",
+            "source": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.733Z",
+            "tool": "local.read",
+            "retrieved": 4,
+            "through": 1
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Tea",
+              "Coffee"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.733+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "version": 2
+      },
+      "code": 200,
+      "elapsedMs": 0.295,
+      "output": {
+        "mode": "local",
+        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "question": "Which product families belong in the sample box?",
+        "session": "db9e6e19-a129-4c95-bf8c-4fe4e07389d8",
+        "readAt": "2026-12-25T08:26:52.733Z",
+        "version": 2,
+        "total": 4,
+        "records": [
+          {
+            "id": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "question": "Which product families belong in the sample box?",
+            "at": "2026-12-25T08:26:52.660Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Buyer note",
+            "quote": "Include Tea and Coffee.",
+            "scope": [
+              "Tea",
+              "Coffee"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "question": "Which product families belong in the sample box?",
+            "at": "2026-12-25T08:26:52.661Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Stock count",
+            "quote": "Only Tea and Cocoa have enough samples.",
+            "scope": [
+              "Tea",
+              "Cocoa"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+          "3c0c0e65-3ada-4053-87a6-a647b0c9753c"
+        ],
+        "scope": [],
+        "status": "blocked",
+        "reason": "Active sources name different scopes. Resolve the conflict before acting.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.660Z",
+            "tool": "local.append",
+            "source": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.661Z",
+            "tool": "local.append",
+            "source": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.733Z",
+            "tool": "local.read",
+            "retrieved": 4,
+            "through": 2
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+              "3c0c0e65-3ada-4053-87a6-a647b0c9753c"
+            ],
+            "decision": "blocked",
+            "scope": []
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.733+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "version": 3
+      },
+      "code": 200,
+      "elapsedMs": 0.266,
+      "output": {
+        "mode": "local",
+        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "question": "Which product families belong in the sample box?",
+        "session": "41a1c86c-4a7b-46b0-9483-9efee609375b",
+        "readAt": "2026-12-25T08:26:52.733Z",
+        "version": 3,
+        "total": 4,
+        "records": [
+          {
+            "id": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "question": "Which product families belong in the sample box?",
+            "at": "2026-12-25T08:26:52.660Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Buyer note",
+            "quote": "Include Tea and Coffee.",
+            "scope": [
+              "Tea",
+              "Coffee"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "question": "Which product families belong in the sample box?",
+            "at": "2026-12-25T08:26:52.661Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Stock count",
+            "quote": "Only Tea and Cocoa have enough samples.",
+            "scope": [
+              "Tea",
+              "Cocoa"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
+            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "question": "Which product families belong in the sample box?",
+            "at": "2026-12-25T08:26:52.662Z",
+            "kind": "correction",
+            "replaces": [
+              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+            ],
+            "title": "Buyer revision",
+            "quote": "Coffee ran out. Tea and Cocoa are approved.",
+            "scope": [
+              "Tea",
+              "Cocoa"
+            ],
+            "revision": 3,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+          "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44"
+        ],
+        "scope": [
+          "Tea",
+          "Cocoa"
+        ],
+        "status": "ready",
+        "reason": "Every active source names the same scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.660Z",
+            "tool": "local.append",
+            "source": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.661Z",
+            "tool": "local.append",
+            "source": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.662Z",
+            "tool": "local.append",
+            "source": "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
+            "revision": 3,
+            "replaces": [
+              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+            ]
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.733Z",
+            "tool": "local.read",
+            "retrieved": 4,
+            "through": 3
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+              "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Tea",
+              "Cocoa"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "started": "2026-12-25T08:26:52.733+00:00",
+      "action": "plan",
+      "request": {
+        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "version": 4
+      },
+      "code": 200,
+      "elapsedMs": 0.248,
+      "output": {
+        "mode": "local",
+        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "question": "Which product families belong in the sample box?",
+        "session": "bd9c67f0-7dd9-4d50-91bf-7efa8655d81c",
+        "readAt": "2026-12-25T08:26:52.734Z",
+        "version": 4,
+        "total": 4,
+        "records": [
+          {
+            "id": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "question": "Which product families belong in the sample box?",
+            "at": "2026-12-25T08:26:52.660Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Buyer note",
+            "quote": "Include Tea and Coffee.",
+            "scope": [
+              "Tea",
+              "Coffee"
+            ],
+            "revision": 1,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "question": "Which product families belong in the sample box?",
+            "at": "2026-12-25T08:26:52.661Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Stock count",
+            "quote": "Only Tea and Cocoa have enough samples.",
+            "scope": [
+              "Tea",
+              "Cocoa"
+            ],
+            "revision": 2,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
+            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "question": "Which product families belong in the sample box?",
+            "at": "2026-12-25T08:26:52.662Z",
+            "kind": "correction",
+            "replaces": [
+              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+            ],
+            "title": "Buyer revision",
+            "quote": "Coffee ran out. Tea and Cocoa are approved.",
+            "scope": [
+              "Tea",
+              "Cocoa"
+            ],
+            "revision": 3,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          },
+          {
+            "id": "f8fc5889-0b1b-4c2d-b516-ae3310588d9e",
+            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "question": "Which product families belong in the sample box?",
+            "at": "2026-12-25T08:26:52.663Z",
+            "kind": "source",
+            "replaces": [],
+            "title": "Packing slip",
+            "quote": "Cocoa and Tea are in the sealed carton.",
+            "scope": [
+              "Cocoa",
+              "Tea"
+            ],
+            "revision": 4,
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "tool": "local.append"
+          }
+        ],
+        "current": [
+          "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+          "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
+          "f8fc5889-0b1b-4c2d-b516-ae3310588d9e"
+        ],
+        "scope": [
+          "Cocoa",
+          "Tea"
+        ],
+        "status": "ready",
+        "reason": "Every active source names the same scope.",
+        "trace": [
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.660Z",
+            "tool": "local.append",
+            "source": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "revision": 1,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.661Z",
+            "tool": "local.append",
+            "source": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+            "revision": 2,
+            "replaces": []
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.662Z",
+            "tool": "local.append",
+            "source": "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
+            "revision": 3,
+            "replaces": [
+              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+            ]
+          },
+          {
+            "actor": "researcher",
+            "writer": "margin-researcher",
+            "at": "2026-12-25T08:26:52.663Z",
+            "tool": "local.append",
+            "source": "f8fc5889-0b1b-4c2d-b516-ae3310588d9e",
+            "revision": 4,
+            "replaces": []
+          },
+          {
+            "actor": "margin-planner",
+            "at": "2026-12-25T08:26:52.734Z",
+            "tool": "local.read",
+            "retrieved": 4,
+            "through": 4
+          },
+          {
+            "actor": "margin-planner",
+            "rule": "explicit supersession, then compare active sets",
+            "active": [
+              "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+              "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
+              "f8fc5889-0b1b-4c2d-b516-ae3310588d9e"
+            ],
+            "decision": "ready",
+            "scope": [
+              "Cocoa",
+              "Tea"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
