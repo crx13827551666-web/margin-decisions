@@ -4,6 +4,10 @@ Margin answers a practical research question. Which people, sites or features be
 
 Keep a separate journal for each question. A correction retires a specific source. Independent sources that disagree put the decision on hold. An owner can resolve the conflict without losing the earlier record. Open a new planning session or replay any revision to see why the scope changed.
 
+[Watch the local demo, 1 min 16 s (MP4)](https://raw.githubusercontent.com/crx13827551666-web/margin-decisions/main/demo/Margin-Local-Demo.mp4) · [English captions (SRT)](https://raw.githubusercontent.com/crx13827551666-web/margin-decisions/main/demo/Margin-Local-Demo.en.srt)
+
+Watch two sources put a decision on hold, then rewind the ruling. The recording uses a fictional SQLite case. Live Meko Cloud verification is pending. The video includes AI-generated narration.
+
 ## Why did Orchard drop out?
 
 Read [the two active claims at revision 3](examples/v3-replayed.json) and [the owner’s ruling at revision 4](examples/v4-restored.json). Both examples come from the same fictional SQLite case, after a restart. In v3 the pilot is on hold. In v4 only Harbor and Linden proceed. [Follow the evidence through both restarts](examples/README.md).
