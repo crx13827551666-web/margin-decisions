@@ -1,0 +1,91 @@
+1
+00:00:00,280 --> 00:00:04,650
+Why did Orchard miss the pilot when
+the regional team picked only Orchard?
+
+2
+00:00:05,050 --> 00:00:08,900
+Open Margin, and you can retrace that decision.
+
+3
+00:00:09,350 --> 00:00:13,850
+This local demo uses fictional stores. We start with a question.
+
+4
+00:00:14,150 --> 00:00:17,350
+Which stores should join our inventory pilot?
+
+5
+00:00:17,700 --> 00:00:21,950
+Operations says all three. Then a correction comes in.
+
+6
+00:00:22,280 --> 00:00:25,340
+Orchard needs more training.
+
+7
+00:00:25,620 --> 00:00:30,060
+The correction replaces the list.
+It keeps the original quote on file.
+
+8
+00:00:30,550 --> 00:00:34,860
+Now the regional brief says to start with Orchard alone.
+
+9
+00:00:35,300 --> 00:00:39,430
+It's a separate source. Both claims are still active.
+
+10
+00:00:39,950 --> 00:00:43,160
+So the planner puts the decision on hold.
+
+11
+00:00:43,550 --> 00:00:48,520
+The pilot owner confirms that only
+Harbor and Linden have trained staff.
+
+12
+00:00:48,950 --> 00:00:54,200
+Replay version three. Even after the ruling,
+you can see exactly why the planner stopped.
+
+13
+00:00:54,720 --> 00:00:59,670
+Here are two exports from one case, after restarting the server.
+
+14
+00:01:00,000 --> 00:01:04,470
+Version three shows the conflict.
+Version four links both claims to the ruling.
+
+15
+00:01:05,140 --> 00:01:09,760
+Now watch the same pilot in a separate test on Meko Cloud.
+
+16
+00:01:10,110 --> 00:01:14,580
+An outdated approval failed. Even after
+a restart, the conflict was still there.
+
+17
+00:01:14,930 --> 00:01:19,170
+The owner reviewed both claims and approved Harbor and Linden.
+
+18
+00:01:19,630 --> 00:01:23,870
+The auditor retrieved the archived
+decision and checked every byte.
+
+19
+00:01:24,360 --> 00:01:29,630
+Open the audit report to explore twelve
+decisions and thirty-seven revisions.
+
+20
+00:01:30,040 --> 00:01:33,920
+Nine decisions are ready. Three still need an owner.
+
+21
+00:01:34,400 --> 00:01:39,250
+Try case eleven. Can you spot the new evidence that reopened it?

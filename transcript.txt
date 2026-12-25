@@ -1,0 +1,44 @@
+Margin | Why did Orchard miss the pilot?
+English transcript
+
+Why did Orchard miss the pilot when the regional team picked only Orchard?
+
+Open Margin, and you can retrace that decision.
+
+This local demo uses fictional stores. We start with a question.
+
+Which stores should join our inventory pilot?
+
+Operations says all three. Then a correction comes in.
+
+Orchard needs more training.
+
+The correction replaces the list. It keeps the original quote on file.
+
+Now the regional brief says to start with Orchard alone.
+
+It's a separate source. Both claims are still active.
+
+So the planner puts the decision on hold.
+
+The pilot owner confirms that only Harbor and Linden have trained staff.
+
+Replay version three. Even after the ruling, you can see exactly why the planner stopped.
+
+Here are two exports from one case, after restarting the server.
+
+Version three shows the conflict. Version four links both claims to the ruling.
+
+Now watch the same pilot in a separate test on Meko Cloud.
+
+An outdated approval failed. Even after a restart, the conflict was still there.
+
+The owner reviewed both claims and approved Harbor and Linden.
+
+The auditor retrieved the archived decision and checked every byte.
+
+Open the audit report to explore twelve decisions and thirty-seven revisions.
+
+Nine decisions are ready. Three still need an owner.
+
+Try case eleven. Can you spot the new evidence that reopened it?

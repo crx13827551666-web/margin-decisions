@@ -1,0 +1,463 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Margin · The Orchard decision</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5eb;color:#153f38;font-family:-apple-system,BlinkMacSystemFont,Arial,sans-serif;font-size:16px;line-height:1.48}
+main{max-width:1070px;margin:auto;padding:28px clamp(18px,4.2vw,52px)}
+header,section>div,.meta,.outcome{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-bottom:1px solid #b7c7bb;padding-bottom:15px}
+header b{font:700 27px Georgia,serif;letter-spacing:-1px}header b i{display:inline-block;width:5px;height:17px;background:#b27a2a;box-shadow:8px -3px #b27a2a,16px -6px #b27a2a;margin-right:26px;transform:skewY(-14deg)}
+.k,header span{font:600 11.5px ui-monospace,Menlo,monospace;letter-spacing:1.3px;text-transform:uppercase}h1{font:normal clamp(34px,4.9vw,58px)/1.08 Georgia,serif;letter-spacing:-1.3px;margin:30px 0 12px}p{margin:0 0 18px}main>p{max-width:730px;color:#405a50}
+input[type=radio]{position:absolute;opacity:0}nav{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:24px 0 14px}label{border:1px solid #bac9c0;padding:15px 16px;cursor:pointer;font-size:15px;font-weight:600;border-radius:7px}label:hover{background:#e3e9dd}label span{color:#67766d;font-size:12px;display:block;letter-spacing:1.3px;margin-bottom:3px}
+section{display:none}section>div{align-items:stretch}article{flex:1;min-width:0;padding:24px;border:1px solid #d6ded3;background:#fffef9;border-radius:10px}
+aside{color:#f8fbf0;padding:26px;flex:0 0 39%;background:#14473e;border-radius:10px;display:flex;flex-direction:column}aside.hold{background:#573924}aside .k{color:#ffda97}h2{font:normal 32px/1.12 Georgia,serif;letter-spacing:-.5px;margin:23px 0 13px}h3{margin:0;font:bold 18px Georgia,serif}
+blockquote{margin:6px 0;font:19px/1.4 Georgia,serif}.src{border-top:1px solid #e2e3d9;padding:16px 0 3px;margin-top:12px}.old{color:#65746c}small{font-size:13px}.meta{align-items:baseline;flex-wrap:wrap;gap:5px 12px}.meta small{font-family:Menlo,monospace;font-size:11px;letter-spacing:.4px}.outcome{margin-top:auto;padding-top:17px;border-top:1px solid #ffffff38;align-items:baseline}
+aside p{color:#e5e9de}strong{display:block}details{margin:13px 0;background:#fffef9;border:1px solid #d6ded3;border-radius:8px;padding:15px 20px}summary{cursor:pointer;font-weight:600}pre{max-height:360px;overflow:auto;white-space:pre-wrap;word-break:break-word;color:#163f35;font-size:12px}footer{font-size:13px;color:#52675f;padding:8px 0 14px}footer p{margin:0 0 6px}footer a{color:inherit}
+@media(max-width:680px){header span{font-size:10px;text-align:right;max-width:190px}nav{grid-template-columns:1fr 1fr}label{padding:10px 12px}section>div{flex-direction:column-reverse}aside,article{padding:19px}aside{flex:auto}h2{margin-top:15px}}
+#r1:checked~section.s1{display:block}#r1:checked~nav label[for=r1]{background:#103d35;color:white;border-color:#103d35}#r1:checked~nav label[for=r1] span{color:#ffd48a}#r1:focus-visible~nav label[for=r1]{outline:3px solid #c76a17;outline-offset:2px}#r2:checked~section.s2{display:block}#r2:checked~nav label[for=r2]{background:#103d35;color:white;border-color:#103d35}#r2:checked~nav label[for=r2] span{color:#ffd48a}#r2:focus-visible~nav label[for=r2]{outline:3px solid #c76a17;outline-offset:2px}#r3:checked~section.s3{display:block}#r3:checked~nav label[for=r3]{background:#103d35;color:white;border-color:#103d35}#r3:checked~nav label[for=r3] span{color:#ffd48a}#r3:focus-visible~nav label[for=r3]{outline:3px solid #c76a17;outline-offset:2px}#r4:checked~section.s4{display:block}#r4:checked~nav label[for=r4]{background:#103d35;color:white;border-color:#103d35}#r4:checked~nav label[for=r4] span{color:#ffd48a}#r4:focus-visible~nav label[for=r4]{outline:3px solid #c76a17;outline-offset:2px}</style></head><body><main><header><b><i></i>Margin</b><span>Meko Cloud &nbsp; / &nbsp; Fictional case</span></header><h1>Why was Orchard left out?</h1><p>Which stores should join the inventory pilot? Compare the two active sources at v3. Open v4 to see what the pilot owner decided, then return to v3 to inspect what the planner knew at the time.</p><input name="version" type="radio" id="r1" aria-label="Version 1 · Interview"><input name="version" type="radio" id="r2" aria-label="Version 2 · Correction"><input name="version" type="radio" id="r3" aria-label="Version 3 · Conflict" checked><input name="version" type="radio" id="r4" aria-label="Version 4 · Ruling"><nav aria-label="Choose a revision"><label for="r1"><span>V1</span>Interview</label><label for="r2"><span>V2</span>Correction</label><label for="r3"><span>V3</span>Conflict</label><label for="r4"><span>V4</span>Ruling</label></nav><section aria-label="Revision 1" class="s1"><div><article><h3>Source history</h3><div class="src "><div class="meta"><strong>v1 · Operations interview</strong><small>ACTIVE</small></div><blockquote>“Start at all three stores.”</blockquote><small>Harbor / Linden / Orchard</small></div></article><aside class=""><span class="k">Planner &nbsp; / &nbsp; v1</span><h2>Harbor &amp; Linden &amp; Orchard</h2><p>One active source defines the current scope.</p><p>Active evidence &nbsp; <b>v1</b></p><div class="outcome"><small>Read 4 · Replay through v1</small><b>3 selected</b></div></aside></div><details><summary>Inspect the saved response &nbsp;·&nbsp; case 01, revision 1</summary><pre>{
+  &quot;mode&quot;: &quot;meko&quot;,
+  &quot;caseId&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+  &quot;question&quot;: &quot;Which stores join the inventory pilot?&quot;,
+  &quot;session&quot;: &quot;219dee2a-ebc7-4279-902e-22e484cfc73a&quot;,
+  &quot;readAt&quot;: &quot;2026-12-25T08:58:58.797Z&quot;,
+  &quot;version&quot;: 1,
+  &quot;total&quot;: 4,
+  &quot;records&quot;: [
+    {
+      &quot;id&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+      &quot;caseId&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+      &quot;question&quot;: &quot;Which stores join the inventory pilot?&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:53:34.353Z&quot;,
+      &quot;kind&quot;: &quot;source&quot;,
+      &quot;replaces&quot;: [],
+      &quot;title&quot;: &quot;Operations interview&quot;,
+      &quot;quote&quot;: &quot;Start at all three stores.&quot;,
+      &quot;scope&quot;: [
+        &quot;Harbor&quot;,
+        &quot;Linden&quot;,
+        &quot;Orchard&quot;
+      ],
+      &quot;revision&quot;: 1,
+      &quot;actor&quot;: &quot;researcher&quot;,
+      &quot;writer&quot;: &quot;margin-researcher&quot;,
+      &quot;tool&quot;: &quot;memory_add&quot;
+    }
+  ],
+  &quot;current&quot;: [
+    &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;
+  ],
+  &quot;scope&quot;: [
+    &quot;Harbor&quot;,
+    &quot;Linden&quot;,
+    &quot;Orchard&quot;
+  ],
+  &quot;status&quot;: &quot;ready&quot;,
+  &quot;reason&quot;: &quot;One active source defines the current scope.&quot;,
+  &quot;trace&quot;: [
+    {
+      &quot;actor&quot;: &quot;researcher&quot;,
+      &quot;writer&quot;: &quot;margin-researcher&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:53:34.353Z&quot;,
+      &quot;tool&quot;: &quot;memory_add&quot;,
+      &quot;source&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+      &quot;revision&quot;: 1,
+      &quot;replaces&quot;: []
+    },
+    {
+      &quot;actor&quot;: &quot;margin-planner&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:58:58.797Z&quot;,
+      &quot;tool&quot;: &quot;memory_get_all&quot;,
+      &quot;retrieved&quot;: 4,
+      &quot;through&quot;: 1
+    },
+    {
+      &quot;actor&quot;: &quot;margin-planner&quot;,
+      &quot;rule&quot;: &quot;explicit supersession, then compare active sets&quot;,
+      &quot;active&quot;: [
+        &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;
+      ],
+      &quot;decision&quot;: &quot;ready&quot;,
+      &quot;scope&quot;: [
+        &quot;Harbor&quot;,
+        &quot;Linden&quot;,
+        &quot;Orchard&quot;
+      ]
+    }
+  ]
+}</pre></details></section><section aria-label="Revision 2" class="s2"><div><article><h3>Source history</h3><div class="src "><div class="meta"><strong>v2 · Operations follow-up</strong><small>ACTIVE · REPLACES v1</small></div><blockquote>“Orchard needs more training.”</blockquote><small>Harbor / Linden</small></div><div class="src old"><div class="meta"><strong>v1 · Operations interview</strong><small>REPLACED</small></div><blockquote>“Start at all three stores.”</blockquote><small>Harbor / Linden / Orchard</small></div></article><aside class=""><span class="k">Planner &nbsp; / &nbsp; v2</span><h2>Harbor &amp; Linden</h2><p>The correction replaces the selected source. The original is kept for review.</p><p>Active evidence &nbsp; <b>v2</b></p><div class="outcome"><small>Read 4 · Replay through v2</small><b>2 selected</b></div></aside></div><details><summary>Inspect the saved response &nbsp;·&nbsp; case 01, revision 2</summary><pre>{
+  &quot;mode&quot;: &quot;meko&quot;,
+  &quot;caseId&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+  &quot;question&quot;: &quot;Which stores join the inventory pilot?&quot;,
+  &quot;session&quot;: &quot;da99b130-5ea8-47e4-b7e8-88943623507c&quot;,
+  &quot;readAt&quot;: &quot;2026-12-25T08:59:00.987Z&quot;,
+  &quot;version&quot;: 2,
+  &quot;total&quot;: 4,
+  &quot;records&quot;: [
+    {
+      &quot;id&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+      &quot;caseId&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+      &quot;question&quot;: &quot;Which stores join the inventory pilot?&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:53:34.353Z&quot;,
+      &quot;kind&quot;: &quot;source&quot;,
+      &quot;replaces&quot;: [],
+      &quot;title&quot;: &quot;Operations interview&quot;,
+      &quot;quote&quot;: &quot;Start at all three stores.&quot;,
+      &quot;scope&quot;: [
+        &quot;Harbor&quot;,
+        &quot;Linden&quot;,
+        &quot;Orchard&quot;
+      ],
+      &quot;revision&quot;: 1,
+      &quot;actor&quot;: &quot;researcher&quot;,
+      &quot;writer&quot;: &quot;margin-researcher&quot;,
+      &quot;tool&quot;: &quot;memory_add&quot;
+    },
+    {
+      &quot;id&quot;: &quot;8608b617-8c7f-46c6-bd9f-37821a7e8b33&quot;,
+      &quot;caseId&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+      &quot;question&quot;: &quot;Which stores join the inventory pilot?&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:54:25.514Z&quot;,
+      &quot;kind&quot;: &quot;correction&quot;,
+      &quot;replaces&quot;: [
+        &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;
+      ],
+      &quot;title&quot;: &quot;Operations follow-up&quot;,
+      &quot;quote&quot;: &quot;Orchard needs more training.&quot;,
+      &quot;scope&quot;: [
+        &quot;Harbor&quot;,
+        &quot;Linden&quot;
+      ],
+      &quot;revision&quot;: 2,
+      &quot;actor&quot;: &quot;researcher&quot;,
+      &quot;writer&quot;: &quot;margin-researcher&quot;,
+      &quot;tool&quot;: &quot;memory_add&quot;
+    }
+  ],
+  &quot;current&quot;: [
+    &quot;8608b617-8c7f-46c6-bd9f-37821a7e8b33&quot;
+  ],
+  &quot;scope&quot;: [
+    &quot;Harbor&quot;,
+    &quot;Linden&quot;
+  ],
+  &quot;status&quot;: &quot;ready&quot;,
+  &quot;reason&quot;: &quot;The correction replaces the selected source. The original is kept for review.&quot;,
+  &quot;trace&quot;: [
+    {
+      &quot;actor&quot;: &quot;researcher&quot;,
+      &quot;writer&quot;: &quot;margin-researcher&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:53:34.353Z&quot;,
+      &quot;tool&quot;: &quot;memory_add&quot;,
+      &quot;source&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+      &quot;revision&quot;: 1,
+      &quot;replaces&quot;: []
+    },
+    {
+      &quot;actor&quot;: &quot;researcher&quot;,
+      &quot;writer&quot;: &quot;margin-researcher&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:54:25.514Z&quot;,
+      &quot;tool&quot;: &quot;memory_add&quot;,
+      &quot;source&quot;: &quot;8608b617-8c7f-46c6-bd9f-37821a7e8b33&quot;,
+      &quot;revision&quot;: 2,
+      &quot;replaces&quot;: [
+        &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;
+      ]
+    },
+    {
+      &quot;actor&quot;: &quot;margin-planner&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:59:00.987Z&quot;,
+      &quot;tool&quot;: &quot;memory_get_all&quot;,
+      &quot;retrieved&quot;: 4,
+      &quot;through&quot;: 2
+    },
+    {
+      &quot;actor&quot;: &quot;margin-planner&quot;,
+      &quot;rule&quot;: &quot;explicit supersession, then compare active sets&quot;,
+      &quot;active&quot;: [
+        &quot;8608b617-8c7f-46c6-bd9f-37821a7e8b33&quot;
+      ],
+      &quot;decision&quot;: &quot;ready&quot;,
+      &quot;scope&quot;: [
+        &quot;Harbor&quot;,
+        &quot;Linden&quot;
+      ]
+    }
+  ]
+}</pre></details></section><section aria-label="Revision 3" class="s3"><div><article><h3>Source history</h3><div class="src "><div class="meta"><strong>v3 · Regional brief</strong><small>ACTIVE</small></div><blockquote>“Start with Orchard only.”</blockquote><small>Orchard</small></div><div class="src "><div class="meta"><strong>v2 · Operations follow-up</strong><small>ACTIVE · REPLACES v1</small></div><blockquote>“Orchard needs more training.”</blockquote><small>Harbor / Linden</small></div><div class="src old"><div class="meta"><strong>v1 · Operations interview</strong><small>REPLACED</small></div><blockquote>“Start at all three stores.”</blockquote><small>Harbor / Linden / Orchard</small></div></article><aside class="hold"><span class="k">Planner &nbsp; / &nbsp; v3</span><h2>Decision on hold</h2><p>Active sources name different scopes. Resolve the conflict before acting.</p><p>Active evidence &nbsp; <b>v2 + v3</b></p><div class="outcome"><small>Read 4 · Replay through v3</small><b>0 selected</b></div></aside></div><details><summary>Inspect the saved response &nbsp;·&nbsp; case 01, revision 3</summary><pre>{
+  &quot;mode&quot;: &quot;meko&quot;,
+  &quot;caseId&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+  &quot;question&quot;: &quot;Which stores join the inventory pilot?&quot;,
+  &quot;session&quot;: &quot;819651d3-4dc1-42dd-9b82-bef476934d6b&quot;,
+  &quot;readAt&quot;: &quot;2026-12-25T08:59:02.178Z&quot;,
+  &quot;version&quot;: 3,
+  &quot;total&quot;: 4,
+  &quot;records&quot;: [
+    {
+      &quot;id&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+      &quot;caseId&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+      &quot;question&quot;: &quot;Which stores join the inventory pilot?&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:53:34.353Z&quot;,
+      &quot;kind&quot;: &quot;source&quot;,
+      &quot;replaces&quot;: [],
+      &quot;title&quot;: &quot;Operations interview&quot;,
+      &quot;quote&quot;: &quot;Start at all three stores.&quot;,
+      &quot;scope&quot;: [
+        &quot;Harbor&quot;,
+        &quot;Linden&quot;,
+        &quot;Orchard&quot;
+      ],
+      &quot;revision&quot;: 1,
+      &quot;actor&quot;: &quot;researcher&quot;,
+      &quot;writer&quot;: &quot;margin-researcher&quot;,
+      &quot;tool&quot;: &quot;memory_add&quot;
+    },
+    {
+      &quot;id&quot;: &quot;8608b617-8c7f-46c6-bd9f-37821a7e8b33&quot;,
+      &quot;caseId&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+      &quot;question&quot;: &quot;Which stores join the inventory pilot?&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:54:25.514Z&quot;,
+      &quot;kind&quot;: &quot;correction&quot;,
+      &quot;replaces&quot;: [
+        &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;
+      ],
+      &quot;title&quot;: &quot;Operations follow-up&quot;,
+      &quot;quote&quot;: &quot;Orchard needs more training.&quot;,
+      &quot;scope&quot;: [
+        &quot;Harbor&quot;,
+        &quot;Linden&quot;
+      ],
+      &quot;revision&quot;: 2,
+      &quot;actor&quot;: &quot;researcher&quot;,
+      &quot;writer&quot;: &quot;margin-researcher&quot;,
+      &quot;tool&quot;: &quot;memory_add&quot;
+    },
+    {
+      &quot;id&quot;: &quot;1ffd1b96-1c29-4d81-836a-b193be1b327b&quot;,
+      &quot;caseId&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+      &quot;question&quot;: &quot;Which stores join the inventory pilot?&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:54:29.927Z&quot;,
+      &quot;kind&quot;: &quot;source&quot;,
+      &quot;replaces&quot;: [],
+      &quot;title&quot;: &quot;Regional brief&quot;,
+      &quot;quote&quot;: &quot;Start with Orchard only.&quot;,
+      &quot;scope&quot;: [
+        &quot;Orchard&quot;
+      ],
+      &quot;revision&quot;: 3,
+      &quot;actor&quot;: &quot;researcher&quot;,
+      &quot;writer&quot;: &quot;margin-researcher&quot;,
+      &quot;tool&quot;: &quot;memory_add&quot;
+    }
+  ],
+  &quot;current&quot;: [
+    &quot;8608b617-8c7f-46c6-bd9f-37821a7e8b33&quot;,
+    &quot;1ffd1b96-1c29-4d81-836a-b193be1b327b&quot;
+  ],
+  &quot;scope&quot;: [],
+  &quot;status&quot;: &quot;blocked&quot;,
+  &quot;reason&quot;: &quot;Active sources name different scopes. Resolve the conflict before acting.&quot;,
+  &quot;trace&quot;: [
+    {
+      &quot;actor&quot;: &quot;researcher&quot;,
+      &quot;writer&quot;: &quot;margin-researcher&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:53:34.353Z&quot;,
+      &quot;tool&quot;: &quot;memory_add&quot;,
+      &quot;source&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+      &quot;revision&quot;: 1,
+      &quot;replaces&quot;: []
+    },
+    {
+      &quot;actor&quot;: &quot;researcher&quot;,
+      &quot;writer&quot;: &quot;margin-researcher&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:54:25.514Z&quot;,
+      &quot;tool&quot;: &quot;memory_add&quot;,
+      &quot;source&quot;: &quot;8608b617-8c7f-46c6-bd9f-37821a7e8b33&quot;,
+      &quot;revision&quot;: 2,
+      &quot;replaces&quot;: [
+        &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;
+      ]
+    },
+    {
+      &quot;actor&quot;: &quot;researcher&quot;,
+      &quot;writer&quot;: &quot;margin-researcher&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:54:29.927Z&quot;,
+      &quot;tool&quot;: &quot;memory_add&quot;,
+      &quot;source&quot;: &quot;1ffd1b96-1c29-4d81-836a-b193be1b327b&quot;,
+      &quot;revision&quot;: 3,
+      &quot;replaces&quot;: []
+    },
+    {
+      &quot;actor&quot;: &quot;margin-planner&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:59:02.178Z&quot;,
+      &quot;tool&quot;: &quot;memory_get_all&quot;,
+      &quot;retrieved&quot;: 4,
+      &quot;through&quot;: 3
+    },
+    {
+      &quot;actor&quot;: &quot;margin-planner&quot;,
+      &quot;rule&quot;: &quot;explicit supersession, then compare active sets&quot;,
+      &quot;active&quot;: [
+        &quot;8608b617-8c7f-46c6-bd9f-37821a7e8b33&quot;,
+        &quot;1ffd1b96-1c29-4d81-836a-b193be1b327b&quot;
+      ],
+      &quot;decision&quot;: &quot;blocked&quot;,
+      &quot;scope&quot;: []
+    }
+  ]
+}</pre></details></section><section aria-label="Revision 4" class="s4"><div><article><h3>Source history</h3><div class="src "><div class="meta"><strong>v4 · Pilot owner</strong><small>ACTIVE · REPLACES v2, v3</small></div><blockquote>“Only Harbor and Linden have trained staff.”</blockquote><small>Harbor / Linden</small></div><div class="src old"><div class="meta"><strong>v3 · Regional brief</strong><small>REPLACED</small></div><blockquote>“Start with Orchard only.”</blockquote><small>Orchard</small></div><div class="src old"><div class="meta"><strong>v2 · Operations follow-up</strong><small>REPLACED · REPLACES v1</small></div><blockquote>“Orchard needs more training.”</blockquote><small>Harbor / Linden</small></div><div class="src old"><div class="meta"><strong>v1 · Operations interview</strong><small>REPLACED</small></div><blockquote>“Start at all three stores.”</blockquote><small>Harbor / Linden / Orchard</small></div></article><aside class=""><span class="k">Planner &nbsp; / &nbsp; v4</span><h2>Harbor &amp; Linden</h2><p>The owner settled the conflict and replaced all disputed sources.</p><p>Active evidence &nbsp; <b>v4</b></p><div class="outcome"><small>Read 4 · Replay through v4</small><b>2 selected</b></div></aside></div><details><summary>Inspect the saved response &nbsp;·&nbsp; case 01, revision 4</summary><pre>{
+  &quot;mode&quot;: &quot;meko&quot;,
+  &quot;caseId&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+  &quot;question&quot;: &quot;Which stores join the inventory pilot?&quot;,
+  &quot;session&quot;: &quot;a78ef47d-e028-4d81-a87f-3a68fa7d48a2&quot;,
+  &quot;readAt&quot;: &quot;2026-12-25T08:59:04.431Z&quot;,
+  &quot;version&quot;: 4,
+  &quot;total&quot;: 4,
+  &quot;records&quot;: [
+    {
+      &quot;id&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+      &quot;caseId&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+      &quot;question&quot;: &quot;Which stores join the inventory pilot?&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:53:34.353Z&quot;,
+      &quot;kind&quot;: &quot;source&quot;,
+      &quot;replaces&quot;: [],
+      &quot;title&quot;: &quot;Operations interview&quot;,
+      &quot;quote&quot;: &quot;Start at all three stores.&quot;,
+      &quot;scope&quot;: [
+        &quot;Harbor&quot;,
+        &quot;Linden&quot;,
+        &quot;Orchard&quot;
+      ],
+      &quot;revision&quot;: 1,
+      &quot;actor&quot;: &quot;researcher&quot;,
+      &quot;writer&quot;: &quot;margin-researcher&quot;,
+      &quot;tool&quot;: &quot;memory_add&quot;
+    },
+    {
+      &quot;id&quot;: &quot;8608b617-8c7f-46c6-bd9f-37821a7e8b33&quot;,
+      &quot;caseId&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+      &quot;question&quot;: &quot;Which stores join the inventory pilot?&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:54:25.514Z&quot;,
+      &quot;kind&quot;: &quot;correction&quot;,
+      &quot;replaces&quot;: [
+        &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;
+      ],
+      &quot;title&quot;: &quot;Operations follow-up&quot;,
+      &quot;quote&quot;: &quot;Orchard needs more training.&quot;,
+      &quot;scope&quot;: [
+        &quot;Harbor&quot;,
+        &quot;Linden&quot;
+      ],
+      &quot;revision&quot;: 2,
+      &quot;actor&quot;: &quot;researcher&quot;,
+      &quot;writer&quot;: &quot;margin-researcher&quot;,
+      &quot;tool&quot;: &quot;memory_add&quot;
+    },
+    {
+      &quot;id&quot;: &quot;1ffd1b96-1c29-4d81-836a-b193be1b327b&quot;,
+      &quot;caseId&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+      &quot;question&quot;: &quot;Which stores join the inventory pilot?&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:54:29.927Z&quot;,
+      &quot;kind&quot;: &quot;source&quot;,
+      &quot;replaces&quot;: [],
+      &quot;title&quot;: &quot;Regional brief&quot;,
+      &quot;quote&quot;: &quot;Start with Orchard only.&quot;,
+      &quot;scope&quot;: [
+        &quot;Orchard&quot;
+      ],
+      &quot;revision&quot;: 3,
+      &quot;actor&quot;: &quot;researcher&quot;,
+      &quot;writer&quot;: &quot;margin-researcher&quot;,
+      &quot;tool&quot;: &quot;memory_add&quot;
+    },
+    {
+      &quot;id&quot;: &quot;e7d01996-7715-4873-ae72-d6f3e7305c51&quot;,
+      &quot;caseId&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+      &quot;question&quot;: &quot;Which stores join the inventory pilot?&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:54:44.608Z&quot;,
+      &quot;kind&quot;: &quot;ruling&quot;,
+      &quot;replaces&quot;: [
+        &quot;8608b617-8c7f-46c6-bd9f-37821a7e8b33&quot;,
+        &quot;1ffd1b96-1c29-4d81-836a-b193be1b327b&quot;
+      ],
+      &quot;title&quot;: &quot;Pilot owner&quot;,
+      &quot;quote&quot;: &quot;Only Harbor and Linden have trained staff.&quot;,
+      &quot;scope&quot;: [
+        &quot;Harbor&quot;,
+        &quot;Linden&quot;
+      ],
+      &quot;revision&quot;: 4,
+      &quot;actor&quot;: &quot;project owner&quot;,
+      &quot;writer&quot;: &quot;margin-researcher&quot;,
+      &quot;tool&quot;: &quot;memory_add&quot;
+    }
+  ],
+  &quot;current&quot;: [
+    &quot;e7d01996-7715-4873-ae72-d6f3e7305c51&quot;
+  ],
+  &quot;scope&quot;: [
+    &quot;Harbor&quot;,
+    &quot;Linden&quot;
+  ],
+  &quot;status&quot;: &quot;ready&quot;,
+  &quot;reason&quot;: &quot;The owner settled the conflict and replaced all disputed sources.&quot;,
+  &quot;trace&quot;: [
+    {
+      &quot;actor&quot;: &quot;researcher&quot;,
+      &quot;writer&quot;: &quot;margin-researcher&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:53:34.353Z&quot;,
+      &quot;tool&quot;: &quot;memory_add&quot;,
+      &quot;source&quot;: &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;,
+      &quot;revision&quot;: 1,
+      &quot;replaces&quot;: []
+    },
+    {
+      &quot;actor&quot;: &quot;researcher&quot;,
+      &quot;writer&quot;: &quot;margin-researcher&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:54:25.514Z&quot;,
+      &quot;tool&quot;: &quot;memory_add&quot;,
+      &quot;source&quot;: &quot;8608b617-8c7f-46c6-bd9f-37821a7e8b33&quot;,
+      &quot;revision&quot;: 2,
+      &quot;replaces&quot;: [
+        &quot;3c10def8-93e1-4301-a6dc-5095d36092a3&quot;
+      ]
+    },
+    {
+      &quot;actor&quot;: &quot;researcher&quot;,
+      &quot;writer&quot;: &quot;margin-researcher&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:54:29.927Z&quot;,
+      &quot;tool&quot;: &quot;memory_add&quot;,
+      &quot;source&quot;: &quot;1ffd1b96-1c29-4d81-836a-b193be1b327b&quot;,
+      &quot;revision&quot;: 3,
+      &quot;replaces&quot;: []
+    },
+    {
+      &quot;actor&quot;: &quot;project owner&quot;,
+      &quot;writer&quot;: &quot;margin-researcher&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:54:44.608Z&quot;,
+      &quot;tool&quot;: &quot;memory_add&quot;,
+      &quot;source&quot;: &quot;e7d01996-7715-4873-ae72-d6f3e7305c51&quot;,
+      &quot;revision&quot;: 4,
+      &quot;replaces&quot;: [
+        &quot;8608b617-8c7f-46c6-bd9f-37821a7e8b33&quot;,
+        &quot;1ffd1b96-1c29-4d81-836a-b193be1b327b&quot;
+      ]
+    },
+    {
+      &quot;actor&quot;: &quot;margin-planner&quot;,
+      &quot;at&quot;: &quot;2026-12-25T08:59:04.431Z&quot;,
+      &quot;tool&quot;: &quot;memory_get_all&quot;,
+      &quot;retrieved&quot;: 4,
+      &quot;through&quot;: 4
+    },
+    {
+      &quot;actor&quot;: &quot;margin-planner&quot;,
+      &quot;rule&quot;: &quot;explicit supersession, then compare active sets&quot;,
+      &quot;active&quot;: [
+        &quot;e7d01996-7715-4873-ae72-d6f3e7305c51&quot;
+      ],
+      &quot;decision&quot;: &quot;ready&quot;,
+      &quot;scope&quot;: [
+        &quot;Harbor&quot;,
+        &quot;Linden&quot;
+      ]
+    }
+  ]
+}</pre></details></section><footer><p>These four historical reads came from the same Meko Cloud journal. This replay works offline and never writes to the journal.</p><a href="https://github.com/crx13827551666-web/margin-decisions" target="_blank" rel="noopener noreferrer">Source code and setup</a></footer></main></body></html>
