@@ -8,7 +8,7 @@
   ],
   "events": [
     {
-      "started": "2026-12-25T08:26:52.653+00:00",
+      "started": "2026-12-25T08:57:42.399+00:00",
       "action": "record",
       "request": {
         "kind": "source",
@@ -18,25 +18,24 @@
           "English",
           "French"
         ],
-        "question": "Which languages will the pilot signs include?",
-        "version": 0
+        "version": 0,
+        "question": "Which languages will the pilot signs include?"
       },
       "code": 200,
-      "elapsedMs": 0.805,
       "output": {
-        "mode": "local",
-        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "mode": "meko",
+        "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
         "question": "Which languages will the pilot signs include?",
-        "session": "240ad2a0-87bf-4c7f-a606-0e82e285a6d2",
-        "readAt": "2026-12-25T08:26:52.653Z",
+        "session": "89bbfda5-c603-4263-9f67-3f0357464e01",
+        "readAt": "2026-12-25T08:57:46.848Z",
         "version": 1,
         "total": 1,
         "records": [
           {
-            "id": "dfafc6bf-1434-4267-8e75-0e5356132a37",
-            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "id": "fcce17a3-9021-476e-ba33-9c17371e15b5",
+            "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "question": "Which languages will the pilot signs include?",
-            "at": "2026-12-25T08:26:52.653Z",
+            "at": "2026-12-25T08:57:43.492Z",
             "kind": "source",
             "replaces": [],
             "title": "Customer desk",
@@ -48,11 +47,11 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "dfafc6bf-1434-4267-8e75-0e5356132a37"
+          "fcce17a3-9021-476e-ba33-9c17371e15b5"
         ],
         "scope": [
           "English",
@@ -64,16 +63,16 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.653Z",
-            "tool": "local.append",
-            "source": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "at": "2026-12-25T08:57:43.492Z",
+            "tool": "memory_add",
+            "source": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.653Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:57:46.848Z",
+            "tool": "memory_get_all",
             "retrieved": 1,
             "through": 1
           },
@@ -81,7 +80,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "dfafc6bf-1434-4267-8e75-0e5356132a37"
+              "fcce17a3-9021-476e-ba33-9c17371e15b5"
             ],
             "decision": "ready",
             "scope": [
@@ -90,10 +89,11 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 4449.4
     },
     {
-      "started": "2026-12-25T08:26:52.653+00:00",
+      "started": "2026-12-25T08:57:46.857+00:00",
       "action": "record",
       "request": {
         "kind": "source",
@@ -102,25 +102,24 @@
         "scope": [
           "English"
         ],
-        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
-        "version": 1
+        "version": 1,
+        "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5"
       },
       "code": 200,
-      "elapsedMs": 0.633,
       "output": {
-        "mode": "local",
-        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "mode": "meko",
+        "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
         "question": "Which languages will the pilot signs include?",
-        "session": "37e45719-e1f9-4fd9-bdcb-59f43775776b",
-        "readAt": "2026-12-25T08:26:52.654Z",
+        "session": "bdea93ce-37ea-46b5-a098-98a120c25caf",
+        "readAt": "2026-12-25T08:57:53.365Z",
         "version": 2,
         "total": 2,
         "records": [
           {
-            "id": "dfafc6bf-1434-4267-8e75-0e5356132a37",
-            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "id": "fcce17a3-9021-476e-ba33-9c17371e15b5",
+            "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "question": "Which languages will the pilot signs include?",
-            "at": "2026-12-25T08:26:52.653Z",
+            "at": "2026-12-25T08:57:43.492Z",
             "kind": "source",
             "replaces": [],
             "title": "Customer desk",
@@ -132,13 +131,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
-            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "id": "fc462730-8e37-42ed-b86e-308392e2fd7c",
+            "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "question": "Which languages will the pilot signs include?",
-            "at": "2026-12-25T08:26:52.654Z",
+            "at": "2026-12-25T08:57:48.974Z",
             "kind": "source",
             "replaces": [],
             "title": "Design brief",
@@ -149,12 +148,12 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "dfafc6bf-1434-4267-8e75-0e5356132a37",
-          "61e85d8d-7e51-4017-adbc-bda897d7f57b"
+          "fcce17a3-9021-476e-ba33-9c17371e15b5",
+          "fc462730-8e37-42ed-b86e-308392e2fd7c"
         ],
         "scope": [],
         "status": "blocked",
@@ -163,25 +162,25 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.653Z",
-            "tool": "local.append",
-            "source": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "at": "2026-12-25T08:57:43.492Z",
+            "tool": "memory_add",
+            "source": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.654Z",
-            "tool": "local.append",
-            "source": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+            "at": "2026-12-25T08:57:48.974Z",
+            "tool": "memory_add",
+            "source": "fc462730-8e37-42ed-b86e-308392e2fd7c",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.654Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:57:53.365Z",
+            "tool": "memory_get_all",
             "retrieved": 2,
             "through": 2
           },
@@ -189,17 +188,18 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "dfafc6bf-1434-4267-8e75-0e5356132a37",
-              "61e85d8d-7e51-4017-adbc-bda897d7f57b"
+              "fcce17a3-9021-476e-ba33-9c17371e15b5",
+              "fc462730-8e37-42ed-b86e-308392e2fd7c"
             ],
             "decision": "blocked",
             "scope": []
           }
         ]
-      }
+      },
+      "elapsedMs": 6509.24
     },
     {
-      "started": "2026-12-25T08:26:52.654+00:00",
+      "started": "2026-12-25T08:57:53.374+00:00",
       "action": "record",
       "request": {
         "kind": "source",
@@ -209,25 +209,24 @@
           "English",
           "French"
         ],
-        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
-        "version": 2
+        "version": 2,
+        "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5"
       },
       "code": 200,
-      "elapsedMs": 0.635,
       "output": {
-        "mode": "local",
-        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "mode": "meko",
+        "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
         "question": "Which languages will the pilot signs include?",
-        "session": "a492d8a8-22be-422e-8e5b-9445871a00de",
-        "readAt": "2026-12-25T08:26:52.655Z",
+        "session": "67efc1d2-7531-4d41-9688-f04558c0f8c9",
+        "readAt": "2026-12-25T08:57:58.837Z",
         "version": 3,
         "total": 3,
         "records": [
           {
-            "id": "dfafc6bf-1434-4267-8e75-0e5356132a37",
-            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "id": "fcce17a3-9021-476e-ba33-9c17371e15b5",
+            "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "question": "Which languages will the pilot signs include?",
-            "at": "2026-12-25T08:26:52.653Z",
+            "at": "2026-12-25T08:57:43.492Z",
             "kind": "source",
             "replaces": [],
             "title": "Customer desk",
@@ -239,13 +238,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
-            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "id": "fc462730-8e37-42ed-b86e-308392e2fd7c",
+            "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "question": "Which languages will the pilot signs include?",
-            "at": "2026-12-25T08:26:52.654Z",
+            "at": "2026-12-25T08:57:48.974Z",
             "kind": "source",
             "replaces": [],
             "title": "Design brief",
@@ -256,13 +255,13 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "069db59e-357f-41d2-ae71-c9e290d6d39d",
-            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "id": "cb9073ad-d4e9-4e6d-9e0a-48ed5c12fdb8",
+            "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "question": "Which languages will the pilot signs include?",
-            "at": "2026-12-25T08:26:52.654Z",
+            "at": "2026-12-25T08:57:55.487Z",
             "kind": "source",
             "replaces": [],
             "title": "Local partner",
@@ -274,13 +273,13 @@
             "revision": 3,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "dfafc6bf-1434-4267-8e75-0e5356132a37",
-          "61e85d8d-7e51-4017-adbc-bda897d7f57b",
-          "069db59e-357f-41d2-ae71-c9e290d6d39d"
+          "fcce17a3-9021-476e-ba33-9c17371e15b5",
+          "fc462730-8e37-42ed-b86e-308392e2fd7c",
+          "cb9073ad-d4e9-4e6d-9e0a-48ed5c12fdb8"
         ],
         "scope": [],
         "status": "blocked",
@@ -289,34 +288,34 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.653Z",
-            "tool": "local.append",
-            "source": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "at": "2026-12-25T08:57:43.492Z",
+            "tool": "memory_add",
+            "source": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.654Z",
-            "tool": "local.append",
-            "source": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+            "at": "2026-12-25T08:57:48.974Z",
+            "tool": "memory_add",
+            "source": "fc462730-8e37-42ed-b86e-308392e2fd7c",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.654Z",
-            "tool": "local.append",
-            "source": "069db59e-357f-41d2-ae71-c9e290d6d39d",
+            "at": "2026-12-25T08:57:55.487Z",
+            "tool": "memory_add",
+            "source": "cb9073ad-d4e9-4e6d-9e0a-48ed5c12fdb8",
             "revision": 3,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.655Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:57:58.837Z",
+            "tool": "memory_get_all",
             "retrieved": 3,
             "through": 3
           },
@@ -324,18 +323,19 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "dfafc6bf-1434-4267-8e75-0e5356132a37",
-              "61e85d8d-7e51-4017-adbc-bda897d7f57b",
-              "069db59e-357f-41d2-ae71-c9e290d6d39d"
+              "fcce17a3-9021-476e-ba33-9c17371e15b5",
+              "fc462730-8e37-42ed-b86e-308392e2fd7c",
+              "cb9073ad-d4e9-4e6d-9e0a-48ed5c12fdb8"
             ],
             "decision": "blocked",
             "scope": []
           }
         ]
-      }
+      },
+      "elapsedMs": 5463.97
     },
     {
-      "started": "2026-12-25T08:26:52.655+00:00",
+      "started": "2026-12-25T08:57:58.845+00:00",
       "action": "record",
       "request": {
         "kind": "ruling",
@@ -345,25 +345,24 @@
           "English",
           "French"
         ],
-        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
-        "version": 3
+        "version": 3,
+        "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5"
       },
       "code": 200,
-      "elapsedMs": 0.559,
       "output": {
-        "mode": "local",
-        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "mode": "meko",
+        "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
         "question": "Which languages will the pilot signs include?",
-        "session": "b0824239-a152-4b18-a2ab-32bffc10b4f3",
-        "readAt": "2026-12-25T08:26:52.655Z",
+        "session": "c1298bd9-bfeb-4f95-bb30-8327e38c2e34",
+        "readAt": "2026-12-25T08:58:04.583Z",
         "version": 4,
         "total": 4,
         "records": [
           {
-            "id": "dfafc6bf-1434-4267-8e75-0e5356132a37",
-            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "id": "fcce17a3-9021-476e-ba33-9c17371e15b5",
+            "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "question": "Which languages will the pilot signs include?",
-            "at": "2026-12-25T08:26:52.653Z",
+            "at": "2026-12-25T08:57:43.492Z",
             "kind": "source",
             "replaces": [],
             "title": "Customer desk",
@@ -375,13 +374,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
-            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "id": "fc462730-8e37-42ed-b86e-308392e2fd7c",
+            "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "question": "Which languages will the pilot signs include?",
-            "at": "2026-12-25T08:26:52.654Z",
+            "at": "2026-12-25T08:57:48.974Z",
             "kind": "source",
             "replaces": [],
             "title": "Design brief",
@@ -392,13 +391,13 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "069db59e-357f-41d2-ae71-c9e290d6d39d",
-            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "id": "cb9073ad-d4e9-4e6d-9e0a-48ed5c12fdb8",
+            "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "question": "Which languages will the pilot signs include?",
-            "at": "2026-12-25T08:26:52.654Z",
+            "at": "2026-12-25T08:57:55.487Z",
             "kind": "source",
             "replaces": [],
             "title": "Local partner",
@@ -410,18 +409,18 @@
             "revision": 3,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "5cf0dbee-0d3b-4fb2-b4f7-1d268d629b2a",
-            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "id": "50adcc2d-5d9c-46ad-9fd6-d4662308ee53",
+            "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "question": "Which languages will the pilot signs include?",
-            "at": "2026-12-25T08:26:52.655Z",
+            "at": "2026-12-25T08:58:01.023Z",
             "kind": "ruling",
             "replaces": [
-              "dfafc6bf-1434-4267-8e75-0e5356132a37",
-              "61e85d8d-7e51-4017-adbc-bda897d7f57b",
-              "069db59e-357f-41d2-ae71-c9e290d6d39d"
+              "fcce17a3-9021-476e-ba33-9c17371e15b5",
+              "fc462730-8e37-42ed-b86e-308392e2fd7c",
+              "cb9073ad-d4e9-4e6d-9e0a-48ed5c12fdb8"
             ],
             "title": "Communications owner",
             "quote": "The approved bilingual proof includes English and French. Print that version.",
@@ -432,11 +431,11 @@
             "revision": 4,
             "actor": "project owner",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "5cf0dbee-0d3b-4fb2-b4f7-1d268d629b2a"
+          "50adcc2d-5d9c-46ad-9fd6-d4662308ee53"
         ],
         "scope": [
           "English",
@@ -448,47 +447,47 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.653Z",
-            "tool": "local.append",
-            "source": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "at": "2026-12-25T08:57:43.492Z",
+            "tool": "memory_add",
+            "source": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.654Z",
-            "tool": "local.append",
-            "source": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+            "at": "2026-12-25T08:57:48.974Z",
+            "tool": "memory_add",
+            "source": "fc462730-8e37-42ed-b86e-308392e2fd7c",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.654Z",
-            "tool": "local.append",
-            "source": "069db59e-357f-41d2-ae71-c9e290d6d39d",
+            "at": "2026-12-25T08:57:55.487Z",
+            "tool": "memory_add",
+            "source": "cb9073ad-d4e9-4e6d-9e0a-48ed5c12fdb8",
             "revision": 3,
             "replaces": []
           },
           {
             "actor": "project owner",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.655Z",
-            "tool": "local.append",
-            "source": "5cf0dbee-0d3b-4fb2-b4f7-1d268d629b2a",
+            "at": "2026-12-25T08:58:01.023Z",
+            "tool": "memory_add",
+            "source": "50adcc2d-5d9c-46ad-9fd6-d4662308ee53",
             "revision": 4,
             "replaces": [
-              "dfafc6bf-1434-4267-8e75-0e5356132a37",
-              "61e85d8d-7e51-4017-adbc-bda897d7f57b",
-              "069db59e-357f-41d2-ae71-c9e290d6d39d"
+              "fcce17a3-9021-476e-ba33-9c17371e15b5",
+              "fc462730-8e37-42ed-b86e-308392e2fd7c",
+              "cb9073ad-d4e9-4e6d-9e0a-48ed5c12fdb8"
             ]
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.655Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:58:04.583Z",
+            "tool": "memory_get_all",
             "retrieved": 4,
             "through": 4
           },
@@ -496,7 +495,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "5cf0dbee-0d3b-4fb2-b4f7-1d268d629b2a"
+              "50adcc2d-5d9c-46ad-9fd6-d4662308ee53"
             ],
             "decision": "ready",
             "scope": [
@@ -505,34 +504,33 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 5739.45
     }
   ],
-  "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
   "replays": [
     {
-      "started": "2026-12-25T08:26:52.727+00:00",
+      "started": "2026-12-25T09:00:22.259+00:00",
       "action": "plan",
       "request": {
-        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
         "version": 1
       },
       "code": 200,
-      "elapsedMs": 0.34,
       "output": {
-        "mode": "local",
-        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "mode": "meko",
+        "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
         "question": "Which languages will the pilot signs include?",
-        "session": "c3598e65-598a-483c-913a-09df4699c09d",
-        "readAt": "2026-12-25T08:26:52.728Z",
+        "session": "deb57a4a-8f2a-49d3-9f9c-91882a13ce4b",
+        "readAt": "2026-12-25T09:00:23.405Z",
         "version": 1,
         "total": 4,
         "records": [
           {
-            "id": "dfafc6bf-1434-4267-8e75-0e5356132a37",
-            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "id": "fcce17a3-9021-476e-ba33-9c17371e15b5",
+            "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "question": "Which languages will the pilot signs include?",
-            "at": "2026-12-25T08:26:52.653Z",
+            "at": "2026-12-25T08:57:43.492Z",
             "kind": "source",
             "replaces": [],
             "title": "Customer desk",
@@ -544,11 +542,11 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "dfafc6bf-1434-4267-8e75-0e5356132a37"
+          "fcce17a3-9021-476e-ba33-9c17371e15b5"
         ],
         "scope": [
           "English",
@@ -560,16 +558,16 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.653Z",
-            "tool": "local.append",
-            "source": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "at": "2026-12-25T08:57:43.492Z",
+            "tool": "memory_add",
+            "source": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.728Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:23.405Z",
+            "tool": "memory_get_all",
             "retrieved": 4,
             "through": 1
           },
@@ -577,7 +575,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "dfafc6bf-1434-4267-8e75-0e5356132a37"
+              "fcce17a3-9021-476e-ba33-9c17371e15b5"
             ],
             "decision": "ready",
             "scope": [
@@ -586,31 +584,31 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 1146.33
     },
     {
-      "started": "2026-12-25T08:26:52.728+00:00",
+      "started": "2026-12-25T09:00:23.411+00:00",
       "action": "plan",
       "request": {
-        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
         "version": 2
       },
       "code": 200,
-      "elapsedMs": 0.314,
       "output": {
-        "mode": "local",
-        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "mode": "meko",
+        "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
         "question": "Which languages will the pilot signs include?",
-        "session": "b71e2481-fb9d-41ec-bbb1-927ca2e1ae0d",
-        "readAt": "2026-12-25T08:26:52.728Z",
+        "session": "267fb160-a679-4a3c-8be8-9c0a9f4104c4",
+        "readAt": "2026-12-25T09:00:24.551Z",
         "version": 2,
         "total": 4,
         "records": [
           {
-            "id": "dfafc6bf-1434-4267-8e75-0e5356132a37",
-            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "id": "fcce17a3-9021-476e-ba33-9c17371e15b5",
+            "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "question": "Which languages will the pilot signs include?",
-            "at": "2026-12-25T08:26:52.653Z",
+            "at": "2026-12-25T08:57:43.492Z",
             "kind": "source",
             "replaces": [],
             "title": "Customer desk",
@@ -622,13 +620,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
-            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "id": "fc462730-8e37-42ed-b86e-308392e2fd7c",
+            "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "question": "Which languages will the pilot signs include?",
-            "at": "2026-12-25T08:26:52.654Z",
+            "at": "2026-12-25T08:57:48.974Z",
             "kind": "source",
             "replaces": [],
             "title": "Design brief",
@@ -639,12 +637,12 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "dfafc6bf-1434-4267-8e75-0e5356132a37",
-          "61e85d8d-7e51-4017-adbc-bda897d7f57b"
+          "fcce17a3-9021-476e-ba33-9c17371e15b5",
+          "fc462730-8e37-42ed-b86e-308392e2fd7c"
         ],
         "scope": [],
         "status": "blocked",
@@ -653,25 +651,25 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.653Z",
-            "tool": "local.append",
-            "source": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "at": "2026-12-25T08:57:43.492Z",
+            "tool": "memory_add",
+            "source": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.654Z",
-            "tool": "local.append",
-            "source": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+            "at": "2026-12-25T08:57:48.974Z",
+            "tool": "memory_add",
+            "source": "fc462730-8e37-42ed-b86e-308392e2fd7c",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.728Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:24.551Z",
+            "tool": "memory_get_all",
             "retrieved": 4,
             "through": 2
           },
@@ -679,38 +677,38 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "dfafc6bf-1434-4267-8e75-0e5356132a37",
-              "61e85d8d-7e51-4017-adbc-bda897d7f57b"
+              "fcce17a3-9021-476e-ba33-9c17371e15b5",
+              "fc462730-8e37-42ed-b86e-308392e2fd7c"
             ],
             "decision": "blocked",
             "scope": []
           }
         ]
-      }
+      },
+      "elapsedMs": 1140.47
     },
     {
-      "started": "2026-12-25T08:26:52.728+00:00",
+      "started": "2026-12-25T09:00:24.557+00:00",
       "action": "plan",
       "request": {
-        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
         "version": 3
       },
       "code": 200,
-      "elapsedMs": 0.294,
       "output": {
-        "mode": "local",
-        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "mode": "meko",
+        "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
         "question": "Which languages will the pilot signs include?",
-        "session": "02d358cb-97ea-4931-a316-aa162706e39b",
-        "readAt": "2026-12-25T08:26:52.728Z",
+        "session": "2bb8b059-2b95-493f-94c2-5bdfced6df42",
+        "readAt": "2026-12-25T09:00:25.921Z",
         "version": 3,
         "total": 4,
         "records": [
           {
-            "id": "dfafc6bf-1434-4267-8e75-0e5356132a37",
-            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "id": "fcce17a3-9021-476e-ba33-9c17371e15b5",
+            "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "question": "Which languages will the pilot signs include?",
-            "at": "2026-12-25T08:26:52.653Z",
+            "at": "2026-12-25T08:57:43.492Z",
             "kind": "source",
             "replaces": [],
             "title": "Customer desk",
@@ -722,13 +720,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
-            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "id": "fc462730-8e37-42ed-b86e-308392e2fd7c",
+            "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "question": "Which languages will the pilot signs include?",
-            "at": "2026-12-25T08:26:52.654Z",
+            "at": "2026-12-25T08:57:48.974Z",
             "kind": "source",
             "replaces": [],
             "title": "Design brief",
@@ -739,13 +737,13 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "069db59e-357f-41d2-ae71-c9e290d6d39d",
-            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "id": "cb9073ad-d4e9-4e6d-9e0a-48ed5c12fdb8",
+            "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "question": "Which languages will the pilot signs include?",
-            "at": "2026-12-25T08:26:52.654Z",
+            "at": "2026-12-25T08:57:55.487Z",
             "kind": "source",
             "replaces": [],
             "title": "Local partner",
@@ -757,13 +755,13 @@
             "revision": 3,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "dfafc6bf-1434-4267-8e75-0e5356132a37",
-          "61e85d8d-7e51-4017-adbc-bda897d7f57b",
-          "069db59e-357f-41d2-ae71-c9e290d6d39d"
+          "fcce17a3-9021-476e-ba33-9c17371e15b5",
+          "fc462730-8e37-42ed-b86e-308392e2fd7c",
+          "cb9073ad-d4e9-4e6d-9e0a-48ed5c12fdb8"
         ],
         "scope": [],
         "status": "blocked",
@@ -772,34 +770,34 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.653Z",
-            "tool": "local.append",
-            "source": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "at": "2026-12-25T08:57:43.492Z",
+            "tool": "memory_add",
+            "source": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.654Z",
-            "tool": "local.append",
-            "source": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+            "at": "2026-12-25T08:57:48.974Z",
+            "tool": "memory_add",
+            "source": "fc462730-8e37-42ed-b86e-308392e2fd7c",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.654Z",
-            "tool": "local.append",
-            "source": "069db59e-357f-41d2-ae71-c9e290d6d39d",
+            "at": "2026-12-25T08:57:55.487Z",
+            "tool": "memory_add",
+            "source": "cb9073ad-d4e9-4e6d-9e0a-48ed5c12fdb8",
             "revision": 3,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.728Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:25.921Z",
+            "tool": "memory_get_all",
             "retrieved": 4,
             "through": 3
           },
@@ -807,39 +805,39 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "dfafc6bf-1434-4267-8e75-0e5356132a37",
-              "61e85d8d-7e51-4017-adbc-bda897d7f57b",
-              "069db59e-357f-41d2-ae71-c9e290d6d39d"
+              "fcce17a3-9021-476e-ba33-9c17371e15b5",
+              "fc462730-8e37-42ed-b86e-308392e2fd7c",
+              "cb9073ad-d4e9-4e6d-9e0a-48ed5c12fdb8"
             ],
             "decision": "blocked",
             "scope": []
           }
         ]
-      }
+      },
+      "elapsedMs": 1364.06
     },
     {
-      "started": "2026-12-25T08:26:52.728+00:00",
+      "started": "2026-12-25T09:00:25.926+00:00",
       "action": "plan",
       "request": {
-        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
         "version": 4
       },
       "code": 200,
-      "elapsedMs": 0.277,
       "output": {
-        "mode": "local",
-        "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+        "mode": "meko",
+        "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
         "question": "Which languages will the pilot signs include?",
-        "session": "8ca96d34-5cce-4fd2-9cb5-09a382e4832d",
-        "readAt": "2026-12-25T08:26:52.728Z",
+        "session": "049d70cb-e956-4cae-b379-c71fc81149fe",
+        "readAt": "2026-12-25T09:00:29.167Z",
         "version": 4,
         "total": 4,
         "records": [
           {
-            "id": "dfafc6bf-1434-4267-8e75-0e5356132a37",
-            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "id": "fcce17a3-9021-476e-ba33-9c17371e15b5",
+            "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "question": "Which languages will the pilot signs include?",
-            "at": "2026-12-25T08:26:52.653Z",
+            "at": "2026-12-25T08:57:43.492Z",
             "kind": "source",
             "replaces": [],
             "title": "Customer desk",
@@ -851,13 +849,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
-            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "id": "fc462730-8e37-42ed-b86e-308392e2fd7c",
+            "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "question": "Which languages will the pilot signs include?",
-            "at": "2026-12-25T08:26:52.654Z",
+            "at": "2026-12-25T08:57:48.974Z",
             "kind": "source",
             "replaces": [],
             "title": "Design brief",
@@ -868,13 +866,13 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "069db59e-357f-41d2-ae71-c9e290d6d39d",
-            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "id": "cb9073ad-d4e9-4e6d-9e0a-48ed5c12fdb8",
+            "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "question": "Which languages will the pilot signs include?",
-            "at": "2026-12-25T08:26:52.654Z",
+            "at": "2026-12-25T08:57:55.487Z",
             "kind": "source",
             "replaces": [],
             "title": "Local partner",
@@ -886,18 +884,18 @@
             "revision": 3,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "5cf0dbee-0d3b-4fb2-b4f7-1d268d629b2a",
-            "caseId": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "id": "50adcc2d-5d9c-46ad-9fd6-d4662308ee53",
+            "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "question": "Which languages will the pilot signs include?",
-            "at": "2026-12-25T08:26:52.655Z",
+            "at": "2026-12-25T08:58:01.023Z",
             "kind": "ruling",
             "replaces": [
-              "dfafc6bf-1434-4267-8e75-0e5356132a37",
-              "61e85d8d-7e51-4017-adbc-bda897d7f57b",
-              "069db59e-357f-41d2-ae71-c9e290d6d39d"
+              "fcce17a3-9021-476e-ba33-9c17371e15b5",
+              "fc462730-8e37-42ed-b86e-308392e2fd7c",
+              "cb9073ad-d4e9-4e6d-9e0a-48ed5c12fdb8"
             ],
             "title": "Communications owner",
             "quote": "The approved bilingual proof includes English and French. Print that version.",
@@ -908,11 +906,11 @@
             "revision": 4,
             "actor": "project owner",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "5cf0dbee-0d3b-4fb2-b4f7-1d268d629b2a"
+          "50adcc2d-5d9c-46ad-9fd6-d4662308ee53"
         ],
         "scope": [
           "English",
@@ -924,47 +922,47 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.653Z",
-            "tool": "local.append",
-            "source": "dfafc6bf-1434-4267-8e75-0e5356132a37",
+            "at": "2026-12-25T08:57:43.492Z",
+            "tool": "memory_add",
+            "source": "fcce17a3-9021-476e-ba33-9c17371e15b5",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.654Z",
-            "tool": "local.append",
-            "source": "61e85d8d-7e51-4017-adbc-bda897d7f57b",
+            "at": "2026-12-25T08:57:48.974Z",
+            "tool": "memory_add",
+            "source": "fc462730-8e37-42ed-b86e-308392e2fd7c",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.654Z",
-            "tool": "local.append",
-            "source": "069db59e-357f-41d2-ae71-c9e290d6d39d",
+            "at": "2026-12-25T08:57:55.487Z",
+            "tool": "memory_add",
+            "source": "cb9073ad-d4e9-4e6d-9e0a-48ed5c12fdb8",
             "revision": 3,
             "replaces": []
           },
           {
             "actor": "project owner",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.655Z",
-            "tool": "local.append",
-            "source": "5cf0dbee-0d3b-4fb2-b4f7-1d268d629b2a",
+            "at": "2026-12-25T08:58:01.023Z",
+            "tool": "memory_add",
+            "source": "50adcc2d-5d9c-46ad-9fd6-d4662308ee53",
             "revision": 4,
             "replaces": [
-              "dfafc6bf-1434-4267-8e75-0e5356132a37",
-              "61e85d8d-7e51-4017-adbc-bda897d7f57b",
-              "069db59e-357f-41d2-ae71-c9e290d6d39d"
+              "fcce17a3-9021-476e-ba33-9c17371e15b5",
+              "fc462730-8e37-42ed-b86e-308392e2fd7c",
+              "cb9073ad-d4e9-4e6d-9e0a-48ed5c12fdb8"
             ]
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.728Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:29.167Z",
+            "tool": "memory_get_all",
             "retrieved": 4,
             "through": 4
           },
@@ -972,7 +970,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "5cf0dbee-0d3b-4fb2-b4f7-1d268d629b2a"
+              "50adcc2d-5d9c-46ad-9fd6-d4662308ee53"
             ],
             "decision": "ready",
             "scope": [
@@ -981,7 +979,9 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 3240.85
     }
-  ]
+  ],
+  "caseId": "fcce17a3-9021-476e-ba33-9c17371e15b5"
 }

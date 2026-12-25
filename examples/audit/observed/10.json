@@ -8,7 +8,7 @@
   ],
   "events": [
     {
-      "started": "2026-12-25T08:26:52.655+00:00",
+      "started": "2026-12-25T08:58:04.589+00:00",
       "action": "record",
       "request": {
         "kind": "source",
@@ -19,25 +19,24 @@
           "Recount",
           "Transfer"
         ],
-        "question": "Which practice modules should new hires complete?",
-        "version": 0
+        "version": 0,
+        "question": "Which practice modules should new hires complete?"
       },
       "code": 200,
-      "elapsedMs": 0.796,
       "output": {
-        "mode": "local",
-        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+        "mode": "meko",
+        "caseId": "431a6242-dfba-413f-8168-297a4d4408dc",
         "question": "Which practice modules should new hires complete?",
-        "session": "699c0c8f-455a-4780-8a41-8e63722518a5",
-        "readAt": "2026-12-25T08:26:52.656Z",
+        "session": "0cd91aac-cbbc-4a57-9686-5f27852359da",
+        "readAt": "2026-12-25T08:58:08.135Z",
         "version": 1,
         "total": 1,
         "records": [
           {
-            "id": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
-            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "id": "431a6242-dfba-413f-8168-297a4d4408dc",
+            "caseId": "431a6242-dfba-413f-8168-297a4d4408dc",
             "question": "Which practice modules should new hires complete?",
-            "at": "2026-12-25T08:26:52.656Z",
+            "at": "2026-12-25T08:58:05.704Z",
             "kind": "source",
             "replaces": [],
             "title": "Trainer notes",
@@ -50,11 +49,11 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+          "431a6242-dfba-413f-8168-297a4d4408dc"
         ],
         "scope": [
           "Scan",
@@ -67,16 +66,16 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.656Z",
-            "tool": "local.append",
-            "source": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "at": "2026-12-25T08:58:05.704Z",
+            "tool": "memory_add",
+            "source": "431a6242-dfba-413f-8168-297a4d4408dc",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.656Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:58:08.135Z",
+            "tool": "memory_get_all",
             "retrieved": 1,
             "through": 1
           },
@@ -84,7 +83,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+              "431a6242-dfba-413f-8168-297a4d4408dc"
             ],
             "decision": "ready",
             "scope": [
@@ -94,10 +93,11 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 3547.4
     },
     {
-      "started": "2026-12-25T08:26:52.656+00:00",
+      "started": "2026-12-25T08:58:08.143+00:00",
       "action": "record",
       "request": {
         "kind": "correction",
@@ -107,26 +107,25 @@
           "Scan",
           "Recount"
         ],
-        "target": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
-        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
-        "version": 1
+        "version": 1,
+        "target": "431a6242-dfba-413f-8168-297a4d4408dc",
+        "caseId": "431a6242-dfba-413f-8168-297a4d4408dc"
       },
       "code": 200,
-      "elapsedMs": 0.661,
       "output": {
-        "mode": "local",
-        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+        "mode": "meko",
+        "caseId": "431a6242-dfba-413f-8168-297a4d4408dc",
         "question": "Which practice modules should new hires complete?",
-        "session": "8231525c-d8fc-4066-a707-f17c88aed4a2",
-        "readAt": "2026-12-25T08:26:52.657Z",
+        "session": "1cb6c4aa-7af6-4307-a161-f4a80fe24a4d",
+        "readAt": "2026-12-25T08:58:11.596Z",
         "version": 2,
         "total": 2,
         "records": [
           {
-            "id": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
-            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "id": "431a6242-dfba-413f-8168-297a4d4408dc",
+            "caseId": "431a6242-dfba-413f-8168-297a4d4408dc",
             "question": "Which practice modules should new hires complete?",
-            "at": "2026-12-25T08:26:52.656Z",
+            "at": "2026-12-25T08:58:05.704Z",
             "kind": "source",
             "replaces": [],
             "title": "Trainer notes",
@@ -139,16 +138,16 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "b6336e64-33ed-42c5-a610-05fda936f93a",
-            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "id": "bce9a18d-80c7-409c-aeff-06fac461f815",
+            "caseId": "431a6242-dfba-413f-8168-297a4d4408dc",
             "question": "Which practice modules should new hires complete?",
-            "at": "2026-12-25T08:26:52.656Z",
+            "at": "2026-12-25T08:58:09.270Z",
             "kind": "correction",
             "replaces": [
-              "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+              "431a6242-dfba-413f-8168-297a4d4408dc"
             ],
             "title": "Training update",
             "quote": "Transfer is for supervisors. Keep Scan and Recount.",
@@ -159,11 +158,11 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "b6336e64-33ed-42c5-a610-05fda936f93a"
+          "bce9a18d-80c7-409c-aeff-06fac461f815"
         ],
         "scope": [
           "Scan",
@@ -175,27 +174,27 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.656Z",
-            "tool": "local.append",
-            "source": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "at": "2026-12-25T08:58:05.704Z",
+            "tool": "memory_add",
+            "source": "431a6242-dfba-413f-8168-297a4d4408dc",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.656Z",
-            "tool": "local.append",
-            "source": "b6336e64-33ed-42c5-a610-05fda936f93a",
+            "at": "2026-12-25T08:58:09.270Z",
+            "tool": "memory_add",
+            "source": "bce9a18d-80c7-409c-aeff-06fac461f815",
             "revision": 2,
             "replaces": [
-              "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+              "431a6242-dfba-413f-8168-297a4d4408dc"
             ]
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.657Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:58:11.596Z",
+            "tool": "memory_get_all",
             "retrieved": 2,
             "through": 2
           },
@@ -203,7 +202,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "b6336e64-33ed-42c5-a610-05fda936f93a"
+              "bce9a18d-80c7-409c-aeff-06fac461f815"
             ],
             "decision": "ready",
             "scope": [
@@ -212,10 +211,11 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 3453.89
     },
     {
-      "started": "2026-12-25T08:26:52.657+00:00",
+      "started": "2026-12-25T08:58:11.605+00:00",
       "action": "record",
       "request": {
         "kind": "correction",
@@ -225,26 +225,25 @@
           "Recount",
           "Scan"
         ],
-        "target": "b6336e64-33ed-42c5-a610-05fda936f93a",
-        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
-        "version": 2
+        "version": 2,
+        "target": "bce9a18d-80c7-409c-aeff-06fac461f815",
+        "caseId": "431a6242-dfba-413f-8168-297a4d4408dc"
       },
       "code": 200,
-      "elapsedMs": 0.74,
       "output": {
-        "mode": "local",
-        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+        "mode": "meko",
+        "caseId": "431a6242-dfba-413f-8168-297a4d4408dc",
         "question": "Which practice modules should new hires complete?",
-        "session": "8175e0e2-0347-438b-b721-8d32ae5e432b",
-        "readAt": "2026-12-25T08:26:52.658Z",
+        "session": "434d0c92-6350-464b-840b-21bc96a7c92e",
+        "readAt": "2026-12-25T08:58:15.240Z",
         "version": 3,
         "total": 3,
         "records": [
           {
-            "id": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
-            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "id": "431a6242-dfba-413f-8168-297a4d4408dc",
+            "caseId": "431a6242-dfba-413f-8168-297a4d4408dc",
             "question": "Which practice modules should new hires complete?",
-            "at": "2026-12-25T08:26:52.656Z",
+            "at": "2026-12-25T08:58:05.704Z",
             "kind": "source",
             "replaces": [],
             "title": "Trainer notes",
@@ -257,16 +256,16 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "b6336e64-33ed-42c5-a610-05fda936f93a",
-            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "id": "bce9a18d-80c7-409c-aeff-06fac461f815",
+            "caseId": "431a6242-dfba-413f-8168-297a4d4408dc",
             "question": "Which practice modules should new hires complete?",
-            "at": "2026-12-25T08:26:52.656Z",
+            "at": "2026-12-25T08:58:09.270Z",
             "kind": "correction",
             "replaces": [
-              "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+              "431a6242-dfba-413f-8168-297a4d4408dc"
             ],
             "title": "Training update",
             "quote": "Transfer is for supervisors. Keep Scan and Recount.",
@@ -277,16 +276,16 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "f06ced78-68f2-48b0-b61a-13c3a4170f61",
-            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "id": "3eda3597-5b27-488b-8eb4-657324713ef4",
+            "caseId": "431a6242-dfba-413f-8168-297a4d4408dc",
             "question": "Which practice modules should new hires complete?",
-            "at": "2026-12-25T08:26:52.657Z",
+            "at": "2026-12-25T08:58:12.817Z",
             "kind": "correction",
             "replaces": [
-              "b6336e64-33ed-42c5-a610-05fda936f93a"
+              "bce9a18d-80c7-409c-aeff-06fac461f815"
             ],
             "title": "Course administrator",
             "quote": "The final order is Recount followed by Scan. Both modules are required.",
@@ -297,11 +296,11 @@
             "revision": 3,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "f06ced78-68f2-48b0-b61a-13c3a4170f61"
+          "3eda3597-5b27-488b-8eb4-657324713ef4"
         ],
         "scope": [
           "Recount",
@@ -313,38 +312,38 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.656Z",
-            "tool": "local.append",
-            "source": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "at": "2026-12-25T08:58:05.704Z",
+            "tool": "memory_add",
+            "source": "431a6242-dfba-413f-8168-297a4d4408dc",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.656Z",
-            "tool": "local.append",
-            "source": "b6336e64-33ed-42c5-a610-05fda936f93a",
+            "at": "2026-12-25T08:58:09.270Z",
+            "tool": "memory_add",
+            "source": "bce9a18d-80c7-409c-aeff-06fac461f815",
             "revision": 2,
             "replaces": [
-              "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+              "431a6242-dfba-413f-8168-297a4d4408dc"
             ]
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.657Z",
-            "tool": "local.append",
-            "source": "f06ced78-68f2-48b0-b61a-13c3a4170f61",
+            "at": "2026-12-25T08:58:12.817Z",
+            "tool": "memory_add",
+            "source": "3eda3597-5b27-488b-8eb4-657324713ef4",
             "revision": 3,
             "replaces": [
-              "b6336e64-33ed-42c5-a610-05fda936f93a"
+              "bce9a18d-80c7-409c-aeff-06fac461f815"
             ]
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.658Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:58:15.240Z",
+            "tool": "memory_get_all",
             "retrieved": 3,
             "through": 3
           },
@@ -352,7 +351,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "f06ced78-68f2-48b0-b61a-13c3a4170f61"
+              "3eda3597-5b27-488b-8eb4-657324713ef4"
             ],
             "decision": "ready",
             "scope": [
@@ -361,34 +360,33 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 3635.2
     }
   ],
-  "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
   "replays": [
     {
-      "started": "2026-12-25T08:26:52.729+00:00",
+      "started": "2026-12-25T09:00:29.174+00:00",
       "action": "plan",
       "request": {
-        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+        "caseId": "431a6242-dfba-413f-8168-297a4d4408dc",
         "version": 1
       },
       "code": 200,
-      "elapsedMs": 0.299,
       "output": {
-        "mode": "local",
-        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+        "mode": "meko",
+        "caseId": "431a6242-dfba-413f-8168-297a4d4408dc",
         "question": "Which practice modules should new hires complete?",
-        "session": "d6dd3cce-7d07-4a76-9dbe-daec1230e734",
-        "readAt": "2026-12-25T08:26:52.729Z",
+        "session": "8c21b042-5165-4c3a-a78a-9ad1ff2c0506",
+        "readAt": "2026-12-25T09:00:31.284Z",
         "version": 1,
         "total": 3,
         "records": [
           {
-            "id": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
-            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "id": "431a6242-dfba-413f-8168-297a4d4408dc",
+            "caseId": "431a6242-dfba-413f-8168-297a4d4408dc",
             "question": "Which practice modules should new hires complete?",
-            "at": "2026-12-25T08:26:52.656Z",
+            "at": "2026-12-25T08:58:05.704Z",
             "kind": "source",
             "replaces": [],
             "title": "Trainer notes",
@@ -401,11 +399,11 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+          "431a6242-dfba-413f-8168-297a4d4408dc"
         ],
         "scope": [
           "Scan",
@@ -418,16 +416,16 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.656Z",
-            "tool": "local.append",
-            "source": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "at": "2026-12-25T08:58:05.704Z",
+            "tool": "memory_add",
+            "source": "431a6242-dfba-413f-8168-297a4d4408dc",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.729Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:31.284Z",
+            "tool": "memory_get_all",
             "retrieved": 3,
             "through": 1
           },
@@ -435,7 +433,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+              "431a6242-dfba-413f-8168-297a4d4408dc"
             ],
             "decision": "ready",
             "scope": [
@@ -445,31 +443,31 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 2110.51
     },
     {
-      "started": "2026-12-25T08:26:52.729+00:00",
+      "started": "2026-12-25T09:00:31.290+00:00",
       "action": "plan",
       "request": {
-        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+        "caseId": "431a6242-dfba-413f-8168-297a4d4408dc",
         "version": 2
       },
       "code": 200,
-      "elapsedMs": 0.338,
       "output": {
-        "mode": "local",
-        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+        "mode": "meko",
+        "caseId": "431a6242-dfba-413f-8168-297a4d4408dc",
         "question": "Which practice modules should new hires complete?",
-        "session": "28e2a38a-2506-4e35-bb60-b936cbcab2db",
-        "readAt": "2026-12-25T08:26:52.730Z",
+        "session": "fc81b03b-f118-4771-8a7b-ff20e37cc404",
+        "readAt": "2026-12-25T09:00:33.408Z",
         "version": 2,
         "total": 3,
         "records": [
           {
-            "id": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
-            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "id": "431a6242-dfba-413f-8168-297a4d4408dc",
+            "caseId": "431a6242-dfba-413f-8168-297a4d4408dc",
             "question": "Which practice modules should new hires complete?",
-            "at": "2026-12-25T08:26:52.656Z",
+            "at": "2026-12-25T08:58:05.704Z",
             "kind": "source",
             "replaces": [],
             "title": "Trainer notes",
@@ -482,16 +480,16 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "b6336e64-33ed-42c5-a610-05fda936f93a",
-            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "id": "bce9a18d-80c7-409c-aeff-06fac461f815",
+            "caseId": "431a6242-dfba-413f-8168-297a4d4408dc",
             "question": "Which practice modules should new hires complete?",
-            "at": "2026-12-25T08:26:52.656Z",
+            "at": "2026-12-25T08:58:09.270Z",
             "kind": "correction",
             "replaces": [
-              "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+              "431a6242-dfba-413f-8168-297a4d4408dc"
             ],
             "title": "Training update",
             "quote": "Transfer is for supervisors. Keep Scan and Recount.",
@@ -502,11 +500,11 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "b6336e64-33ed-42c5-a610-05fda936f93a"
+          "bce9a18d-80c7-409c-aeff-06fac461f815"
         ],
         "scope": [
           "Scan",
@@ -518,27 +516,27 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.656Z",
-            "tool": "local.append",
-            "source": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "at": "2026-12-25T08:58:05.704Z",
+            "tool": "memory_add",
+            "source": "431a6242-dfba-413f-8168-297a4d4408dc",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.656Z",
-            "tool": "local.append",
-            "source": "b6336e64-33ed-42c5-a610-05fda936f93a",
+            "at": "2026-12-25T08:58:09.270Z",
+            "tool": "memory_add",
+            "source": "bce9a18d-80c7-409c-aeff-06fac461f815",
             "revision": 2,
             "replaces": [
-              "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+              "431a6242-dfba-413f-8168-297a4d4408dc"
             ]
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.730Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:33.408Z",
+            "tool": "memory_get_all",
             "retrieved": 3,
             "through": 2
           },
@@ -546,7 +544,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "b6336e64-33ed-42c5-a610-05fda936f93a"
+              "bce9a18d-80c7-409c-aeff-06fac461f815"
             ],
             "decision": "ready",
             "scope": [
@@ -555,31 +553,31 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 2118.79
     },
     {
-      "started": "2026-12-25T08:26:52.730+00:00",
+      "started": "2026-12-25T09:00:33.414+00:00",
       "action": "plan",
       "request": {
-        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+        "caseId": "431a6242-dfba-413f-8168-297a4d4408dc",
         "version": 3
       },
       "code": 200,
-      "elapsedMs": 0.264,
       "output": {
-        "mode": "local",
-        "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+        "mode": "meko",
+        "caseId": "431a6242-dfba-413f-8168-297a4d4408dc",
         "question": "Which practice modules should new hires complete?",
-        "session": "479a2155-487c-4882-84e5-6b31fddd2793",
-        "readAt": "2026-12-25T08:26:52.730Z",
+        "session": "00750ed4-37ae-475a-bc6a-a2002cfa8cca",
+        "readAt": "2026-12-25T09:00:34.543Z",
         "version": 3,
         "total": 3,
         "records": [
           {
-            "id": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
-            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "id": "431a6242-dfba-413f-8168-297a4d4408dc",
+            "caseId": "431a6242-dfba-413f-8168-297a4d4408dc",
             "question": "Which practice modules should new hires complete?",
-            "at": "2026-12-25T08:26:52.656Z",
+            "at": "2026-12-25T08:58:05.704Z",
             "kind": "source",
             "replaces": [],
             "title": "Trainer notes",
@@ -592,16 +590,16 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "b6336e64-33ed-42c5-a610-05fda936f93a",
-            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "id": "bce9a18d-80c7-409c-aeff-06fac461f815",
+            "caseId": "431a6242-dfba-413f-8168-297a4d4408dc",
             "question": "Which practice modules should new hires complete?",
-            "at": "2026-12-25T08:26:52.656Z",
+            "at": "2026-12-25T08:58:09.270Z",
             "kind": "correction",
             "replaces": [
-              "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+              "431a6242-dfba-413f-8168-297a4d4408dc"
             ],
             "title": "Training update",
             "quote": "Transfer is for supervisors. Keep Scan and Recount.",
@@ -612,16 +610,16 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "f06ced78-68f2-48b0-b61a-13c3a4170f61",
-            "caseId": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "id": "3eda3597-5b27-488b-8eb4-657324713ef4",
+            "caseId": "431a6242-dfba-413f-8168-297a4d4408dc",
             "question": "Which practice modules should new hires complete?",
-            "at": "2026-12-25T08:26:52.657Z",
+            "at": "2026-12-25T08:58:12.817Z",
             "kind": "correction",
             "replaces": [
-              "b6336e64-33ed-42c5-a610-05fda936f93a"
+              "bce9a18d-80c7-409c-aeff-06fac461f815"
             ],
             "title": "Course administrator",
             "quote": "The final order is Recount followed by Scan. Both modules are required.",
@@ -632,11 +630,11 @@
             "revision": 3,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "f06ced78-68f2-48b0-b61a-13c3a4170f61"
+          "3eda3597-5b27-488b-8eb4-657324713ef4"
         ],
         "scope": [
           "Recount",
@@ -648,38 +646,38 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.656Z",
-            "tool": "local.append",
-            "source": "0090d925-f225-4d59-a6cc-c716c6b2b1cb",
+            "at": "2026-12-25T08:58:05.704Z",
+            "tool": "memory_add",
+            "source": "431a6242-dfba-413f-8168-297a4d4408dc",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.656Z",
-            "tool": "local.append",
-            "source": "b6336e64-33ed-42c5-a610-05fda936f93a",
+            "at": "2026-12-25T08:58:09.270Z",
+            "tool": "memory_add",
+            "source": "bce9a18d-80c7-409c-aeff-06fac461f815",
             "revision": 2,
             "replaces": [
-              "0090d925-f225-4d59-a6cc-c716c6b2b1cb"
+              "431a6242-dfba-413f-8168-297a4d4408dc"
             ]
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.657Z",
-            "tool": "local.append",
-            "source": "f06ced78-68f2-48b0-b61a-13c3a4170f61",
+            "at": "2026-12-25T08:58:12.817Z",
+            "tool": "memory_add",
+            "source": "3eda3597-5b27-488b-8eb4-657324713ef4",
             "revision": 3,
             "replaces": [
-              "b6336e64-33ed-42c5-a610-05fda936f93a"
+              "bce9a18d-80c7-409c-aeff-06fac461f815"
             ]
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.730Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:34.543Z",
+            "tool": "memory_get_all",
             "retrieved": 3,
             "through": 3
           },
@@ -687,7 +685,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "f06ced78-68f2-48b0-b61a-13c3a4170f61"
+              "3eda3597-5b27-488b-8eb4-657324713ef4"
             ],
             "decision": "ready",
             "scope": [
@@ -696,7 +694,9 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 1129.27
     }
-  ]
+  ],
+  "caseId": "431a6242-dfba-413f-8168-297a4d4408dc"
 }

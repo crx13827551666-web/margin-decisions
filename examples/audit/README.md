@@ -17,12 +17,20 @@ node examples/audit/report.mjs --check
 node examples/audit/report.mjs > my-audit.html
 ```
 
-The first command replays every revision with the application’s planner. It checks all 12 distinct question and case IDs, 37 recorded write results, 37 historical reads and the final answer keys. It also checks one stale write and the subsequent recovery. An inconsistent record stops the command. The second command performs the same checks and emits a self-contained HTML report. It uses the recorded data and starts no services.
+The first command replays every revision with the application’s planner. It checks all 12 distinct question and case IDs, 37 confirmed entries, 37 historical reads, 12 conversation digests, the archived v4 export and the final answer keys. It also checks one stale write and the subsequent recovery. An inconsistent record stops the command. The second command performs the same checks and emits a self-contained HTML report. It uses the recorded data and starts no services.
 
 ## What was measured
 
-The observations came from a new, isolated SQLite journal running the real Margin HTTP service. Sources, quotes and scopes are fictional inputs. Every JSON file includes the case label, the expected final scope, the requests and replies for this case, and a second read of every revision. The unrelated list of cases was removed from replies. The three branches of this exercise are ready, on hold and resolved after a hold. A later claim can reopen a resolved decision.
+The real Margin HTTP service used a dedicated Meko Cloud datapack and fictional retail inputs. The 12 files in `observed/` each retain one case’s requests, replies, timestamps, expected scope and historical reads. Replies omit the list of unrelated cases. The six SQLite exports in the parent directory illustrate one separate local example.
 
-The collector wrote the first three records of decision 01 and attempted a ruling based on v2. The service refused the stale request with HTTP 409. The remaining cases were entered in the same journal. After a restart, the collector read the same v3 conflict, recorded the owner’s reviewed ruling against v3 and replayed all 37 revisions. Each HTTP duration measures the time from starting a loopback request to receiving its response body. Timestamps and durations describe this particular run.
+The first save returned HTTP 503. Meko had stored the record in a plain-text data field the client did not yet read. After a compatibility fix, a fresh read confirmed the original entry exactly once. Decision 01 preserves both observations. The service rejected an approval based on v2 with HTTP 409. We restarted Margin, read the same v3 conflict and submitted the ruling against v3. We then entered the remaining cases and read each version from Meko. A transient connection failure during testing prompted a readback before continuing. No write was repeated without checking the cloud state.
 
-The synthetic fixture data and human approval examples are supplied by the exercise. A decision here is the planner's scope recommendation or hold. There is no real-world order, model call, cloud traffic or statement about live Meko performance. The 12 audit cases are separate from the six earlier exports in the parent directory. They must not be counted together as 18 decisions.
+Request timings span loopback HTTP through the full Margin response and include cloud calls. They describe the requests shown, excluding setup, connection checks, interruptions before a write and separate archive and conversation checks. Margin applies deterministic rules and sends no prompts to a language model. Provider-internal token counts are unknown.
+
+## What the files establish
+
+- `pilot-v4.json` is the export downloaded after the app uploaded a trace and retrieved it using artifact_put and artifact_get. `verified.json` records the digest shown by the app and the byte count. The report checks both and compares the decision to the original ruling.
+- A separate test export sent each version’s input and observed outcome to a named Meko conversation using conversation_add_message. It verified the full text of each pair with conversation_get. `conversations.json` holds local counts, check times and SHA-256 digests of the ordered pairs. Open **Read the conversation** to view that wording. Personal account identifiers and provider credentials are omitted.
+- Meko generated 37 derivative memories alongside the 37 journal entries. Only the latter drive the planner. After verifying the derivative batch, the final cloud read reproduced all 37 outcomes once more. The saved hashes support local consistency checks. They are not a provider signature or an ongoing connection to the original account.
+
+The browser report and verification commands run without a network connection. A key is needed only to run your own live cloud experiment. See the repository README for setup and limits.

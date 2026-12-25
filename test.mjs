@@ -277,3 +277,136 @@ test('Meko only accepts the supported protocol and complete pagination metadata'
     assert.deepEqual(methods,['initialize'])
   })
 })
+
+test('a conversation-aware Meko journal nests reads, writes and artifact checks under the returned ID',async()=>{
+  const journal='3c11d7fd5f4346d7b7bb045f4c26bcac'
+  const calls=[],memories=[]
+  let content,malformed=false,extraField=false
+  const send=async(_,options)=>{
+    const {method,params,id}=JSON.parse(options.body)
+    const ok=result=>Response.json({jsonrpc:'2.0',result,id})
+    if(method==='initialize')return ok({protocolVersion:'2025-06-18'})
+    if(method==='notifications/initialized')return new Response(null,{status:202})
+    if(method==='tools/list'){
+      const args={
+        conversation_create:['session_id','title'],memory_get_all:['page','page_size'],memory_add:['text'],
+        artifact_put:['content_type','filename','content_base64'],artifact_get:['content_hash']
+      }
+      return ok({tools:Object.entries(args).map(([name,fields])=>{
+        const required=name==='conversation_create'?[]:['conversation_id']
+        if (name==='memory_add' && extraField) required.push('unknown_field')
+        const properties=Object.fromEntries([...fields,'datapack_id','agent_id',...required].map(k=>[k,{}]))
+        return {name,inputSchema:{properties,required}}
+      })})
+    }
+    const {name,arguments:a}=params
+    calls.push(name)
+    assert.equal(a.datapack_id,'audit-only')
+    const result=data=>ok({content:[{type:'text',text:JSON.stringify(data)}]})
+    if(name==='conversation_create'){
+      assert.equal(a.session_id,'margin:journal:audit-only')
+      return result({id:malformed?'':journal})
+    }
+    assert.equal(a.conversation_id,journal)
+    if(name==='memory_get_all')return result({memories,total:memories.length,page:1,total_pages:1})
+    if(name==='memory_add'){
+      memories.push({data:a.text,user_name:'not saved',is_mine:true})
+      return result({success:true})
+    }
+    if(name==='artifact_put'){
+      content=a.content_base64
+      return result({content_hash:createHash('sha256').update(Buffer.from(content,'base64')).digest('hex')})
+    }
+    assert.equal(name,'artifact_get')
+    return result({content_base64:content})
+  }
+  const client=()=>meko({MEKO_KEY:'fake',MEKO_DATAPACK_ID:'audit-only'},send)
+  const api=client()
+  assert.deepEqual(await api.read(),[])
+  await api.add([],{id:'synthetic'})
+  await api.archive({caseId:'practice',version:4})
+  assert.deepEqual(calls,['conversation_create','memory_get_all','memory_add','artifact_put','artifact_get'])
+  assert.deepEqual(await client().read(),[{position:1,id:'synthetic'}])
+  assert.deepEqual(calls.slice(-2),['conversation_create','memory_get_all'])
+  malformed=true
+  const before=calls.length
+  await assert.rejects(client().add([],{id:'invalid-setup'}),/Unverified Meko response/)
+  assert.deepEqual(calls.slice(before),['conversation_create'])
+  malformed=false
+  extraField=true
+  const checkpoint=calls.length
+  await assert.rejects(client().add([],{id:'unsupported-schema'}),/Unverified Meko response/)
+  assert.equal(calls.length,checkpoint)
+})
+
+test('a connect timeout permits one more read but never repeats a memory write',async()=>{
+  const attempts={memory_get_all:0,memory_add:0}
+  let alwaysFail=false
+  const send=async(_,options)=>{
+    const {method,params,id}=JSON.parse(options.body)
+    const ok=result=>Response.json({jsonrpc:'2.0',result,id})
+    if(method==='initialize')return ok({protocolVersion:'2025-06-18'})
+    if(method==='notifications/initialized')return new Response(null,{status:202})
+    if(method==='tools/list')return ok({tools:Object.keys(attempts).map(name=>({
+      name,inputSchema:{properties:{datapack_id:{},agent_id:{},page:{},page_size:{},text:{}}}
+    }))})
+    const count=++attempts[params.name]
+    if (alwaysFail || count===1) throw new TypeError('fetch failed',{cause:{code:'UND_ERR_CONNECT_TIMEOUT'}})
+    return ok({structuredContent:{memories:[],total:0,total_pages:1}})
+  }
+  const client=meko({MEKO_KEY:'fake',MEKO_DATAPACK_ID:'recovery-only'},send)
+  assert.deepEqual(await client.read(),[])
+  assert.equal(attempts.memory_get_all,2)
+  await assert.rejects(client.add([],{id:'once'}),/fetch failed/)
+  assert.equal(attempts.memory_add,1)
+  alwaysFail=true
+  await assert.rejects(client.read(),/fetch failed/)
+  assert.equal(attempts.memory_get_all,4)
+})
+
+test('derived conversation notes never replace the journal or mask unexpected entries',async()=>{
+  const main='c214ac15-f439-4784-bb22-ea3b2ace4d45'
+  const thread='d6d55610-a580-4ae1-8c0c-81d296d71568'
+  const note={id:'n1',is_mine:true,agent_id:'margin-planner',conversation_id:thread,data:'Pilot stores need training.'}
+  const source={is_mine:true,agent_id:'margin-researcher',conversation_id:main,
+    data:'Margin/decision/v2 '+JSON.stringify({position:1,id:'one',caseId:'one',question:'Pilot?',title:'Source',kind:'source',quote:'Train first.'})}
+  let entries=[note,source],origin='Margin audit replay',lookups=0
+  const send=async(_,options)=>{
+    const {method,params,id}=JSON.parse(options.body)
+    const ok=result=>Response.json({jsonrpc:'2.0',result,id})
+    if(method==='initialize')return ok({protocolVersion:'2025-06-18'})
+    if(method==='notifications/initialized')return new Response(null,{status:202})
+    if(method==='tools/list')return ok({tools:['memory_get_all','conversation_get'].map(name=>({
+      name,inputSchema:{required:name==='conversation_get'?['conversation_id']:[],
+        properties:{datapack_id:{},agent_id:{},conversation_id:{},page:{},page_size:{},include_messages:{},offset:{},limit:{}}}
+    }))})
+    if(params.name==='memory_get_all')return ok({structuredContent:{memories:entries,total:entries.length,total_pages:1}})
+    assert.equal(params.name,'conversation_get')
+    assert.equal(params.arguments.conversation_id,thread)
+    lookups++
+    return ok({structuredContent:{id:thread.replaceAll('-',''),agent_id:'margin-planner',title:'Margin • 01 • Pilot',
+      message_count:1,messages:[{metadata:{origin,synthetic:true,version:1},input:'Pilot?\n\nv1 · Source (source)\nTrain first.\nProposed scope — Harbor',output:'Ready'}]}})
+  }
+  const snapshot=values=>createHash('sha256').update(JSON.stringify(values.map(t=>
+    JSON.stringify([t.conversation_id,t.id,t.data])).sort())).digest('hex')
+  const client=(digest=snapshot([note]))=>meko({MEKO_KEY:'fake',MEKO_DATAPACK_ID:'audit-only',
+    MEKO_REPLAY_NOTES_SHA256:digest},send)
+  const service=client()
+  assert.deepEqual((await service.read()).map(r=>r.id),['one'])
+  assert.equal((await service.read()).length,1)
+  assert.equal(lookups,2)
+  await assert.rejects(client('').read())
+  const sameThread={...note,conversation_id:main.replaceAll('-','')}
+  entries=[sameThread,source]
+  await assert.rejects(client(snapshot([sameThread])).read(),/Unverified Meko response/)
+  entries=[note,source]
+  origin='unrelated'
+  await assert.rejects(service.read(),/Unverified Meko response/)
+  origin='Margin audit replay'
+  for(const malformed of [[note],[source,{...note,data:'Different note'}],[source,{...note,is_mine:false}],[source,{...note,agent_id:'other'}],
+    [source,{...note,conversation_id:main}],[source,{...note,data:'Margin/decision/bad'}],
+    [source,note,note],[source,{...note,memory:'invalid'}]]){
+    entries=malformed
+    await assert.rejects(service.read())
+  }
+})

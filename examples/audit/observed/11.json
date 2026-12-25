@@ -5,7 +5,7 @@
   "expected": [],
   "events": [
     {
-      "started": "2026-12-25T08:26:52.658+00:00",
+      "started": "2026-12-25T08:58:15.248+00:00",
       "action": "record",
       "request": {
         "kind": "source",
@@ -14,25 +14,24 @@
         "scope": [
           "Birch"
         ],
-        "question": "Which branches move to the second wave?",
-        "version": 0
+        "version": 0,
+        "question": "Which branches move to the second wave?"
       },
       "code": 200,
-      "elapsedMs": 0.61,
       "output": {
-        "mode": "local",
-        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "mode": "meko",
+        "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
         "question": "Which branches move to the second wave?",
-        "session": "3348c546-4d15-4b6b-8168-60b63860dff7",
-        "readAt": "2026-12-25T08:26:52.658Z",
+        "session": "09cdddf8-fdc2-478d-939e-dfde7a4205af",
+        "readAt": "2026-12-25T08:58:19.719Z",
         "version": 1,
         "total": 1,
         "records": [
           {
-            "id": "238e08d2-1dbd-4435-9650-1bc4458db6be",
-            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "id": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
+            "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "question": "Which branches move to the second wave?",
-            "at": "2026-12-25T08:26:52.658Z",
+            "at": "2026-12-25T08:58:17.473Z",
             "kind": "source",
             "replaces": [],
             "title": "Capacity check",
@@ -43,11 +42,11 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "238e08d2-1dbd-4435-9650-1bc4458db6be"
+          "89fb0673-fda8-471b-bde4-6e5bca02e4e8"
         ],
         "scope": [
           "Birch"
@@ -58,16 +57,16 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.658Z",
-            "tool": "local.append",
-            "source": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "at": "2026-12-25T08:58:17.473Z",
+            "tool": "memory_add",
+            "source": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.658Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:58:19.719Z",
+            "tool": "memory_get_all",
             "retrieved": 1,
             "through": 1
           },
@@ -75,7 +74,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "238e08d2-1dbd-4435-9650-1bc4458db6be"
+              "89fb0673-fda8-471b-bde4-6e5bca02e4e8"
             ],
             "decision": "ready",
             "scope": [
@@ -83,10 +82,11 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 4472.16
     },
     {
-      "started": "2026-12-25T08:26:52.658+00:00",
+      "started": "2026-12-25T08:58:19.730+00:00",
       "action": "record",
       "request": {
         "kind": "source",
@@ -95,25 +95,24 @@
         "scope": [
           "Moor"
         ],
-        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
-        "version": 1
+        "version": 1,
+        "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8"
       },
       "code": 200,
-      "elapsedMs": 0.622,
       "output": {
-        "mode": "local",
-        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "mode": "meko",
+        "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
         "question": "Which branches move to the second wave?",
-        "session": "00062429-86ae-4870-9d8b-bc90ae03aedd",
-        "readAt": "2026-12-25T08:26:52.659Z",
+        "session": "7951afe3-5a40-45d8-b9f0-0722de4ed769",
+        "readAt": "2026-12-25T08:58:23.336Z",
         "version": 2,
         "total": 2,
         "records": [
           {
-            "id": "238e08d2-1dbd-4435-9650-1bc4458db6be",
-            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "id": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
+            "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "question": "Which branches move to the second wave?",
-            "at": "2026-12-25T08:26:52.658Z",
+            "at": "2026-12-25T08:58:17.473Z",
             "kind": "source",
             "replaces": [],
             "title": "Capacity check",
@@ -124,13 +123,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
-            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "id": "94336dc2-62f5-4ef4-a189-47c861c5b44c",
+            "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "question": "Which branches move to the second wave?",
-            "at": "2026-12-25T08:26:52.659Z",
+            "at": "2026-12-25T08:58:20.896Z",
             "kind": "source",
             "replaces": [],
             "title": "Delivery check",
@@ -141,12 +140,12 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "238e08d2-1dbd-4435-9650-1bc4458db6be",
-          "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+          "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
+          "94336dc2-62f5-4ef4-a189-47c861c5b44c"
         ],
         "scope": [],
         "status": "blocked",
@@ -155,25 +154,25 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.658Z",
-            "tool": "local.append",
-            "source": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "at": "2026-12-25T08:58:17.473Z",
+            "tool": "memory_add",
+            "source": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.659Z",
-            "tool": "local.append",
-            "source": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
+            "at": "2026-12-25T08:58:20.896Z",
+            "tool": "memory_add",
+            "source": "94336dc2-62f5-4ef4-a189-47c861c5b44c",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.659Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:58:23.336Z",
+            "tool": "memory_get_all",
             "retrieved": 2,
             "through": 2
           },
@@ -181,17 +180,18 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "238e08d2-1dbd-4435-9650-1bc4458db6be",
-              "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+              "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
+              "94336dc2-62f5-4ef4-a189-47c861c5b44c"
             ],
             "decision": "blocked",
             "scope": []
           }
         ]
-      }
+      },
+      "elapsedMs": 3606.94
     },
     {
-      "started": "2026-12-25T08:26:52.659+00:00",
+      "started": "2026-12-25T08:58:23.346+00:00",
       "action": "record",
       "request": {
         "kind": "ruling",
@@ -200,25 +200,24 @@
         "scope": [
           "Birch"
         ],
-        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
-        "version": 2
+        "version": 2,
+        "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8"
       },
       "code": 200,
-      "elapsedMs": 0.619,
       "output": {
-        "mode": "local",
-        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "mode": "meko",
+        "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
         "question": "Which branches move to the second wave?",
-        "session": "4109ef61-3705-4d08-a3b9-8963fa447e7c",
-        "readAt": "2026-12-25T08:26:52.659Z",
+        "session": "a6893ea1-6c05-4d04-9643-33e8ad01622a",
+        "readAt": "2026-12-25T08:58:27.010Z",
         "version": 3,
         "total": 3,
         "records": [
           {
-            "id": "238e08d2-1dbd-4435-9650-1bc4458db6be",
-            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "id": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
+            "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "question": "Which branches move to the second wave?",
-            "at": "2026-12-25T08:26:52.658Z",
+            "at": "2026-12-25T08:58:17.473Z",
             "kind": "source",
             "replaces": [],
             "title": "Capacity check",
@@ -229,13 +228,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
-            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "id": "94336dc2-62f5-4ef4-a189-47c861c5b44c",
+            "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "question": "Which branches move to the second wave?",
-            "at": "2026-12-25T08:26:52.659Z",
+            "at": "2026-12-25T08:58:20.896Z",
             "kind": "source",
             "replaces": [],
             "title": "Delivery check",
@@ -246,17 +245,17 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "71d46e94-b735-41b4-b4e0-bb6d88efe701",
-            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "id": "fcd57c29-cf3c-43a1-8e94-bf8a98261ccc",
+            "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "question": "Which branches move to the second wave?",
-            "at": "2026-12-25T08:26:52.659Z",
+            "at": "2026-12-25T08:58:24.499Z",
             "kind": "ruling",
             "replaces": [
-              "238e08d2-1dbd-4435-9650-1bc4458db6be",
-              "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+              "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
+              "94336dc2-62f5-4ef4-a189-47c861c5b44c"
             ],
             "title": "Programme owner",
             "quote": "Start at Birch with a local driver.",
@@ -266,11 +265,11 @@
             "revision": 3,
             "actor": "project owner",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "71d46e94-b735-41b4-b4e0-bb6d88efe701"
+          "fcd57c29-cf3c-43a1-8e94-bf8a98261ccc"
         ],
         "scope": [
           "Birch"
@@ -281,37 +280,37 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.658Z",
-            "tool": "local.append",
-            "source": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "at": "2026-12-25T08:58:17.473Z",
+            "tool": "memory_add",
+            "source": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.659Z",
-            "tool": "local.append",
-            "source": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
+            "at": "2026-12-25T08:58:20.896Z",
+            "tool": "memory_add",
+            "source": "94336dc2-62f5-4ef4-a189-47c861c5b44c",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "project owner",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.659Z",
-            "tool": "local.append",
-            "source": "71d46e94-b735-41b4-b4e0-bb6d88efe701",
+            "at": "2026-12-25T08:58:24.499Z",
+            "tool": "memory_add",
+            "source": "fcd57c29-cf3c-43a1-8e94-bf8a98261ccc",
             "revision": 3,
             "replaces": [
-              "238e08d2-1dbd-4435-9650-1bc4458db6be",
-              "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+              "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
+              "94336dc2-62f5-4ef4-a189-47c861c5b44c"
             ]
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.659Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:58:27.010Z",
+            "tool": "memory_get_all",
             "retrieved": 3,
             "through": 3
           },
@@ -319,7 +318,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "71d46e94-b735-41b4-b4e0-bb6d88efe701"
+              "fcd57c29-cf3c-43a1-8e94-bf8a98261ccc"
             ],
             "decision": "ready",
             "scope": [
@@ -327,10 +326,11 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 3664.22
     },
     {
-      "started": "2026-12-25T08:26:52.660+00:00",
+      "started": "2026-12-25T08:58:27.014+00:00",
       "action": "record",
       "request": {
         "kind": "source",
@@ -339,25 +339,24 @@
         "scope": [
           "Moor"
         ],
-        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
-        "version": 3
+        "version": 3,
+        "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8"
       },
       "code": 200,
-      "elapsedMs": 0.603,
       "output": {
-        "mode": "local",
-        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "mode": "meko",
+        "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
         "question": "Which branches move to the second wave?",
-        "session": "d1b4d2b5-7155-4a0e-94dd-14e0be265b83",
-        "readAt": "2026-12-25T08:26:52.660Z",
+        "session": "0c505a17-0858-46e8-9563-41d1bb8fabb6",
+        "readAt": "2026-12-25T08:58:30.463Z",
         "version": 4,
         "total": 4,
         "records": [
           {
-            "id": "238e08d2-1dbd-4435-9650-1bc4458db6be",
-            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "id": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
+            "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "question": "Which branches move to the second wave?",
-            "at": "2026-12-25T08:26:52.658Z",
+            "at": "2026-12-25T08:58:17.473Z",
             "kind": "source",
             "replaces": [],
             "title": "Capacity check",
@@ -368,13 +367,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
-            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "id": "94336dc2-62f5-4ef4-a189-47c861c5b44c",
+            "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "question": "Which branches move to the second wave?",
-            "at": "2026-12-25T08:26:52.659Z",
+            "at": "2026-12-25T08:58:20.896Z",
             "kind": "source",
             "replaces": [],
             "title": "Delivery check",
@@ -385,17 +384,17 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "71d46e94-b735-41b4-b4e0-bb6d88efe701",
-            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "id": "fcd57c29-cf3c-43a1-8e94-bf8a98261ccc",
+            "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "question": "Which branches move to the second wave?",
-            "at": "2026-12-25T08:26:52.659Z",
+            "at": "2026-12-25T08:58:24.499Z",
             "kind": "ruling",
             "replaces": [
-              "238e08d2-1dbd-4435-9650-1bc4458db6be",
-              "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+              "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
+              "94336dc2-62f5-4ef4-a189-47c861c5b44c"
             ],
             "title": "Programme owner",
             "quote": "Start at Birch with a local driver.",
@@ -405,13 +404,13 @@
             "revision": 3,
             "actor": "project owner",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "7062df11-5f7f-4522-bc9d-ee1152421531",
-            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "id": "2a5482ac-f4a4-4b3e-af31-9c799f55cb36",
+            "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "question": "Which branches move to the second wave?",
-            "at": "2026-12-25T08:26:52.660Z",
+            "at": "2026-12-25T08:58:28.121Z",
             "kind": "source",
             "replaces": [],
             "title": "Updated venue check",
@@ -422,12 +421,12 @@
             "revision": 4,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "71d46e94-b735-41b4-b4e0-bb6d88efe701",
-          "7062df11-5f7f-4522-bc9d-ee1152421531"
+          "fcd57c29-cf3c-43a1-8e94-bf8a98261ccc",
+          "2a5482ac-f4a4-4b3e-af31-9c799f55cb36"
         ],
         "scope": [],
         "status": "blocked",
@@ -436,46 +435,46 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.658Z",
-            "tool": "local.append",
-            "source": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "at": "2026-12-25T08:58:17.473Z",
+            "tool": "memory_add",
+            "source": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.659Z",
-            "tool": "local.append",
-            "source": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
+            "at": "2026-12-25T08:58:20.896Z",
+            "tool": "memory_add",
+            "source": "94336dc2-62f5-4ef4-a189-47c861c5b44c",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "project owner",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.659Z",
-            "tool": "local.append",
-            "source": "71d46e94-b735-41b4-b4e0-bb6d88efe701",
+            "at": "2026-12-25T08:58:24.499Z",
+            "tool": "memory_add",
+            "source": "fcd57c29-cf3c-43a1-8e94-bf8a98261ccc",
             "revision": 3,
             "replaces": [
-              "238e08d2-1dbd-4435-9650-1bc4458db6be",
-              "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+              "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
+              "94336dc2-62f5-4ef4-a189-47c861c5b44c"
             ]
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.660Z",
-            "tool": "local.append",
-            "source": "7062df11-5f7f-4522-bc9d-ee1152421531",
+            "at": "2026-12-25T08:58:28.121Z",
+            "tool": "memory_add",
+            "source": "2a5482ac-f4a4-4b3e-af31-9c799f55cb36",
             "revision": 4,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.660Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:58:30.463Z",
+            "tool": "memory_get_all",
             "retrieved": 4,
             "through": 4
           },
@@ -483,41 +482,40 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "71d46e94-b735-41b4-b4e0-bb6d88efe701",
-              "7062df11-5f7f-4522-bc9d-ee1152421531"
+              "fcd57c29-cf3c-43a1-8e94-bf8a98261ccc",
+              "2a5482ac-f4a4-4b3e-af31-9c799f55cb36"
             ],
             "decision": "blocked",
             "scope": []
           }
         ]
-      }
+      },
+      "elapsedMs": 3449.31
     }
   ],
-  "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
   "replays": [
     {
-      "started": "2026-12-25T08:26:52.731+00:00",
+      "started": "2026-12-25T09:00:34.550+00:00",
       "action": "plan",
       "request": {
-        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
         "version": 1
       },
       "code": 200,
-      "elapsedMs": 0.33,
       "output": {
-        "mode": "local",
-        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "mode": "meko",
+        "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
         "question": "Which branches move to the second wave?",
-        "session": "5e4cd896-6c57-4438-b44b-67345b68e65b",
-        "readAt": "2026-12-25T08:26:52.731Z",
+        "session": "76f2fe0b-e1f3-43dc-a467-c4b7b2634b22",
+        "readAt": "2026-12-25T09:00:39.032Z",
         "version": 1,
         "total": 4,
         "records": [
           {
-            "id": "238e08d2-1dbd-4435-9650-1bc4458db6be",
-            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "id": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
+            "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "question": "Which branches move to the second wave?",
-            "at": "2026-12-25T08:26:52.658Z",
+            "at": "2026-12-25T08:58:17.473Z",
             "kind": "source",
             "replaces": [],
             "title": "Capacity check",
@@ -528,11 +526,11 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "238e08d2-1dbd-4435-9650-1bc4458db6be"
+          "89fb0673-fda8-471b-bde4-6e5bca02e4e8"
         ],
         "scope": [
           "Birch"
@@ -543,16 +541,16 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.658Z",
-            "tool": "local.append",
-            "source": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "at": "2026-12-25T08:58:17.473Z",
+            "tool": "memory_add",
+            "source": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.731Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:39.032Z",
+            "tool": "memory_get_all",
             "retrieved": 4,
             "through": 1
           },
@@ -560,7 +558,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "238e08d2-1dbd-4435-9650-1bc4458db6be"
+              "89fb0673-fda8-471b-bde4-6e5bca02e4e8"
             ],
             "decision": "ready",
             "scope": [
@@ -568,31 +566,31 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 4483.15
     },
     {
-      "started": "2026-12-25T08:26:52.731+00:00",
+      "started": "2026-12-25T09:00:39.047+00:00",
       "action": "plan",
       "request": {
-        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
         "version": 2
       },
       "code": 200,
-      "elapsedMs": 0.26,
       "output": {
-        "mode": "local",
-        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "mode": "meko",
+        "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
         "question": "Which branches move to the second wave?",
-        "session": "3519a54f-6fde-4ae3-abf2-a6725cc18e7f",
-        "readAt": "2026-12-25T08:26:52.731Z",
+        "session": "71c0629b-a50d-48c2-a0df-663b2058a7d5",
+        "readAt": "2026-12-25T09:00:40.683Z",
         "version": 2,
         "total": 4,
         "records": [
           {
-            "id": "238e08d2-1dbd-4435-9650-1bc4458db6be",
-            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "id": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
+            "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "question": "Which branches move to the second wave?",
-            "at": "2026-12-25T08:26:52.658Z",
+            "at": "2026-12-25T08:58:17.473Z",
             "kind": "source",
             "replaces": [],
             "title": "Capacity check",
@@ -603,13 +601,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
-            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "id": "94336dc2-62f5-4ef4-a189-47c861c5b44c",
+            "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "question": "Which branches move to the second wave?",
-            "at": "2026-12-25T08:26:52.659Z",
+            "at": "2026-12-25T08:58:20.896Z",
             "kind": "source",
             "replaces": [],
             "title": "Delivery check",
@@ -620,12 +618,12 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "238e08d2-1dbd-4435-9650-1bc4458db6be",
-          "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+          "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
+          "94336dc2-62f5-4ef4-a189-47c861c5b44c"
         ],
         "scope": [],
         "status": "blocked",
@@ -634,25 +632,25 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.658Z",
-            "tool": "local.append",
-            "source": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "at": "2026-12-25T08:58:17.473Z",
+            "tool": "memory_add",
+            "source": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.659Z",
-            "tool": "local.append",
-            "source": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
+            "at": "2026-12-25T08:58:20.896Z",
+            "tool": "memory_add",
+            "source": "94336dc2-62f5-4ef4-a189-47c861c5b44c",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.731Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:40.683Z",
+            "tool": "memory_get_all",
             "retrieved": 4,
             "through": 2
           },
@@ -660,38 +658,38 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "238e08d2-1dbd-4435-9650-1bc4458db6be",
-              "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+              "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
+              "94336dc2-62f5-4ef4-a189-47c861c5b44c"
             ],
             "decision": "blocked",
             "scope": []
           }
         ]
-      }
+      },
+      "elapsedMs": 1636.87
     },
     {
-      "started": "2026-12-25T08:26:52.731+00:00",
+      "started": "2026-12-25T09:00:40.698+00:00",
       "action": "plan",
       "request": {
-        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
         "version": 3
       },
       "code": 200,
-      "elapsedMs": 0.249,
       "output": {
-        "mode": "local",
-        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "mode": "meko",
+        "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
         "question": "Which branches move to the second wave?",
-        "session": "ad5247cf-1733-4890-a32b-76a53fecec49",
-        "readAt": "2026-12-25T08:26:52.731Z",
+        "session": "4408cc4c-8afc-4a62-897d-e8c3c0ce935c",
+        "readAt": "2026-12-25T09:00:41.833Z",
         "version": 3,
         "total": 4,
         "records": [
           {
-            "id": "238e08d2-1dbd-4435-9650-1bc4458db6be",
-            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "id": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
+            "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "question": "Which branches move to the second wave?",
-            "at": "2026-12-25T08:26:52.658Z",
+            "at": "2026-12-25T08:58:17.473Z",
             "kind": "source",
             "replaces": [],
             "title": "Capacity check",
@@ -702,13 +700,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
-            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "id": "94336dc2-62f5-4ef4-a189-47c861c5b44c",
+            "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "question": "Which branches move to the second wave?",
-            "at": "2026-12-25T08:26:52.659Z",
+            "at": "2026-12-25T08:58:20.896Z",
             "kind": "source",
             "replaces": [],
             "title": "Delivery check",
@@ -719,17 +717,17 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "71d46e94-b735-41b4-b4e0-bb6d88efe701",
-            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "id": "fcd57c29-cf3c-43a1-8e94-bf8a98261ccc",
+            "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "question": "Which branches move to the second wave?",
-            "at": "2026-12-25T08:26:52.659Z",
+            "at": "2026-12-25T08:58:24.499Z",
             "kind": "ruling",
             "replaces": [
-              "238e08d2-1dbd-4435-9650-1bc4458db6be",
-              "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+              "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
+              "94336dc2-62f5-4ef4-a189-47c861c5b44c"
             ],
             "title": "Programme owner",
             "quote": "Start at Birch with a local driver.",
@@ -739,11 +737,11 @@
             "revision": 3,
             "actor": "project owner",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "71d46e94-b735-41b4-b4e0-bb6d88efe701"
+          "fcd57c29-cf3c-43a1-8e94-bf8a98261ccc"
         ],
         "scope": [
           "Birch"
@@ -754,37 +752,37 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.658Z",
-            "tool": "local.append",
-            "source": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "at": "2026-12-25T08:58:17.473Z",
+            "tool": "memory_add",
+            "source": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.659Z",
-            "tool": "local.append",
-            "source": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
+            "at": "2026-12-25T08:58:20.896Z",
+            "tool": "memory_add",
+            "source": "94336dc2-62f5-4ef4-a189-47c861c5b44c",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "project owner",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.659Z",
-            "tool": "local.append",
-            "source": "71d46e94-b735-41b4-b4e0-bb6d88efe701",
+            "at": "2026-12-25T08:58:24.499Z",
+            "tool": "memory_add",
+            "source": "fcd57c29-cf3c-43a1-8e94-bf8a98261ccc",
             "revision": 3,
             "replaces": [
-              "238e08d2-1dbd-4435-9650-1bc4458db6be",
-              "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+              "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
+              "94336dc2-62f5-4ef4-a189-47c861c5b44c"
             ]
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.731Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:41.833Z",
+            "tool": "memory_get_all",
             "retrieved": 4,
             "through": 3
           },
@@ -792,7 +790,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "71d46e94-b735-41b4-b4e0-bb6d88efe701"
+              "fcd57c29-cf3c-43a1-8e94-bf8a98261ccc"
             ],
             "decision": "ready",
             "scope": [
@@ -800,31 +798,31 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 1134.85
     },
     {
-      "started": "2026-12-25T08:26:52.731+00:00",
+      "started": "2026-12-25T09:00:41.839+00:00",
       "action": "plan",
       "request": {
-        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
         "version": 4
       },
       "code": 200,
-      "elapsedMs": 0.328,
       "output": {
-        "mode": "local",
-        "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+        "mode": "meko",
+        "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
         "question": "Which branches move to the second wave?",
-        "session": "51da48a8-b958-4ba8-91d4-ca5e0b434481",
-        "readAt": "2026-12-25T08:26:52.732Z",
+        "session": "18aea809-2ea1-4055-ad2c-3339eaaf57e9",
+        "readAt": "2026-12-25T09:00:43.980Z",
         "version": 4,
         "total": 4,
         "records": [
           {
-            "id": "238e08d2-1dbd-4435-9650-1bc4458db6be",
-            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "id": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
+            "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "question": "Which branches move to the second wave?",
-            "at": "2026-12-25T08:26:52.658Z",
+            "at": "2026-12-25T08:58:17.473Z",
             "kind": "source",
             "replaces": [],
             "title": "Capacity check",
@@ -835,13 +833,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
-            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "id": "94336dc2-62f5-4ef4-a189-47c861c5b44c",
+            "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "question": "Which branches move to the second wave?",
-            "at": "2026-12-25T08:26:52.659Z",
+            "at": "2026-12-25T08:58:20.896Z",
             "kind": "source",
             "replaces": [],
             "title": "Delivery check",
@@ -852,17 +850,17 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "71d46e94-b735-41b4-b4e0-bb6d88efe701",
-            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "id": "fcd57c29-cf3c-43a1-8e94-bf8a98261ccc",
+            "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "question": "Which branches move to the second wave?",
-            "at": "2026-12-25T08:26:52.659Z",
+            "at": "2026-12-25T08:58:24.499Z",
             "kind": "ruling",
             "replaces": [
-              "238e08d2-1dbd-4435-9650-1bc4458db6be",
-              "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+              "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
+              "94336dc2-62f5-4ef4-a189-47c861c5b44c"
             ],
             "title": "Programme owner",
             "quote": "Start at Birch with a local driver.",
@@ -872,13 +870,13 @@
             "revision": 3,
             "actor": "project owner",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "7062df11-5f7f-4522-bc9d-ee1152421531",
-            "caseId": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "id": "2a5482ac-f4a4-4b3e-af31-9c799f55cb36",
+            "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "question": "Which branches move to the second wave?",
-            "at": "2026-12-25T08:26:52.660Z",
+            "at": "2026-12-25T08:58:28.121Z",
             "kind": "source",
             "replaces": [],
             "title": "Updated venue check",
@@ -889,12 +887,12 @@
             "revision": 4,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "71d46e94-b735-41b4-b4e0-bb6d88efe701",
-          "7062df11-5f7f-4522-bc9d-ee1152421531"
+          "fcd57c29-cf3c-43a1-8e94-bf8a98261ccc",
+          "2a5482ac-f4a4-4b3e-af31-9c799f55cb36"
         ],
         "scope": [],
         "status": "blocked",
@@ -903,46 +901,46 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.658Z",
-            "tool": "local.append",
-            "source": "238e08d2-1dbd-4435-9650-1bc4458db6be",
+            "at": "2026-12-25T08:58:17.473Z",
+            "tool": "memory_add",
+            "source": "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.659Z",
-            "tool": "local.append",
-            "source": "84a12fb5-c932-4aa6-b950-a8ba65b49964",
+            "at": "2026-12-25T08:58:20.896Z",
+            "tool": "memory_add",
+            "source": "94336dc2-62f5-4ef4-a189-47c861c5b44c",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "project owner",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.659Z",
-            "tool": "local.append",
-            "source": "71d46e94-b735-41b4-b4e0-bb6d88efe701",
+            "at": "2026-12-25T08:58:24.499Z",
+            "tool": "memory_add",
+            "source": "fcd57c29-cf3c-43a1-8e94-bf8a98261ccc",
             "revision": 3,
             "replaces": [
-              "238e08d2-1dbd-4435-9650-1bc4458db6be",
-              "84a12fb5-c932-4aa6-b950-a8ba65b49964"
+              "89fb0673-fda8-471b-bde4-6e5bca02e4e8",
+              "94336dc2-62f5-4ef4-a189-47c861c5b44c"
             ]
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.660Z",
-            "tool": "local.append",
-            "source": "7062df11-5f7f-4522-bc9d-ee1152421531",
+            "at": "2026-12-25T08:58:28.121Z",
+            "tool": "memory_add",
+            "source": "2a5482ac-f4a4-4b3e-af31-9c799f55cb36",
             "revision": 4,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.732Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:43.980Z",
+            "tool": "memory_get_all",
             "retrieved": 4,
             "through": 4
           },
@@ -950,14 +948,16 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "71d46e94-b735-41b4-b4e0-bb6d88efe701",
-              "7062df11-5f7f-4522-bc9d-ee1152421531"
+              "fcd57c29-cf3c-43a1-8e94-bf8a98261ccc",
+              "2a5482ac-f4a4-4b3e-af31-9c799f55cb36"
             ],
             "decision": "blocked",
             "scope": []
           }
         ]
-      }
+      },
+      "elapsedMs": 2140.87
     }
-  ]
+  ],
+  "caseId": "89fb0673-fda8-471b-bde4-6e5bca02e4e8"
 }

@@ -29,7 +29,7 @@ A researcher records each human-supplied list. A planner applies explicit replac
 
 ## Compare with a live Meko run
 
-**Cloud verification is pending.** These traces use SQLite. The protocol tests use loopback responses. Neither establishes that a live datapack accepted these requests.
+The six files here document the local SQLite run. The [separate Meko Cloud run](audit/README.md) contains 12 decisions, 37 historical reads and a verified archive. Use the steps below to run a new example with your own authorized, isolated test account.
 
 1. Use an authorized, empty Meko test datapack and one writer. Each call can consume account allowances. Supply `MEKO_KEY` and `MEKO_DATAPACK_ID` privately to the server through your secret manager. Never include values in the video or repository. From the same Margin directory run `PORT=8661 MEMORY_MODE=meko node server.mjs` on macOS or Linux. Open `http://127.0.0.1:8661/`. Confirm **Meko MCP**, a successful read and an empty journal. Stop on an error or unexpected data.
 2. Re-enter the following synthetic data in order. Start with the question **Which stores join the inventory pilot?** Export at every checkpoint. After v2 and v4, stop only the test server after a successful readback. Restart it against the same datapack. Compare the restored records before proceeding.

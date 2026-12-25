@@ -7,7 +7,7 @@
   ],
   "events": [
     {
-      "started": "2026-12-25T08:26:52.643+00:00",
+      "started": "2026-12-25T08:55:37.837+00:00",
       "action": "record",
       "request": {
         "kind": "source",
@@ -17,25 +17,24 @@
           "East desk",
           "West desk"
         ],
-        "question": "Which counters can print the new shelf labels?",
-        "version": 0
+        "version": 0,
+        "question": "Which counters can print the new shelf labels?"
       },
       "code": 200,
-      "elapsedMs": 0.71,
       "output": {
-        "mode": "local",
-        "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+        "mode": "meko",
+        "caseId": "0efe8dc2-707b-46ec-a355-b476bc333431",
         "question": "Which counters can print the new shelf labels?",
-        "session": "6b44132e-88ed-48f3-ae6b-17b1a2a60faa",
-        "readAt": "2026-12-25T08:26:52.644Z",
+        "session": "5ff36316-4d42-4e0b-95c4-e63d513806ba",
+        "readAt": "2026-12-25T08:55:41.238Z",
         "version": 1,
         "total": 1,
         "records": [
           {
-            "id": "809b470a-88ab-4fda-ad65-0b53efc39df1",
-            "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "id": "0efe8dc2-707b-46ec-a355-b476bc333431",
+            "caseId": "0efe8dc2-707b-46ec-a355-b476bc333431",
             "question": "Which counters can print the new shelf labels?",
-            "at": "2026-12-25T08:26:52.644Z",
+            "at": "2026-12-25T08:55:38.914Z",
             "kind": "source",
             "replaces": [],
             "title": "Printer list",
@@ -47,11 +46,11 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "809b470a-88ab-4fda-ad65-0b53efc39df1"
+          "0efe8dc2-707b-46ec-a355-b476bc333431"
         ],
         "scope": [
           "East desk",
@@ -63,16 +62,16 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.644Z",
-            "tool": "local.append",
-            "source": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "at": "2026-12-25T08:55:38.914Z",
+            "tool": "memory_add",
+            "source": "0efe8dc2-707b-46ec-a355-b476bc333431",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.644Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:55:41.238Z",
+            "tool": "memory_get_all",
             "retrieved": 1,
             "through": 1
           },
@@ -80,7 +79,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "809b470a-88ab-4fda-ad65-0b53efc39df1"
+              "0efe8dc2-707b-46ec-a355-b476bc333431"
             ],
             "decision": "ready",
             "scope": [
@@ -89,10 +88,11 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 3402.05
     },
     {
-      "started": "2026-12-25T08:26:52.644+00:00",
+      "started": "2026-12-25T08:55:41.245+00:00",
       "action": "record",
       "request": {
         "kind": "correction",
@@ -101,26 +101,25 @@
         "scope": [
           "West desk"
         ],
-        "target": "809b470a-88ab-4fda-ad65-0b53efc39df1",
-        "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
-        "version": 1
+        "version": 1,
+        "target": "0efe8dc2-707b-46ec-a355-b476bc333431",
+        "caseId": "0efe8dc2-707b-46ec-a355-b476bc333431"
       },
       "code": 200,
-      "elapsedMs": 0.736,
       "output": {
-        "mode": "local",
-        "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+        "mode": "meko",
+        "caseId": "0efe8dc2-707b-46ec-a355-b476bc333431",
         "question": "Which counters can print the new shelf labels?",
-        "session": "3a3e5856-6133-4967-b8fb-d9aba4235762",
-        "readAt": "2026-12-25T08:26:52.645Z",
+        "session": "fb2b983e-3837-43d0-a881-dd9c2abacb61",
+        "readAt": "2026-12-25T08:55:45.695Z",
         "version": 2,
         "total": 2,
         "records": [
           {
-            "id": "809b470a-88ab-4fda-ad65-0b53efc39df1",
-            "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "id": "0efe8dc2-707b-46ec-a355-b476bc333431",
+            "caseId": "0efe8dc2-707b-46ec-a355-b476bc333431",
             "question": "Which counters can print the new shelf labels?",
-            "at": "2026-12-25T08:26:52.644Z",
+            "at": "2026-12-25T08:55:38.914Z",
             "kind": "source",
             "replaces": [],
             "title": "Printer list",
@@ -132,16 +131,16 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "1e4a3ade-2719-4a33-a734-2f84a300ba62",
-            "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "id": "0b39af63-5ddf-4723-89e5-83fbf89a2616",
+            "caseId": "0efe8dc2-707b-46ec-a355-b476bc333431",
             "question": "Which counters can print the new shelf labels?",
-            "at": "2026-12-25T08:26:52.644Z",
+            "at": "2026-12-25T08:55:43.332Z",
             "kind": "correction",
             "replaces": [
-              "809b470a-88ab-4fda-ad65-0b53efc39df1"
+              "0efe8dc2-707b-46ec-a355-b476bc333431"
             ],
             "title": "Print test",
             "quote": "The East desk printer clipped the bar code. Only West desk passed.",
@@ -151,11 +150,11 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "1e4a3ade-2719-4a33-a734-2f84a300ba62"
+          "0b39af63-5ddf-4723-89e5-83fbf89a2616"
         ],
         "scope": [
           "West desk"
@@ -166,27 +165,27 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.644Z",
-            "tool": "local.append",
-            "source": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "at": "2026-12-25T08:55:38.914Z",
+            "tool": "memory_add",
+            "source": "0efe8dc2-707b-46ec-a355-b476bc333431",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.644Z",
-            "tool": "local.append",
-            "source": "1e4a3ade-2719-4a33-a734-2f84a300ba62",
+            "at": "2026-12-25T08:55:43.332Z",
+            "tool": "memory_add",
+            "source": "0b39af63-5ddf-4723-89e5-83fbf89a2616",
             "revision": 2,
             "replaces": [
-              "809b470a-88ab-4fda-ad65-0b53efc39df1"
+              "0efe8dc2-707b-46ec-a355-b476bc333431"
             ]
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.645Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:55:45.695Z",
+            "tool": "memory_get_all",
             "retrieved": 2,
             "through": 2
           },
@@ -194,7 +193,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "1e4a3ade-2719-4a33-a734-2f84a300ba62"
+              "0b39af63-5ddf-4723-89e5-83fbf89a2616"
             ],
             "decision": "ready",
             "scope": [
@@ -202,34 +201,33 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 4450.94
     }
   ],
-  "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
   "replays": [
     {
-      "started": "2026-12-25T08:26:52.720+00:00",
+      "started": "2026-12-25T09:00:04.055+00:00",
       "action": "plan",
       "request": {
-        "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+        "caseId": "0efe8dc2-707b-46ec-a355-b476bc333431",
         "version": 1
       },
       "code": 200,
-      "elapsedMs": 0.395,
       "output": {
-        "mode": "local",
-        "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+        "mode": "meko",
+        "caseId": "0efe8dc2-707b-46ec-a355-b476bc333431",
         "question": "Which counters can print the new shelf labels?",
-        "session": "4d117baf-4ddb-4363-9a13-56453e91c6ac",
-        "readAt": "2026-12-25T08:26:52.720Z",
+        "session": "0fd66a07-b3bb-4c24-807f-0af9aba07556",
+        "readAt": "2026-12-25T09:00:05.480Z",
         "version": 1,
         "total": 2,
         "records": [
           {
-            "id": "809b470a-88ab-4fda-ad65-0b53efc39df1",
-            "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "id": "0efe8dc2-707b-46ec-a355-b476bc333431",
+            "caseId": "0efe8dc2-707b-46ec-a355-b476bc333431",
             "question": "Which counters can print the new shelf labels?",
-            "at": "2026-12-25T08:26:52.644Z",
+            "at": "2026-12-25T08:55:38.914Z",
             "kind": "source",
             "replaces": [],
             "title": "Printer list",
@@ -241,11 +239,11 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "809b470a-88ab-4fda-ad65-0b53efc39df1"
+          "0efe8dc2-707b-46ec-a355-b476bc333431"
         ],
         "scope": [
           "East desk",
@@ -257,16 +255,16 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.644Z",
-            "tool": "local.append",
-            "source": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "at": "2026-12-25T08:55:38.914Z",
+            "tool": "memory_add",
+            "source": "0efe8dc2-707b-46ec-a355-b476bc333431",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.720Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:05.480Z",
+            "tool": "memory_get_all",
             "retrieved": 2,
             "through": 1
           },
@@ -274,7 +272,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "809b470a-88ab-4fda-ad65-0b53efc39df1"
+              "0efe8dc2-707b-46ec-a355-b476bc333431"
             ],
             "decision": "ready",
             "scope": [
@@ -283,31 +281,31 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 1425.97
     },
     {
-      "started": "2026-12-25T08:26:52.721+00:00",
+      "started": "2026-12-25T09:00:05.486+00:00",
       "action": "plan",
       "request": {
-        "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+        "caseId": "0efe8dc2-707b-46ec-a355-b476bc333431",
         "version": 2
       },
       "code": 200,
-      "elapsedMs": 0.377,
       "output": {
-        "mode": "local",
-        "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+        "mode": "meko",
+        "caseId": "0efe8dc2-707b-46ec-a355-b476bc333431",
         "question": "Which counters can print the new shelf labels?",
-        "session": "440bad85-ece0-46ad-be06-1c5c93fad29f",
-        "readAt": "2026-12-25T08:26:52.721Z",
+        "session": "3c1970f7-6bd5-47c3-80bd-f1d08ee54376",
+        "readAt": "2026-12-25T09:00:06.699Z",
         "version": 2,
         "total": 2,
         "records": [
           {
-            "id": "809b470a-88ab-4fda-ad65-0b53efc39df1",
-            "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "id": "0efe8dc2-707b-46ec-a355-b476bc333431",
+            "caseId": "0efe8dc2-707b-46ec-a355-b476bc333431",
             "question": "Which counters can print the new shelf labels?",
-            "at": "2026-12-25T08:26:52.644Z",
+            "at": "2026-12-25T08:55:38.914Z",
             "kind": "source",
             "replaces": [],
             "title": "Printer list",
@@ -319,16 +317,16 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "1e4a3ade-2719-4a33-a734-2f84a300ba62",
-            "caseId": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "id": "0b39af63-5ddf-4723-89e5-83fbf89a2616",
+            "caseId": "0efe8dc2-707b-46ec-a355-b476bc333431",
             "question": "Which counters can print the new shelf labels?",
-            "at": "2026-12-25T08:26:52.644Z",
+            "at": "2026-12-25T08:55:43.332Z",
             "kind": "correction",
             "replaces": [
-              "809b470a-88ab-4fda-ad65-0b53efc39df1"
+              "0efe8dc2-707b-46ec-a355-b476bc333431"
             ],
             "title": "Print test",
             "quote": "The East desk printer clipped the bar code. Only West desk passed.",
@@ -338,11 +336,11 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "1e4a3ade-2719-4a33-a734-2f84a300ba62"
+          "0b39af63-5ddf-4723-89e5-83fbf89a2616"
         ],
         "scope": [
           "West desk"
@@ -353,27 +351,27 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.644Z",
-            "tool": "local.append",
-            "source": "809b470a-88ab-4fda-ad65-0b53efc39df1",
+            "at": "2026-12-25T08:55:38.914Z",
+            "tool": "memory_add",
+            "source": "0efe8dc2-707b-46ec-a355-b476bc333431",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.644Z",
-            "tool": "local.append",
-            "source": "1e4a3ade-2719-4a33-a734-2f84a300ba62",
+            "at": "2026-12-25T08:55:43.332Z",
+            "tool": "memory_add",
+            "source": "0b39af63-5ddf-4723-89e5-83fbf89a2616",
             "revision": 2,
             "replaces": [
-              "809b470a-88ab-4fda-ad65-0b53efc39df1"
+              "0efe8dc2-707b-46ec-a355-b476bc333431"
             ]
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.721Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:06.699Z",
+            "tool": "memory_get_all",
             "retrieved": 2,
             "through": 2
           },
@@ -381,7 +379,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "1e4a3ade-2719-4a33-a734-2f84a300ba62"
+              "0b39af63-5ddf-4723-89e5-83fbf89a2616"
             ],
             "decision": "ready",
             "scope": [
@@ -389,7 +387,9 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 1213.36
     }
-  ]
+  ],
+  "caseId": "0efe8dc2-707b-46ec-a355-b476bc333431"
 }

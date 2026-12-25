@@ -1,0 +1,89 @@
+{
+  "started": "2026-12-25T09:01:56.675Z",
+  "cases": [
+    {
+      "case": 1,
+      "attempt": 4,
+      "verified": 4,
+      "checkedAt": "2026-12-25T09:02:55.529Z",
+      "pairsDigest": "26355c2e6b13017951a67c30c46a425f1b0e706deaf65e39b242a66166c4141d"
+    },
+    {
+      "case": 2,
+      "attempt": 2,
+      "verified": 2,
+      "checkedAt": "2026-12-25T09:03:06.669Z",
+      "pairsDigest": "d2dda7b83c5b4483592ff26f8be064122998d0ec7c73026f4dc9e2b02676c54f"
+    },
+    {
+      "case": 3,
+      "attempt": 2,
+      "verified": 2,
+      "checkedAt": "2026-12-25T09:03:19.465Z",
+      "pairsDigest": "5857e8696f82799f5d4004f53db7892978e4588c105a735329e5077ce865d0bc"
+    },
+    {
+      "case": 4,
+      "attempt": 2,
+      "verified": 2,
+      "checkedAt": "2026-12-25T09:03:30.022Z",
+      "pairsDigest": "908012ef525bcbc2840dd428e45f08afc0d31efc50df7cb744a7a87f47d5d665"
+    },
+    {
+      "case": 5,
+      "attempt": 3,
+      "verified": 3,
+      "checkedAt": "2026-12-25T09:03:47.106Z",
+      "pairsDigest": "309a40856a524840c987955de8825b20a90265e363d956b0a6f855b887d77c90"
+    },
+    {
+      "case": 6,
+      "attempt": 3,
+      "verified": 3,
+      "checkedAt": "2026-12-25T09:04:00.880Z",
+      "pairsDigest": "5d65c5dcea8ec3e3df35ead01e0419d4b1f8d18ce4953ecf66772ff33481e4d8"
+    },
+    {
+      "case": 7,
+      "attempt": 3,
+      "verified": 3,
+      "checkedAt": "2026-12-25T09:04:22.560Z",
+      "pairsDigest": "0d82e949df56818ad187864cfa65c196c4637bd93fd090195ac7434a9350efa9"
+    },
+    {
+      "case": 8,
+      "attempt": 3,
+      "verified": 3,
+      "checkedAt": "2026-12-25T09:04:35.841Z",
+      "pairsDigest": "1ca5f072beb4fe38c3d40601f9be2acd836847babdcf2b57458c85210e0202a3"
+    },
+    {
+      "case": 9,
+      "attempt": 4,
+      "verified": 4,
+      "checkedAt": "2026-12-25T09:04:55.220Z",
+      "pairsDigest": "c655afee02fda447f73c3f8fa454800c0be0d4dadbc02a82108dca57c400a590"
+    },
+    {
+      "case": 10,
+      "attempt": 3,
+      "verified": 3,
+      "checkedAt": "2026-12-25T09:05:46.060Z",
+      "pairsDigest": "48638e7fdce72eccde8d8d2d52e7f72becd19d6da9fcfc8fdc33791fb5aeb06e"
+    },
+    {
+      "case": 11,
+      "attempt": 4,
+      "verified": 4,
+      "checkedAt": "2026-12-25T09:05:59.613Z",
+      "pairsDigest": "543a309fd15563aa9c6aadabf7bdbd11f3536f8e3a541251df8aea5efaa70ac5"
+    },
+    {
+      "case": 12,
+      "attempt": 4,
+      "verified": 4,
+      "checkedAt": "2026-12-25T09:06:14.232Z",
+      "pairsDigest": "0e629c26bd37ee2a37c488b6274e4e975b8bc012f8b38e2c2bddcba0559ae664"
+    }
+  ]
+}

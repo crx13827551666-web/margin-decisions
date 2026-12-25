@@ -5,7 +5,7 @@
   "expected": [],
   "events": [
     {
-      "started": "2026-12-25T08:26:52.649+00:00",
+      "started": "2026-12-25T08:56:14.338+00:00",
       "action": "record",
       "request": {
         "kind": "source",
@@ -15,25 +15,24 @@
           "10 AM",
           "2 PM"
         ],
-        "question": "Which pickup windows should appear on the kiosk?",
-        "version": 0
+        "version": 0,
+        "question": "Which pickup windows should appear on the kiosk?"
       },
       "code": 200,
-      "elapsedMs": 0.555,
       "output": {
-        "mode": "local",
-        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+        "mode": "meko",
+        "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
         "question": "Which pickup windows should appear on the kiosk?",
-        "session": "ed447950-a569-403a-9741-69d8d1d92801",
-        "readAt": "2026-12-25T08:26:52.649Z",
+        "session": "6e7a668d-dde1-432e-8422-521f40467968",
+        "readAt": "2026-12-25T08:56:24.773Z",
         "version": 1,
         "total": 1,
         "records": [
           {
-            "id": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
-            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "id": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
+            "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
             "question": "Which pickup windows should appear on the kiosk?",
-            "at": "2026-12-25T08:26:52.649Z",
+            "at": "2026-12-25T08:56:22.440Z",
             "kind": "source",
             "replaces": [],
             "title": "Store calendar",
@@ -45,11 +44,11 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "d916680d-9a0c-486f-869a-3a66a3ef1b70"
+          "58a3dd7b-fa1c-4466-ab12-dc4b592b1314"
         ],
         "scope": [
           "10 AM",
@@ -61,16 +60,16 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.649Z",
-            "tool": "local.append",
-            "source": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "at": "2026-12-25T08:56:22.440Z",
+            "tool": "memory_add",
+            "source": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.649Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:56:24.773Z",
+            "tool": "memory_get_all",
             "retrieved": 1,
             "through": 1
           },
@@ -78,7 +77,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "d916680d-9a0c-486f-869a-3a66a3ef1b70"
+              "58a3dd7b-fa1c-4466-ab12-dc4b592b1314"
             ],
             "decision": "ready",
             "scope": [
@@ -87,10 +86,11 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 10435.13
     },
     {
-      "started": "2026-12-25T08:26:52.649+00:00",
+      "started": "2026-12-25T08:57:23.554+00:00",
       "action": "record",
       "request": {
         "kind": "source",
@@ -99,25 +99,24 @@
         "scope": [
           "2 PM"
         ],
-        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
-        "version": 1
+        "version": 1,
+        "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314"
       },
       "code": 200,
-      "elapsedMs": 0.683,
       "output": {
-        "mode": "local",
-        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+        "mode": "meko",
+        "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
         "question": "Which pickup windows should appear on the kiosk?",
-        "session": "7a030359-2daf-4e5a-94ba-b32ef4ca0c92",
-        "readAt": "2026-12-25T08:26:52.650Z",
+        "session": "96c7202b-0f58-4c33-ab6b-4ba800065131",
+        "readAt": "2026-12-25T08:57:26.808Z",
         "version": 2,
         "total": 2,
         "records": [
           {
-            "id": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
-            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "id": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
+            "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
             "question": "Which pickup windows should appear on the kiosk?",
-            "at": "2026-12-25T08:26:52.649Z",
+            "at": "2026-12-25T08:56:22.440Z",
             "kind": "source",
             "replaces": [],
             "title": "Store calendar",
@@ -129,13 +128,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
-            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "id": "26618b51-bc2d-4af7-80b7-470b1ede8955",
+            "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
             "question": "Which pickup windows should appear on the kiosk?",
-            "at": "2026-12-25T08:26:52.650Z",
+            "at": "2026-12-25T08:57:24.588Z",
             "kind": "source",
             "replaces": [],
             "title": "Courier sheet",
@@ -146,12 +145,12 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "d916680d-9a0c-486f-869a-3a66a3ef1b70",
-          "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d"
+          "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
+          "26618b51-bc2d-4af7-80b7-470b1ede8955"
         ],
         "scope": [],
         "status": "blocked",
@@ -160,25 +159,25 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.649Z",
-            "tool": "local.append",
-            "source": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "at": "2026-12-25T08:56:22.440Z",
+            "tool": "memory_add",
+            "source": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.650Z",
-            "tool": "local.append",
-            "source": "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
+            "at": "2026-12-25T08:57:24.588Z",
+            "tool": "memory_add",
+            "source": "26618b51-bc2d-4af7-80b7-470b1ede8955",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.650Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:57:26.808Z",
+            "tool": "memory_get_all",
             "retrieved": 2,
             "through": 2
           },
@@ -186,17 +185,18 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "d916680d-9a0c-486f-869a-3a66a3ef1b70",
-              "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d"
+              "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
+              "26618b51-bc2d-4af7-80b7-470b1ede8955"
             ],
             "decision": "blocked",
             "scope": []
           }
         ]
-      }
+      },
+      "elapsedMs": 3255.88
     },
     {
-      "started": "2026-12-25T08:26:52.650+00:00",
+      "started": "2026-12-25T08:57:26.817+00:00",
       "action": "record",
       "request": {
         "kind": "correction",
@@ -205,26 +205,25 @@
         "scope": [
           "10 AM"
         ],
-        "target": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
-        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
-        "version": 2
+        "version": 2,
+        "target": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
+        "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314"
       },
       "code": 200,
-      "elapsedMs": 0.605,
       "output": {
-        "mode": "local",
-        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+        "mode": "meko",
+        "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
         "question": "Which pickup windows should appear on the kiosk?",
-        "session": "02800c05-7a9a-41b5-92b6-d42949cc14ce",
-        "readAt": "2026-12-25T08:26:52.651Z",
+        "session": "7f6546f9-8a95-47ab-a681-e82305573f5b",
+        "readAt": "2026-12-25T08:57:30.288Z",
         "version": 3,
         "total": 3,
         "records": [
           {
-            "id": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
-            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "id": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
+            "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
             "question": "Which pickup windows should appear on the kiosk?",
-            "at": "2026-12-25T08:26:52.649Z",
+            "at": "2026-12-25T08:56:22.440Z",
             "kind": "source",
             "replaces": [],
             "title": "Store calendar",
@@ -236,13 +235,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
-            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "id": "26618b51-bc2d-4af7-80b7-470b1ede8955",
+            "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
             "question": "Which pickup windows should appear on the kiosk?",
-            "at": "2026-12-25T08:26:52.650Z",
+            "at": "2026-12-25T08:57:24.588Z",
             "kind": "source",
             "replaces": [],
             "title": "Courier sheet",
@@ -253,16 +252,16 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "b809a4c8-4f44-437d-aa2e-cc891460217d",
-            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "id": "175089e0-5cc4-4c93-b3b5-e7cebca2ab47",
+            "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
             "question": "Which pickup windows should appear on the kiosk?",
-            "at": "2026-12-25T08:26:52.650Z",
+            "at": "2026-12-25T08:57:27.997Z",
             "kind": "correction",
             "replaces": [
-              "d916680d-9a0c-486f-869a-3a66a3ef1b70"
+              "58a3dd7b-fa1c-4466-ab12-dc4b592b1314"
             ],
             "title": "Store correction",
             "quote": "The training calendar was wrong. The store can now offer only 10 AM.",
@@ -272,12 +271,12 @@
             "revision": 3,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
-          "b809a4c8-4f44-437d-aa2e-cc891460217d"
+          "26618b51-bc2d-4af7-80b7-470b1ede8955",
+          "175089e0-5cc4-4c93-b3b5-e7cebca2ab47"
         ],
         "scope": [],
         "status": "blocked",
@@ -286,36 +285,36 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.649Z",
-            "tool": "local.append",
-            "source": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "at": "2026-12-25T08:56:22.440Z",
+            "tool": "memory_add",
+            "source": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.650Z",
-            "tool": "local.append",
-            "source": "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
+            "at": "2026-12-25T08:57:24.588Z",
+            "tool": "memory_add",
+            "source": "26618b51-bc2d-4af7-80b7-470b1ede8955",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.650Z",
-            "tool": "local.append",
-            "source": "b809a4c8-4f44-437d-aa2e-cc891460217d",
+            "at": "2026-12-25T08:57:27.997Z",
+            "tool": "memory_add",
+            "source": "175089e0-5cc4-4c93-b3b5-e7cebca2ab47",
             "revision": 3,
             "replaces": [
-              "d916680d-9a0c-486f-869a-3a66a3ef1b70"
+              "58a3dd7b-fa1c-4466-ab12-dc4b592b1314"
             ]
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.651Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:57:30.288Z",
+            "tool": "memory_get_all",
             "retrieved": 3,
             "through": 3
           },
@@ -323,41 +322,40 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
-              "b809a4c8-4f44-437d-aa2e-cc891460217d"
+              "26618b51-bc2d-4af7-80b7-470b1ede8955",
+              "175089e0-5cc4-4c93-b3b5-e7cebca2ab47"
             ],
             "decision": "blocked",
             "scope": []
           }
         ]
-      }
+      },
+      "elapsedMs": 3471.65
     }
   ],
-  "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
   "replays": [
     {
-      "started": "2026-12-25T08:26:52.724+00:00",
+      "started": "2026-12-25T09:00:14.950+00:00",
       "action": "plan",
       "request": {
-        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+        "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
         "version": 1
       },
       "code": 200,
-      "elapsedMs": 0.32,
       "output": {
-        "mode": "local",
-        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+        "mode": "meko",
+        "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
         "question": "Which pickup windows should appear on the kiosk?",
-        "session": "38df335c-6a4d-4414-aea8-64d5b21481e2",
-        "readAt": "2026-12-25T08:26:52.725Z",
+        "session": "6774171a-9e49-4640-b65a-d3ddc1ba7306",
+        "readAt": "2026-12-25T09:00:16.116Z",
         "version": 1,
         "total": 3,
         "records": [
           {
-            "id": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
-            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "id": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
+            "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
             "question": "Which pickup windows should appear on the kiosk?",
-            "at": "2026-12-25T08:26:52.649Z",
+            "at": "2026-12-25T08:56:22.440Z",
             "kind": "source",
             "replaces": [],
             "title": "Store calendar",
@@ -369,11 +367,11 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "d916680d-9a0c-486f-869a-3a66a3ef1b70"
+          "58a3dd7b-fa1c-4466-ab12-dc4b592b1314"
         ],
         "scope": [
           "10 AM",
@@ -385,16 +383,16 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.649Z",
-            "tool": "local.append",
-            "source": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "at": "2026-12-25T08:56:22.440Z",
+            "tool": "memory_add",
+            "source": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.725Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:16.116Z",
+            "tool": "memory_get_all",
             "retrieved": 3,
             "through": 1
           },
@@ -402,7 +400,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "d916680d-9a0c-486f-869a-3a66a3ef1b70"
+              "58a3dd7b-fa1c-4466-ab12-dc4b592b1314"
             ],
             "decision": "ready",
             "scope": [
@@ -411,31 +409,31 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 1167.98
     },
     {
-      "started": "2026-12-25T08:26:52.725+00:00",
+      "started": "2026-12-25T09:00:16.123+00:00",
       "action": "plan",
       "request": {
-        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+        "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
         "version": 2
       },
       "code": 200,
-      "elapsedMs": 0.311,
       "output": {
-        "mode": "local",
-        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+        "mode": "meko",
+        "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
         "question": "Which pickup windows should appear on the kiosk?",
-        "session": "c054979d-b834-486a-8ac8-f467df7ba044",
-        "readAt": "2026-12-25T08:26:52.725Z",
+        "session": "0067548b-5dc2-44d6-8c9f-acf4b4f739fa",
+        "readAt": "2026-12-25T09:00:17.273Z",
         "version": 2,
         "total": 3,
         "records": [
           {
-            "id": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
-            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "id": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
+            "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
             "question": "Which pickup windows should appear on the kiosk?",
-            "at": "2026-12-25T08:26:52.649Z",
+            "at": "2026-12-25T08:56:22.440Z",
             "kind": "source",
             "replaces": [],
             "title": "Store calendar",
@@ -447,13 +445,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
-            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "id": "26618b51-bc2d-4af7-80b7-470b1ede8955",
+            "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
             "question": "Which pickup windows should appear on the kiosk?",
-            "at": "2026-12-25T08:26:52.650Z",
+            "at": "2026-12-25T08:57:24.588Z",
             "kind": "source",
             "replaces": [],
             "title": "Courier sheet",
@@ -464,12 +462,12 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "d916680d-9a0c-486f-869a-3a66a3ef1b70",
-          "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d"
+          "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
+          "26618b51-bc2d-4af7-80b7-470b1ede8955"
         ],
         "scope": [],
         "status": "blocked",
@@ -478,25 +476,25 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.649Z",
-            "tool": "local.append",
-            "source": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "at": "2026-12-25T08:56:22.440Z",
+            "tool": "memory_add",
+            "source": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.650Z",
-            "tool": "local.append",
-            "source": "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
+            "at": "2026-12-25T08:57:24.588Z",
+            "tool": "memory_add",
+            "source": "26618b51-bc2d-4af7-80b7-470b1ede8955",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.725Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:17.273Z",
+            "tool": "memory_get_all",
             "retrieved": 3,
             "through": 2
           },
@@ -504,38 +502,38 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "d916680d-9a0c-486f-869a-3a66a3ef1b70",
-              "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d"
+              "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
+              "26618b51-bc2d-4af7-80b7-470b1ede8955"
             ],
             "decision": "blocked",
             "scope": []
           }
         ]
-      }
+      },
+      "elapsedMs": 1151.03
     },
     {
-      "started": "2026-12-25T08:26:52.725+00:00",
+      "started": "2026-12-25T09:00:17.282+00:00",
       "action": "plan",
       "request": {
-        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+        "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
         "version": 3
       },
       "code": 200,
-      "elapsedMs": 0.274,
       "output": {
-        "mode": "local",
-        "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+        "mode": "meko",
+        "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
         "question": "Which pickup windows should appear on the kiosk?",
-        "session": "09b6fabe-8074-4b46-859f-033b3b012fd4",
-        "readAt": "2026-12-25T08:26:52.725Z",
+        "session": "02382c98-fdd1-43c7-9cff-571b615a25ed",
+        "readAt": "2026-12-25T09:00:18.488Z",
         "version": 3,
         "total": 3,
         "records": [
           {
-            "id": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
-            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "id": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
+            "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
             "question": "Which pickup windows should appear on the kiosk?",
-            "at": "2026-12-25T08:26:52.649Z",
+            "at": "2026-12-25T08:56:22.440Z",
             "kind": "source",
             "replaces": [],
             "title": "Store calendar",
@@ -547,13 +545,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
-            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "id": "26618b51-bc2d-4af7-80b7-470b1ede8955",
+            "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
             "question": "Which pickup windows should appear on the kiosk?",
-            "at": "2026-12-25T08:26:52.650Z",
+            "at": "2026-12-25T08:57:24.588Z",
             "kind": "source",
             "replaces": [],
             "title": "Courier sheet",
@@ -564,16 +562,16 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "b809a4c8-4f44-437d-aa2e-cc891460217d",
-            "caseId": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "id": "175089e0-5cc4-4c93-b3b5-e7cebca2ab47",
+            "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
             "question": "Which pickup windows should appear on the kiosk?",
-            "at": "2026-12-25T08:26:52.650Z",
+            "at": "2026-12-25T08:57:27.997Z",
             "kind": "correction",
             "replaces": [
-              "d916680d-9a0c-486f-869a-3a66a3ef1b70"
+              "58a3dd7b-fa1c-4466-ab12-dc4b592b1314"
             ],
             "title": "Store correction",
             "quote": "The training calendar was wrong. The store can now offer only 10 AM.",
@@ -583,12 +581,12 @@
             "revision": 3,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
-          "b809a4c8-4f44-437d-aa2e-cc891460217d"
+          "26618b51-bc2d-4af7-80b7-470b1ede8955",
+          "175089e0-5cc4-4c93-b3b5-e7cebca2ab47"
         ],
         "scope": [],
         "status": "blocked",
@@ -597,36 +595,36 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.649Z",
-            "tool": "local.append",
-            "source": "d916680d-9a0c-486f-869a-3a66a3ef1b70",
+            "at": "2026-12-25T08:56:22.440Z",
+            "tool": "memory_add",
+            "source": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.650Z",
-            "tool": "local.append",
-            "source": "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
+            "at": "2026-12-25T08:57:24.588Z",
+            "tool": "memory_add",
+            "source": "26618b51-bc2d-4af7-80b7-470b1ede8955",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.650Z",
-            "tool": "local.append",
-            "source": "b809a4c8-4f44-437d-aa2e-cc891460217d",
+            "at": "2026-12-25T08:57:27.997Z",
+            "tool": "memory_add",
+            "source": "175089e0-5cc4-4c93-b3b5-e7cebca2ab47",
             "revision": 3,
             "replaces": [
-              "d916680d-9a0c-486f-869a-3a66a3ef1b70"
+              "58a3dd7b-fa1c-4466-ab12-dc4b592b1314"
             ]
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.725Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:18.488Z",
+            "tool": "memory_get_all",
             "retrieved": 3,
             "through": 3
           },
@@ -634,14 +632,16 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "ae0270a2-0ce4-4cc1-80d7-0ce41d9f1f5d",
-              "b809a4c8-4f44-437d-aa2e-cc891460217d"
+              "26618b51-bc2d-4af7-80b7-470b1ede8955",
+              "175089e0-5cc4-4c93-b3b5-e7cebca2ab47"
             ],
             "decision": "blocked",
             "scope": []
           }
         ]
-      }
+      },
+      "elapsedMs": 1206.73
     }
-  ]
+  ],
+  "caseId": "58a3dd7b-fa1c-4466-ab12-dc4b592b1314"
 }

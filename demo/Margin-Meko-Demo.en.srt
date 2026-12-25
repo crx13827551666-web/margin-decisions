@@ -25,7 +25,8 @@ Orchard needs more training.
 
 7
 00:00:25,620 --> 00:00:30,060
-The correction replaces the list. It keeps the original quote on file.
+The correction replaces the list.
+It keeps the original quote on file.
 
 8
 00:00:30,550 --> 00:00:34,860
@@ -59,10 +60,32 @@ Version three shows the conflict.
 Version four links both claims to the ruling.
 
 15
-00:01:04,850 --> 00:01:10,160
-The cloud adapter is designed to share evidence
-through Meko and verify an archived trace.
+00:01:05,140 --> 00:01:09,760
+Now watch the same pilot in a separate test on Meko Cloud.
 
 16
-00:01:10,530 --> 00:01:15,480
-This run used local storage. Live cloud verification is still pending.
+00:01:10,110 --> 00:01:14,580
+An outdated approval failed. Even after
+a restart, the conflict was still there.
+
+17
+00:01:14,930 --> 00:01:19,170
+The owner reviewed both claims and approved Harbor and Linden.
+
+18
+00:01:19,630 --> 00:01:23,870
+The auditor retrieved the archived
+decision and checked every byte.
+
+19
+00:01:24,360 --> 00:01:29,630
+Open the audit report to explore twelve
+decisions and thirty-seven revisions.
+
+20
+00:01:30,040 --> 00:01:33,920
+Nine decisions are ready. Three still need an owner.
+
+21
+00:01:34,400 --> 00:01:39,250
+Try case eleven. Can you spot the new evidence that reopened it?

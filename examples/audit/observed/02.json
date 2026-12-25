@@ -8,7 +8,7 @@
   ],
   "events": [
     {
-      "started": "2026-12-25T08:26:52.636+00:00",
+      "started": "2026-12-25T08:55:07.165+00:00",
       "action": "record",
       "request": {
         "kind": "source",
@@ -18,25 +18,24 @@
           "Harbor",
           "Birch"
         ],
-        "question": "Which stores can receive parcels after 10 PM?",
-        "version": 0
+        "version": 0,
+        "question": "Which stores can receive parcels after 10 PM?"
       },
       "code": 200,
-      "elapsedMs": 4.725,
       "output": {
-        "mode": "local",
-        "caseId": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
+        "mode": "meko",
+        "caseId": "f65cd679-5173-431b-ae81-01ff6e7810ed",
         "question": "Which stores can receive parcels after 10 PM?",
-        "session": "45cc3696-332d-496c-886d-78f407a2e69f",
-        "readAt": "2026-12-25T08:26:52.641Z",
+        "session": "6822efb6-c4a9-4eec-9b5b-1a306dc77058",
+        "readAt": "2026-12-25T08:55:25.772Z",
         "version": 1,
         "total": 1,
         "records": [
           {
-            "id": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
-            "caseId": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
+            "id": "f65cd679-5173-431b-ae81-01ff6e7810ed",
+            "caseId": "f65cd679-5173-431b-ae81-01ff6e7810ed",
             "question": "Which stores can receive parcels after 10 PM?",
-            "at": "2026-12-25T08:26:52.637Z",
+            "at": "2026-12-25T08:55:21.409Z",
             "kind": "source",
             "replaces": [],
             "title": "Delivery roster",
@@ -48,11 +47,11 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022"
+          "f65cd679-5173-431b-ae81-01ff6e7810ed"
         ],
         "scope": [
           "Harbor",
@@ -64,16 +63,16 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.637Z",
-            "tool": "local.append",
-            "source": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
+            "at": "2026-12-25T08:55:21.409Z",
+            "tool": "memory_add",
+            "source": "f65cd679-5173-431b-ae81-01ff6e7810ed",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.641Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:55:25.772Z",
+            "tool": "memory_get_all",
             "retrieved": 1,
             "through": 1
           },
@@ -81,7 +80,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022"
+              "f65cd679-5173-431b-ae81-01ff6e7810ed"
             ],
             "decision": "ready",
             "scope": [
@@ -90,10 +89,11 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 18607.27
     },
     {
-      "started": "2026-12-25T08:26:52.641+00:00",
+      "started": "2026-12-25T08:55:25.777+00:00",
       "action": "record",
       "request": {
         "kind": "source",
@@ -103,25 +103,24 @@
           "Birch",
           "Harbor"
         ],
-        "caseId": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
-        "version": 1
+        "version": 1,
+        "caseId": "f65cd679-5173-431b-ae81-01ff6e7810ed"
       },
       "code": 200,
-      "elapsedMs": 0.754,
       "output": {
-        "mode": "local",
-        "caseId": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
+        "mode": "meko",
+        "caseId": "f65cd679-5173-431b-ae81-01ff6e7810ed",
         "question": "Which stores can receive parcels after 10 PM?",
-        "session": "51b4d6bb-40c3-4437-a4d2-ed0a0e9c7a04",
-        "readAt": "2026-12-25T08:26:52.642Z",
+        "session": "a2bfb800-1bbd-45f7-9488-56a03f09a08c",
+        "readAt": "2026-12-25T08:55:29.986Z",
         "version": 2,
         "total": 2,
         "records": [
           {
-            "id": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
-            "caseId": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
+            "id": "f65cd679-5173-431b-ae81-01ff6e7810ed",
+            "caseId": "f65cd679-5173-431b-ae81-01ff6e7810ed",
             "question": "Which stores can receive parcels after 10 PM?",
-            "at": "2026-12-25T08:26:52.637Z",
+            "at": "2026-12-25T08:55:21.409Z",
             "kind": "source",
             "replaces": [],
             "title": "Delivery roster",
@@ -133,13 +132,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "1e9f8084-4d82-45dc-be0a-85108c3fa2ee",
-            "caseId": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
+            "id": "251bb7a8-bd3d-4d8c-a501-661bd81eeb80",
+            "caseId": "f65cd679-5173-431b-ae81-01ff6e7810ed",
             "question": "Which stores can receive parcels after 10 PM?",
-            "at": "2026-12-25T08:26:52.641Z",
+            "at": "2026-12-25T08:55:27.796Z",
             "kind": "source",
             "replaces": [],
             "title": "Door access check",
@@ -151,12 +150,12 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
-          "1e9f8084-4d82-45dc-be0a-85108c3fa2ee"
+          "f65cd679-5173-431b-ae81-01ff6e7810ed",
+          "251bb7a8-bd3d-4d8c-a501-661bd81eeb80"
         ],
         "scope": [
           "Birch",
@@ -168,25 +167,25 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.637Z",
-            "tool": "local.append",
-            "source": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
+            "at": "2026-12-25T08:55:21.409Z",
+            "tool": "memory_add",
+            "source": "f65cd679-5173-431b-ae81-01ff6e7810ed",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.641Z",
-            "tool": "local.append",
-            "source": "1e9f8084-4d82-45dc-be0a-85108c3fa2ee",
+            "at": "2026-12-25T08:55:27.796Z",
+            "tool": "memory_add",
+            "source": "251bb7a8-bd3d-4d8c-a501-661bd81eeb80",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.642Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:55:29.986Z",
+            "tool": "memory_get_all",
             "retrieved": 2,
             "through": 2
           },
@@ -194,8 +193,8 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
-              "1e9f8084-4d82-45dc-be0a-85108c3fa2ee"
+              "f65cd679-5173-431b-ae81-01ff6e7810ed",
+              "251bb7a8-bd3d-4d8c-a501-661bd81eeb80"
             ],
             "decision": "ready",
             "scope": [
@@ -204,34 +203,33 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 4209.85
     }
   ],
-  "caseId": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
   "replays": [
     {
-      "started": "2026-12-25T08:26:52.717+00:00",
+      "started": "2026-12-25T08:59:04.442+00:00",
       "action": "plan",
       "request": {
-        "caseId": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
+        "caseId": "f65cd679-5173-431b-ae81-01ff6e7810ed",
         "version": 1
       },
       "code": 200,
-      "elapsedMs": 0.584,
       "output": {
-        "mode": "local",
-        "caseId": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
+        "mode": "meko",
+        "caseId": "f65cd679-5173-431b-ae81-01ff6e7810ed",
         "question": "Which stores can receive parcels after 10 PM?",
-        "session": "a7238e98-2267-470d-a6a1-7651ac77fd4a",
-        "readAt": "2026-12-25T08:26:52.718Z",
+        "session": "c582f9c8-d61d-4f1c-afa7-586fc6898813",
+        "readAt": "2026-12-25T08:59:07.626Z",
         "version": 1,
         "total": 2,
         "records": [
           {
-            "id": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
-            "caseId": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
+            "id": "f65cd679-5173-431b-ae81-01ff6e7810ed",
+            "caseId": "f65cd679-5173-431b-ae81-01ff6e7810ed",
             "question": "Which stores can receive parcels after 10 PM?",
-            "at": "2026-12-25T08:26:52.637Z",
+            "at": "2026-12-25T08:55:21.409Z",
             "kind": "source",
             "replaces": [],
             "title": "Delivery roster",
@@ -243,11 +241,11 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022"
+          "f65cd679-5173-431b-ae81-01ff6e7810ed"
         ],
         "scope": [
           "Harbor",
@@ -259,16 +257,16 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.637Z",
-            "tool": "local.append",
-            "source": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
+            "at": "2026-12-25T08:55:21.409Z",
+            "tool": "memory_add",
+            "source": "f65cd679-5173-431b-ae81-01ff6e7810ed",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.718Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:59:07.626Z",
+            "tool": "memory_get_all",
             "retrieved": 2,
             "through": 1
           },
@@ -276,7 +274,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022"
+              "f65cd679-5173-431b-ae81-01ff6e7810ed"
             ],
             "decision": "ready",
             "scope": [
@@ -285,31 +283,31 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 3184.7
     },
     {
-      "started": "2026-12-25T08:26:52.718+00:00",
+      "started": "2026-12-25T08:59:07.638+00:00",
       "action": "plan",
       "request": {
-        "caseId": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
+        "caseId": "f65cd679-5173-431b-ae81-01ff6e7810ed",
         "version": 2
       },
       "code": 200,
-      "elapsedMs": 0.457,
       "output": {
-        "mode": "local",
-        "caseId": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
+        "mode": "meko",
+        "caseId": "f65cd679-5173-431b-ae81-01ff6e7810ed",
         "question": "Which stores can receive parcels after 10 PM?",
-        "session": "176688f6-87ea-47b7-8423-9b28ed419e0b",
-        "readAt": "2026-12-25T08:26:52.718Z",
+        "session": "f41132d0-36e4-489b-a5c1-6338ab1faebb",
+        "readAt": "2026-12-25T08:59:10.816Z",
         "version": 2,
         "total": 2,
         "records": [
           {
-            "id": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
-            "caseId": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
+            "id": "f65cd679-5173-431b-ae81-01ff6e7810ed",
+            "caseId": "f65cd679-5173-431b-ae81-01ff6e7810ed",
             "question": "Which stores can receive parcels after 10 PM?",
-            "at": "2026-12-25T08:26:52.637Z",
+            "at": "2026-12-25T08:55:21.409Z",
             "kind": "source",
             "replaces": [],
             "title": "Delivery roster",
@@ -321,13 +319,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "1e9f8084-4d82-45dc-be0a-85108c3fa2ee",
-            "caseId": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
+            "id": "251bb7a8-bd3d-4d8c-a501-661bd81eeb80",
+            "caseId": "f65cd679-5173-431b-ae81-01ff6e7810ed",
             "question": "Which stores can receive parcels after 10 PM?",
-            "at": "2026-12-25T08:26:52.641Z",
+            "at": "2026-12-25T08:55:27.796Z",
             "kind": "source",
             "replaces": [],
             "title": "Door access check",
@@ -339,12 +337,12 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
-          "1e9f8084-4d82-45dc-be0a-85108c3fa2ee"
+          "f65cd679-5173-431b-ae81-01ff6e7810ed",
+          "251bb7a8-bd3d-4d8c-a501-661bd81eeb80"
         ],
         "scope": [
           "Birch",
@@ -356,25 +354,25 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.637Z",
-            "tool": "local.append",
-            "source": "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
+            "at": "2026-12-25T08:55:21.409Z",
+            "tool": "memory_add",
+            "source": "f65cd679-5173-431b-ae81-01ff6e7810ed",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.641Z",
-            "tool": "local.append",
-            "source": "1e9f8084-4d82-45dc-be0a-85108c3fa2ee",
+            "at": "2026-12-25T08:55:27.796Z",
+            "tool": "memory_add",
+            "source": "251bb7a8-bd3d-4d8c-a501-661bd81eeb80",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.718Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:59:10.816Z",
+            "tool": "memory_get_all",
             "retrieved": 2,
             "through": 2
           },
@@ -382,8 +380,8 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "fb28a12e-d5c5-4d3c-ba84-2cd9f5c23022",
-              "1e9f8084-4d82-45dc-be0a-85108c3fa2ee"
+              "f65cd679-5173-431b-ae81-01ff6e7810ed",
+              "251bb7a8-bd3d-4d8c-a501-661bd81eeb80"
             ],
             "decision": "ready",
             "scope": [
@@ -392,7 +390,9 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 3178.81
     }
-  ]
+  ],
+  "caseId": "f65cd679-5173-431b-ae81-01ff6e7810ed"
 }

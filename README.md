@@ -4,15 +4,15 @@ Margin answers a practical research question. Which people, sites or features be
 
 Keep a separate journal for each question. A correction retires a specific source. Independent sources that disagree put the decision on hold. An owner can resolve the conflict without losing the earlier record. Open a new planning session or replay any revision to see why the scope changed.
 
-[Watch the local demo, 1 min 16 s (MP4)](https://raw.githubusercontent.com/crx13827551666-web/margin-decisions/main/demo/Margin-Local-Demo.mp4) · [English captions (SRT)](https://raw.githubusercontent.com/crx13827551666-web/margin-decisions/main/demo/Margin-Local-Demo.en.srt)
+[Watch the 100-second walkthrough](https://crx13827551666-web.github.io/margin-decisions/) · [Replay the four revisions](https://crx13827551666-web.github.io/margin-decisions/replay.html) · [Explore the audit report](https://crx13827551666-web.github.io/margin-decisions/audit.html)
 
-Watch two sources put a decision on hold, then rewind the ruling. The recording uses a fictional SQLite case. Live Meko Cloud verification is pending. The video includes AI-generated narration.
+The walkthrough opens with a local SQLite example. At 01:05 it switches to a separate Meko Cloud run with the same fictional stores. It includes AI narration and English captions. [MP4](demo/Margin-Meko-Demo.mp4) · [SRT](demo/Margin-Meko-Demo.en.srt)
 
 ## Audit twelve decisions
 
-The [audit report and raw traces](examples/audit/README.md) cover twelve distinct fictional retail decisions. Nine finish with a recommendation, and three stay on hold. Compare decision 01, where a stale approval failed before a restart, with decision 11, where a later report reopened an earlier ruling.
+Nine decisions were ready and three remained on hold. All 37 revisions matched on historical readback. In decision 01 an approval based on a stale version failed. The hold survived a restart. In decision 11 new evidence reopened an earlier ruling.
 
-Download the repository and open `examples/audit/Margin-Audit.html` locally. Verify the 37 recorded revisions with `node examples/audit/report.mjs --check`. The report is based on local HTTP responses. It includes the submitted evidence, source links, observed request timings and the planner’s decision for each turn.
+Open [the audit guide](examples/audit/README.md) or download this repository and open `examples/audit/Margin-Audit.html`. Recompute the saved outcomes with `node examples/audit/report.mjs --check`. The check runs offline. It compares the supplied evidence, replacement links, decisions, conversation digests and a 4,337-byte Meko artifact with the recorded verification result.
 
 ## Why did Orchard drop out?
 
@@ -78,15 +78,21 @@ Use an authorized, dedicated, empty [Meko Cloud datapack](https://cloud.mekodata
 MEMORY_MODE=meko node server.mjs
 ```
 
-Margin uses the [Meko MCP tools](https://docs.mekodata.ai/reference/mcp-server/). The adapter requests MCP version `2025-06-18` and stops before tool discovery if the server returns another version. It reads the tool schemas and rejects incompatible requests. The researcher calls `memory_add`. The planner pages through `memory_get_all` to retain corrections and conflicting evidence that might fall outside a ranked search. It checks pagination consistency, entry order and replacement links. Every response page must contain `total_pages` and a memory count in `total` or `total_memories`. The planner rejects missing or conflicting counts and any returned `page` that differs from the requested page. An empty first page with zero memories can report zero or one page. This protects an existing journal from being treated as empty. A provider that returns a consistently truncated history and count cannot be detected by these checks alone. After each write the planner rereads and compares every saved field, including the quote and scope. The optional archive uses `artifact_put` and `artifact_get`.
+Margin uses the [Meko MCP tools](https://docs.mekodata.ai/reference/mcp-server/). The adapter requests MCP version `2025-06-18` and stops before tool discovery if the server returns another version. It reads the tool schemas and rejects incompatible requests. When required by the discovered schema, it opens a journal with `conversation_create` and supplies the returned ID. The researcher calls `memory_add`. The planner pages through `memory_get_all` to retain corrections and conflicting evidence that might fall outside a ranked search. It checks pagination consistency, entry order and replacement links. Every response page must contain `total_pages` and a memory count in `total` or `total_memories`. The planner rejects missing or conflicting counts and any returned `page` that differs from the requested page. An empty first page with zero memories can report zero or one page. This protects an existing journal from being treated as empty. A provider that returns a consistently truncated history and count cannot be detected by these checks alone. After each write the planner rereads and compares every saved field, including the quote and scope. The optional archive uses `artifact_put` and `artifact_get`.
 
-A timeout after sending an entry can leave its write status uncertain. Refresh and inspect the latest version before retrying. An unexpected record, missing sequence number, inconsistent page or failed response stops the planner. Check the datapack and restore a consistent record before continuing. Margin never deletes remote memories.
+On a connection timeout, a read of memories, a conversation or an artifact gets at most one extra attempt. Writes never retry automatically. A timeout after sending an entry can leave its write status uncertain. Refresh and inspect the latest version before retrying. An unexpected record, missing sequence number, inconsistent page or failed response stops the planner. Check the datapack and restore a consistent record before continuing. Margin never deletes remote memories.
+
+### Separate conversation audit
+
+The journal stores original entries with `memory_add`. In this test, a separate export copied the 37 synthetic input and result pairs into 12 Meko conversations. It read back each pair before counting it. The service generated 37 additional summaries. They are not evidence for a decision. The app never sends chat history or publishes conversations automatically.
+
+Use a fresh, exclusive datapack for normal operation. Unknown entries block planning. For an audited pack with derived notes, an operator can supply an independently verified `MEKO_REPLAY_NOTES_SHA256` receipt to the server. Leave it unset for a new journal. This optional digest pins the exact planner notes. It hashes the JSON serialization of the sorted list of JSON strings, one `[conversation_id,id,data]` per verified note. Never generate a receipt from unreviewed entries to bypass an error. The adapter rechecks conversation ownership, identity, message counts, replay metadata and source text. It rejects unrecognized inputs and keeps all original ledger positions contiguous. The receipt from the original run is private to that test account. No receipt or account access is needed to open the published report.
 
 ## Storage and verification
 
 - The local ledger uses SQLite in `.store/margin.sqlite`. Set `DATA_DIR` to an absolute private directory to store it elsewhere. Use the same directory on restart. Stop the server before copying the directory for backup. Keep the whole directory out of public repositories and shared archives.
 - An empty database can import the legacy nightly export example from `memory.json` in the same directory. The inventory example uses `demo.mjs` and the normal recording API. A downloaded trace is evidence, not an import file. The original file stays intact. New entries append to SQLite.
 - The researcher and planner use deterministic rules. Their trace records the source, actor, write tool, replacement links, session and final scope. User-entered claims still require human verification.
-- Run `node --test test.mjs` for the local HTTP, restart, concurrent-write, legacy, access-control and MCP transport tests. The transport test uses a local protocol fixture. A live Meko session must be verified independently.
+- Run `node --test test.mjs` for the local HTTP, restart, concurrent-write, legacy, access-control and MCP transport tests. Transport regression tests use local fixtures. The saved cloud observations were collected separately through the live service. Running the tests alone does not contact Meko.
 
 Margin targets [ContextCon, challenge 07](https://www.hackerearth.com/lp/challenges/contextcon).

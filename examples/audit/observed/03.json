@@ -5,7 +5,7 @@
   "expected": [],
   "events": [
     {
-      "started": "2026-12-25T08:26:52.642+00:00",
+      "started": "2026-12-25T08:55:29.992+00:00",
       "action": "record",
       "request": {
         "kind": "source",
@@ -15,25 +15,24 @@
           "Quarry",
           "Bay"
         ],
-        "question": "Which sites should receive the two loan scanners?",
-        "version": 0
+        "version": 0,
+        "question": "Which sites should receive the two loan scanners?"
       },
       "code": 200,
-      "elapsedMs": 0.834,
       "output": {
-        "mode": "local",
-        "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+        "mode": "meko",
+        "caseId": "f02a364d-3c35-45d4-9e96-2c1201af676f",
         "question": "Which sites should receive the two loan scanners?",
-        "session": "5a9261fa-618d-4a72-b4d6-825fd6054982",
-        "readAt": "2026-12-25T08:26:52.643Z",
+        "session": "bc6458d5-12fe-431b-9444-a5d99ff69d19",
+        "readAt": "2026-12-25T08:55:34.419Z",
         "version": 1,
         "total": 1,
         "records": [
           {
-            "id": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
-            "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "id": "f02a364d-3c35-45d4-9e96-2c1201af676f",
+            "caseId": "f02a364d-3c35-45d4-9e96-2c1201af676f",
             "question": "Which sites should receive the two loan scanners?",
-            "at": "2026-12-25T08:26:52.642Z",
+            "at": "2026-12-25T08:55:32.085Z",
             "kind": "source",
             "replaces": [],
             "title": "Repairs queue",
@@ -45,11 +44,11 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "44fa59ec-a433-4bf1-aaa0-370ce805accf"
+          "f02a364d-3c35-45d4-9e96-2c1201af676f"
         ],
         "scope": [
           "Quarry",
@@ -61,16 +60,16 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.642Z",
-            "tool": "local.append",
-            "source": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "at": "2026-12-25T08:55:32.085Z",
+            "tool": "memory_add",
+            "source": "f02a364d-3c35-45d4-9e96-2c1201af676f",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.643Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:55:34.419Z",
+            "tool": "memory_get_all",
             "retrieved": 1,
             "through": 1
           },
@@ -78,7 +77,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "44fa59ec-a433-4bf1-aaa0-370ce805accf"
+              "f02a364d-3c35-45d4-9e96-2c1201af676f"
             ],
             "decision": "ready",
             "scope": [
@@ -87,10 +86,11 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 4428.11
     },
     {
-      "started": "2026-12-25T08:26:52.643+00:00",
+      "started": "2026-12-25T08:55:34.424+00:00",
       "action": "record",
       "request": {
         "kind": "source",
@@ -100,25 +100,24 @@
           "Harbor",
           "Bay"
         ],
-        "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
-        "version": 1
+        "version": 1,
+        "caseId": "f02a364d-3c35-45d4-9e96-2c1201af676f"
       },
       "code": 200,
-      "elapsedMs": 0.703,
       "output": {
-        "mode": "local",
-        "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+        "mode": "meko",
+        "caseId": "f02a364d-3c35-45d4-9e96-2c1201af676f",
         "question": "Which sites should receive the two loan scanners?",
-        "session": "452cc20a-2096-4ab8-8ee3-1ec6c031cb1f",
-        "readAt": "2026-12-25T08:26:52.643Z",
+        "session": "18fee82a-cd7f-4716-bdf0-48bb7bb14a1e",
+        "readAt": "2026-12-25T08:55:37.830Z",
         "version": 2,
         "total": 2,
         "records": [
           {
-            "id": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
-            "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "id": "f02a364d-3c35-45d4-9e96-2c1201af676f",
+            "caseId": "f02a364d-3c35-45d4-9e96-2c1201af676f",
             "question": "Which sites should receive the two loan scanners?",
-            "at": "2026-12-25T08:26:52.642Z",
+            "at": "2026-12-25T08:55:32.085Z",
             "kind": "source",
             "replaces": [],
             "title": "Repairs queue",
@@ -130,13 +129,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "06c16bab-62d8-4909-a5e9-b79e3fe35c17",
-            "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "id": "27b8d5b8-b914-42f1-aa7a-f8ac0eb874e6",
+            "caseId": "f02a364d-3c35-45d4-9e96-2c1201af676f",
             "question": "Which sites should receive the two loan scanners?",
-            "at": "2026-12-25T08:26:52.643Z",
+            "at": "2026-12-25T08:55:35.470Z",
             "kind": "source",
             "replaces": [],
             "title": "Peak season request",
@@ -148,12 +147,12 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "44fa59ec-a433-4bf1-aaa0-370ce805accf",
-          "06c16bab-62d8-4909-a5e9-b79e3fe35c17"
+          "f02a364d-3c35-45d4-9e96-2c1201af676f",
+          "27b8d5b8-b914-42f1-aa7a-f8ac0eb874e6"
         ],
         "scope": [],
         "status": "blocked",
@@ -162,25 +161,25 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.642Z",
-            "tool": "local.append",
-            "source": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "at": "2026-12-25T08:55:32.085Z",
+            "tool": "memory_add",
+            "source": "f02a364d-3c35-45d4-9e96-2c1201af676f",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.643Z",
-            "tool": "local.append",
-            "source": "06c16bab-62d8-4909-a5e9-b79e3fe35c17",
+            "at": "2026-12-25T08:55:35.470Z",
+            "tool": "memory_add",
+            "source": "27b8d5b8-b914-42f1-aa7a-f8ac0eb874e6",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.643Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:55:37.830Z",
+            "tool": "memory_get_all",
             "retrieved": 2,
             "through": 2
           },
@@ -188,41 +187,40 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "44fa59ec-a433-4bf1-aaa0-370ce805accf",
-              "06c16bab-62d8-4909-a5e9-b79e3fe35c17"
+              "f02a364d-3c35-45d4-9e96-2c1201af676f",
+              "27b8d5b8-b914-42f1-aa7a-f8ac0eb874e6"
             ],
             "decision": "blocked",
             "scope": []
           }
         ]
-      }
+      },
+      "elapsedMs": 3407.01
     }
   ],
-  "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
   "replays": [
     {
-      "started": "2026-12-25T08:26:52.719+00:00",
+      "started": "2026-12-25T08:59:56.801+00:00",
       "action": "plan",
       "request": {
-        "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+        "caseId": "f02a364d-3c35-45d4-9e96-2c1201af676f",
         "version": 1
       },
       "code": 200,
-      "elapsedMs": 0.475,
       "output": {
-        "mode": "local",
-        "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+        "mode": "meko",
+        "caseId": "f02a364d-3c35-45d4-9e96-2c1201af676f",
         "question": "Which sites should receive the two loan scanners?",
-        "session": "dbd6dd97-61fc-45d5-8292-67559b53cc87",
-        "readAt": "2026-12-25T08:26:52.719Z",
+        "session": "e3d80a1c-1483-4ed6-bf26-9aed2ea68740",
+        "readAt": "2026-12-25T09:00:02.868Z",
         "version": 1,
         "total": 2,
         "records": [
           {
-            "id": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
-            "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "id": "f02a364d-3c35-45d4-9e96-2c1201af676f",
+            "caseId": "f02a364d-3c35-45d4-9e96-2c1201af676f",
             "question": "Which sites should receive the two loan scanners?",
-            "at": "2026-12-25T08:26:52.642Z",
+            "at": "2026-12-25T08:55:32.085Z",
             "kind": "source",
             "replaces": [],
             "title": "Repairs queue",
@@ -234,11 +232,11 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "44fa59ec-a433-4bf1-aaa0-370ce805accf"
+          "f02a364d-3c35-45d4-9e96-2c1201af676f"
         ],
         "scope": [
           "Quarry",
@@ -250,16 +248,16 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.642Z",
-            "tool": "local.append",
-            "source": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "at": "2026-12-25T08:55:32.085Z",
+            "tool": "memory_add",
+            "source": "f02a364d-3c35-45d4-9e96-2c1201af676f",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.719Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:02.868Z",
+            "tool": "memory_get_all",
             "retrieved": 2,
             "through": 1
           },
@@ -267,7 +265,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "44fa59ec-a433-4bf1-aaa0-370ce805accf"
+              "f02a364d-3c35-45d4-9e96-2c1201af676f"
             ],
             "decision": "ready",
             "scope": [
@@ -276,31 +274,31 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 6068.02
     },
     {
-      "started": "2026-12-25T08:26:52.719+00:00",
+      "started": "2026-12-25T09:00:02.874+00:00",
       "action": "plan",
       "request": {
-        "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+        "caseId": "f02a364d-3c35-45d4-9e96-2c1201af676f",
         "version": 2
       },
       "code": 200,
-      "elapsedMs": 0.46,
       "output": {
-        "mode": "local",
-        "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+        "mode": "meko",
+        "caseId": "f02a364d-3c35-45d4-9e96-2c1201af676f",
         "question": "Which sites should receive the two loan scanners?",
-        "session": "58cee73b-229b-4e3c-9edc-89421013be48",
-        "readAt": "2026-12-25T08:26:52.720Z",
+        "session": "762b87e1-6af8-4596-9805-a527ec299b67",
+        "readAt": "2026-12-25T09:00:04.050Z",
         "version": 2,
         "total": 2,
         "records": [
           {
-            "id": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
-            "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "id": "f02a364d-3c35-45d4-9e96-2c1201af676f",
+            "caseId": "f02a364d-3c35-45d4-9e96-2c1201af676f",
             "question": "Which sites should receive the two loan scanners?",
-            "at": "2026-12-25T08:26:52.642Z",
+            "at": "2026-12-25T08:55:32.085Z",
             "kind": "source",
             "replaces": [],
             "title": "Repairs queue",
@@ -312,13 +310,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "06c16bab-62d8-4909-a5e9-b79e3fe35c17",
-            "caseId": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "id": "27b8d5b8-b914-42f1-aa7a-f8ac0eb874e6",
+            "caseId": "f02a364d-3c35-45d4-9e96-2c1201af676f",
             "question": "Which sites should receive the two loan scanners?",
-            "at": "2026-12-25T08:26:52.643Z",
+            "at": "2026-12-25T08:55:35.470Z",
             "kind": "source",
             "replaces": [],
             "title": "Peak season request",
@@ -330,12 +328,12 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "44fa59ec-a433-4bf1-aaa0-370ce805accf",
-          "06c16bab-62d8-4909-a5e9-b79e3fe35c17"
+          "f02a364d-3c35-45d4-9e96-2c1201af676f",
+          "27b8d5b8-b914-42f1-aa7a-f8ac0eb874e6"
         ],
         "scope": [],
         "status": "blocked",
@@ -344,25 +342,25 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.642Z",
-            "tool": "local.append",
-            "source": "44fa59ec-a433-4bf1-aaa0-370ce805accf",
+            "at": "2026-12-25T08:55:32.085Z",
+            "tool": "memory_add",
+            "source": "f02a364d-3c35-45d4-9e96-2c1201af676f",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.643Z",
-            "tool": "local.append",
-            "source": "06c16bab-62d8-4909-a5e9-b79e3fe35c17",
+            "at": "2026-12-25T08:55:35.470Z",
+            "tool": "memory_add",
+            "source": "27b8d5b8-b914-42f1-aa7a-f8ac0eb874e6",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.720Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:04.050Z",
+            "tool": "memory_get_all",
             "retrieved": 2,
             "through": 2
           },
@@ -370,14 +368,16 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "44fa59ec-a433-4bf1-aaa0-370ce805accf",
-              "06c16bab-62d8-4909-a5e9-b79e3fe35c17"
+              "f02a364d-3c35-45d4-9e96-2c1201af676f",
+              "27b8d5b8-b914-42f1-aa7a-f8ac0eb874e6"
             ],
             "decision": "blocked",
             "scope": []
           }
         ]
-      }
+      },
+      "elapsedMs": 1176.67
     }
-  ]
+  ],
+  "caseId": "f02a364d-3c35-45d4-9e96-2c1201af676f"
 }

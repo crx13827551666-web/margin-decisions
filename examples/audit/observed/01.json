@@ -8,36 +8,24 @@
   ],
   "events": [
     {
-      "started": "2026-12-25T08:26:52.632+00:00",
-      "action": "record",
-      "request": {
-        "kind": "source",
-        "title": "Operations interview",
-        "quote": "Start at all three stores.",
-        "scope": [
-          "Harbor",
-          "Linden",
-          "Orchard"
-        ],
-        "question": "Which stores join the inventory pilot?",
-        "version": 0
-      },
+      "started": "2026-12-25T08:54:18.817+00:00",
+      "action": "plan",
+      "request": {},
       "code": 200,
-      "elapsedMs": 2.34,
       "output": {
-        "mode": "local",
-        "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+        "mode": "meko",
+        "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
         "question": "Which stores join the inventory pilot?",
-        "session": "88cd329c-306f-44d3-9a07-116e390b322f",
-        "readAt": "2026-12-25T08:26:52.634Z",
+        "session": "cb64f9fa-585f-41e3-9427-2a08364803b4",
+        "readAt": "2026-12-25T08:54:24.410Z",
         "version": 1,
         "total": 1,
         "records": [
           {
-            "id": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "3c10def8-93e1-4301-a6dc-5095d36092a3",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.632Z",
+            "at": "2026-12-25T08:53:34.353Z",
             "kind": "source",
             "replaces": [],
             "title": "Operations interview",
@@ -50,11 +38,11 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1"
+          "3c10def8-93e1-4301-a6dc-5095d36092a3"
         ],
         "scope": [
           "Harbor",
@@ -67,16 +55,16 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.632Z",
-            "tool": "local.append",
-            "source": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "at": "2026-12-25T08:53:34.353Z",
+            "tool": "memory_add",
+            "source": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.634Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:54:24.410Z",
+            "tool": "memory_get_all",
             "retrieved": 1,
             "through": 1
           },
@@ -84,7 +72,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1"
+              "3c10def8-93e1-4301-a6dc-5095d36092a3"
             ],
             "decision": "ready",
             "scope": [
@@ -94,10 +82,32 @@
             ]
           }
         ]
+      },
+      "elapsedMs": 5595.36,
+      "initialAttempt": {
+        "started": "2026-12-25T08:53:33.119+00:00",
+        "action": "record",
+        "request": {
+          "kind": "source",
+          "title": "Operations interview",
+          "quote": "Start at all three stores.",
+          "scope": [
+            "Harbor",
+            "Linden",
+            "Orchard"
+          ],
+          "version": 0,
+          "question": "Which stores join the inventory pilot?"
+        },
+        "code": 503,
+        "elapsedMs": 3609.17,
+        "output": {
+          "error": "Could not confirm the write. Reload the latest version before you retry."
+        }
       }
     },
     {
-      "started": "2026-12-25T08:26:52.634+00:00",
+      "started": "2026-12-25T08:54:24.464+00:00",
       "action": "record",
       "request": {
         "kind": "correction",
@@ -107,26 +117,25 @@
           "Harbor",
           "Linden"
         ],
-        "target": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
-        "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
-        "version": 1
+        "version": 1,
+        "target": "3c10def8-93e1-4301-a6dc-5095d36092a3",
+        "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3"
       },
       "code": 200,
-      "elapsedMs": 0.811,
       "output": {
-        "mode": "local",
-        "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+        "mode": "meko",
+        "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
         "question": "Which stores join the inventory pilot?",
-        "session": "207cd9c4-6b8b-4880-be5f-25b1c81eb31a",
-        "readAt": "2026-12-25T08:26:52.635Z",
+        "session": "47c37109-61d2-4b6b-aeed-8e99dcc4b060",
+        "readAt": "2026-12-25T08:54:27.833Z",
         "version": 2,
         "total": 2,
         "records": [
           {
-            "id": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "3c10def8-93e1-4301-a6dc-5095d36092a3",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.632Z",
+            "at": "2026-12-25T08:53:34.353Z",
             "kind": "source",
             "replaces": [],
             "title": "Operations interview",
@@ -139,16 +148,16 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "22d4a900-3c0f-4620-a53d-14dfb80adf75",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.634Z",
+            "at": "2026-12-25T08:54:25.514Z",
             "kind": "correction",
             "replaces": [
-              "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1"
+              "3c10def8-93e1-4301-a6dc-5095d36092a3"
             ],
             "title": "Operations follow-up",
             "quote": "Orchard needs more training.",
@@ -159,11 +168,11 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "22d4a900-3c0f-4620-a53d-14dfb80adf75"
+          "8608b617-8c7f-46c6-bd9f-37821a7e8b33"
         ],
         "scope": [
           "Harbor",
@@ -175,27 +184,27 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.632Z",
-            "tool": "local.append",
-            "source": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "at": "2026-12-25T08:53:34.353Z",
+            "tool": "memory_add",
+            "source": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.634Z",
-            "tool": "local.append",
-            "source": "22d4a900-3c0f-4620-a53d-14dfb80adf75",
+            "at": "2026-12-25T08:54:25.514Z",
+            "tool": "memory_add",
+            "source": "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
             "revision": 2,
             "replaces": [
-              "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1"
+              "3c10def8-93e1-4301-a6dc-5095d36092a3"
             ]
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.635Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:54:27.833Z",
+            "tool": "memory_get_all",
             "retrieved": 2,
             "through": 2
           },
@@ -203,7 +212,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "22d4a900-3c0f-4620-a53d-14dfb80adf75"
+              "8608b617-8c7f-46c6-bd9f-37821a7e8b33"
             ],
             "decision": "ready",
             "scope": [
@@ -212,10 +221,11 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 3368.69
     },
     {
-      "started": "2026-12-25T08:26:52.635+00:00",
+      "started": "2026-12-25T08:54:27.834+00:00",
       "action": "record",
       "request": {
         "kind": "source",
@@ -224,25 +234,24 @@
         "scope": [
           "Orchard"
         ],
-        "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
-        "version": 2
+        "version": 2,
+        "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3"
       },
       "code": 200,
-      "elapsedMs": 0.8,
       "output": {
-        "mode": "local",
-        "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+        "mode": "meko",
+        "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
         "question": "Which stores join the inventory pilot?",
-        "session": "59af5a75-74f9-437b-977d-9b59d52663f3",
-        "readAt": "2026-12-25T08:26:52.636Z",
+        "session": "ff8044bb-eadf-4272-8b71-8b78ec8a074d",
+        "readAt": "2026-12-25T08:54:35.192Z",
         "version": 3,
         "total": 3,
         "records": [
           {
-            "id": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "3c10def8-93e1-4301-a6dc-5095d36092a3",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.632Z",
+            "at": "2026-12-25T08:53:34.353Z",
             "kind": "source",
             "replaces": [],
             "title": "Operations interview",
@@ -255,16 +264,16 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "22d4a900-3c0f-4620-a53d-14dfb80adf75",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.634Z",
+            "at": "2026-12-25T08:54:25.514Z",
             "kind": "correction",
             "replaces": [
-              "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1"
+              "3c10def8-93e1-4301-a6dc-5095d36092a3"
             ],
             "title": "Operations follow-up",
             "quote": "Orchard needs more training.",
@@ -275,13 +284,13 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "db982832-a9cc-4265-af4e-1d7aa9a454bb",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "1ffd1b96-1c29-4d81-836a-b193be1b327b",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.635Z",
+            "at": "2026-12-25T08:54:29.927Z",
             "kind": "source",
             "replaces": [],
             "title": "Regional brief",
@@ -292,12 +301,12 @@
             "revision": 3,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "22d4a900-3c0f-4620-a53d-14dfb80adf75",
-          "db982832-a9cc-4265-af4e-1d7aa9a454bb"
+          "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
+          "1ffd1b96-1c29-4d81-836a-b193be1b327b"
         ],
         "scope": [],
         "status": "blocked",
@@ -306,36 +315,36 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.632Z",
-            "tool": "local.append",
-            "source": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "at": "2026-12-25T08:53:34.353Z",
+            "tool": "memory_add",
+            "source": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.634Z",
-            "tool": "local.append",
-            "source": "22d4a900-3c0f-4620-a53d-14dfb80adf75",
+            "at": "2026-12-25T08:54:25.514Z",
+            "tool": "memory_add",
+            "source": "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
             "revision": 2,
             "replaces": [
-              "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1"
+              "3c10def8-93e1-4301-a6dc-5095d36092a3"
             ]
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.635Z",
-            "tool": "local.append",
-            "source": "db982832-a9cc-4265-af4e-1d7aa9a454bb",
+            "at": "2026-12-25T08:54:29.927Z",
+            "tool": "memory_add",
+            "source": "1ffd1b96-1c29-4d81-836a-b193be1b327b",
             "revision": 3,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.636Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:54:35.192Z",
+            "tool": "memory_get_all",
             "retrieved": 3,
             "through": 3
           },
@@ -343,17 +352,18 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "22d4a900-3c0f-4620-a53d-14dfb80adf75",
-              "db982832-a9cc-4265-af4e-1d7aa9a454bb"
+              "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
+              "1ffd1b96-1c29-4d81-836a-b193be1b327b"
             ],
             "decision": "blocked",
             "scope": []
           }
         ]
-      }
+      },
+      "elapsedMs": 7358.43
     },
     {
-      "started": "2026-12-25T08:26:52.636+00:00",
+      "started": "2026-12-25T08:54:35.194+00:00",
       "action": "record",
       "request": {
         "kind": "ruling",
@@ -364,36 +374,35 @@
           "Linden"
         ],
         "version": 2,
-        "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1"
+        "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3"
       },
       "code": 409,
-      "elapsedMs": 0.525,
       "output": {
         "error": "This decision changed. Reload the latest version before recording."
-      }
+      },
+      "elapsedMs": 1028.45
     },
     {
-      "started": "2026-12-25T08:26:52.705+00:00",
+      "started": "2026-12-25T08:54:36.347+00:00",
       "action": "plan",
       "request": {
-        "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1"
+        "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3"
       },
       "code": 200,
-      "elapsedMs": 7.552,
       "output": {
-        "mode": "local",
-        "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+        "mode": "meko",
+        "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
         "question": "Which stores join the inventory pilot?",
-        "session": "f7c9ec12-6b29-4844-9779-b8667f1f2e41",
-        "readAt": "2026-12-25T08:26:52.712Z",
+        "session": "85fab11e-9ca2-428c-a101-ca2d09b92e78",
+        "readAt": "2026-12-25T08:54:43.611Z",
         "version": 3,
         "total": 3,
         "records": [
           {
-            "id": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "3c10def8-93e1-4301-a6dc-5095d36092a3",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.632Z",
+            "at": "2026-12-25T08:53:34.353Z",
             "kind": "source",
             "replaces": [],
             "title": "Operations interview",
@@ -406,16 +415,16 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "22d4a900-3c0f-4620-a53d-14dfb80adf75",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.634Z",
+            "at": "2026-12-25T08:54:25.514Z",
             "kind": "correction",
             "replaces": [
-              "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1"
+              "3c10def8-93e1-4301-a6dc-5095d36092a3"
             ],
             "title": "Operations follow-up",
             "quote": "Orchard needs more training.",
@@ -426,13 +435,13 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "db982832-a9cc-4265-af4e-1d7aa9a454bb",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "1ffd1b96-1c29-4d81-836a-b193be1b327b",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.635Z",
+            "at": "2026-12-25T08:54:29.927Z",
             "kind": "source",
             "replaces": [],
             "title": "Regional brief",
@@ -443,12 +452,12 @@
             "revision": 3,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "22d4a900-3c0f-4620-a53d-14dfb80adf75",
-          "db982832-a9cc-4265-af4e-1d7aa9a454bb"
+          "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
+          "1ffd1b96-1c29-4d81-836a-b193be1b327b"
         ],
         "scope": [],
         "status": "blocked",
@@ -457,36 +466,36 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.632Z",
-            "tool": "local.append",
-            "source": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "at": "2026-12-25T08:53:34.353Z",
+            "tool": "memory_add",
+            "source": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.634Z",
-            "tool": "local.append",
-            "source": "22d4a900-3c0f-4620-a53d-14dfb80adf75",
+            "at": "2026-12-25T08:54:25.514Z",
+            "tool": "memory_add",
+            "source": "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
             "revision": 2,
             "replaces": [
-              "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1"
+              "3c10def8-93e1-4301-a6dc-5095d36092a3"
             ]
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.635Z",
-            "tool": "local.append",
-            "source": "db982832-a9cc-4265-af4e-1d7aa9a454bb",
+            "at": "2026-12-25T08:54:29.927Z",
+            "tool": "memory_add",
+            "source": "1ffd1b96-1c29-4d81-836a-b193be1b327b",
             "revision": 3,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.712Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:54:43.611Z",
+            "tool": "memory_get_all",
             "retrieved": 3,
             "through": 3
           },
@@ -494,17 +503,18 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "22d4a900-3c0f-4620-a53d-14dfb80adf75",
-              "db982832-a9cc-4265-af4e-1d7aa9a454bb"
+              "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
+              "1ffd1b96-1c29-4d81-836a-b193be1b327b"
             ],
             "decision": "blocked",
             "scope": []
           }
         ]
-      }
+      },
+      "elapsedMs": 7266.89
     },
     {
-      "started": "2026-12-25T08:26:52.713+00:00",
+      "started": "2026-12-25T08:54:43.619+00:00",
       "action": "record",
       "request": {
         "kind": "ruling",
@@ -514,25 +524,24 @@
           "Harbor",
           "Linden"
         ],
-        "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
-        "version": 3
+        "version": 3,
+        "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3"
       },
       "code": 200,
-      "elapsedMs": 1.29,
       "output": {
-        "mode": "local",
-        "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+        "mode": "meko",
+        "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
         "question": "Which stores join the inventory pilot?",
-        "session": "f955bbbd-7bf9-44e3-8ad9-bddbe4794a14",
-        "readAt": "2026-12-25T08:26:52.714Z",
+        "session": "94587d7b-d5cb-414b-a602-38cf23f2daab",
+        "readAt": "2026-12-25T08:54:46.760Z",
         "version": 4,
         "total": 4,
         "records": [
           {
-            "id": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "3c10def8-93e1-4301-a6dc-5095d36092a3",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.632Z",
+            "at": "2026-12-25T08:53:34.353Z",
             "kind": "source",
             "replaces": [],
             "title": "Operations interview",
@@ -545,16 +554,16 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "22d4a900-3c0f-4620-a53d-14dfb80adf75",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.634Z",
+            "at": "2026-12-25T08:54:25.514Z",
             "kind": "correction",
             "replaces": [
-              "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1"
+              "3c10def8-93e1-4301-a6dc-5095d36092a3"
             ],
             "title": "Operations follow-up",
             "quote": "Orchard needs more training.",
@@ -565,13 +574,13 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "db982832-a9cc-4265-af4e-1d7aa9a454bb",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "1ffd1b96-1c29-4d81-836a-b193be1b327b",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.635Z",
+            "at": "2026-12-25T08:54:29.927Z",
             "kind": "source",
             "replaces": [],
             "title": "Regional brief",
@@ -582,17 +591,17 @@
             "revision": 3,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "ef610c06-8c2d-49af-86fa-71eba79b3e1e",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "e7d01996-7715-4873-ae72-d6f3e7305c51",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.713Z",
+            "at": "2026-12-25T08:54:44.608Z",
             "kind": "ruling",
             "replaces": [
-              "22d4a900-3c0f-4620-a53d-14dfb80adf75",
-              "db982832-a9cc-4265-af4e-1d7aa9a454bb"
+              "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
+              "1ffd1b96-1c29-4d81-836a-b193be1b327b"
             ],
             "title": "Pilot owner",
             "quote": "Only Harbor and Linden have trained staff.",
@@ -603,11 +612,11 @@
             "revision": 4,
             "actor": "project owner",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "ef610c06-8c2d-49af-86fa-71eba79b3e1e"
+          "e7d01996-7715-4873-ae72-d6f3e7305c51"
         ],
         "scope": [
           "Harbor",
@@ -619,48 +628,48 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.632Z",
-            "tool": "local.append",
-            "source": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "at": "2026-12-25T08:53:34.353Z",
+            "tool": "memory_add",
+            "source": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.634Z",
-            "tool": "local.append",
-            "source": "22d4a900-3c0f-4620-a53d-14dfb80adf75",
+            "at": "2026-12-25T08:54:25.514Z",
+            "tool": "memory_add",
+            "source": "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
             "revision": 2,
             "replaces": [
-              "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1"
+              "3c10def8-93e1-4301-a6dc-5095d36092a3"
             ]
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.635Z",
-            "tool": "local.append",
-            "source": "db982832-a9cc-4265-af4e-1d7aa9a454bb",
+            "at": "2026-12-25T08:54:29.927Z",
+            "tool": "memory_add",
+            "source": "1ffd1b96-1c29-4d81-836a-b193be1b327b",
             "revision": 3,
             "replaces": []
           },
           {
             "actor": "project owner",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.713Z",
-            "tool": "local.append",
-            "source": "ef610c06-8c2d-49af-86fa-71eba79b3e1e",
+            "at": "2026-12-25T08:54:44.608Z",
+            "tool": "memory_add",
+            "source": "e7d01996-7715-4873-ae72-d6f3e7305c51",
             "revision": 4,
             "replaces": [
-              "22d4a900-3c0f-4620-a53d-14dfb80adf75",
-              "db982832-a9cc-4265-af4e-1d7aa9a454bb"
+              "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
+              "1ffd1b96-1c29-4d81-836a-b193be1b327b"
             ]
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.714Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:54:46.760Z",
+            "tool": "memory_get_all",
             "retrieved": 4,
             "through": 4
           },
@@ -668,7 +677,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "ef610c06-8c2d-49af-86fa-71eba79b3e1e"
+              "e7d01996-7715-4873-ae72-d6f3e7305c51"
             ],
             "decision": "ready",
             "scope": [
@@ -677,34 +686,33 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 3141.86
     }
   ],
-  "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
   "replays": [
     {
-      "started": "2026-12-25T08:26:52.714+00:00",
+      "started": "2026-12-25T08:58:56.539+00:00",
       "action": "plan",
       "request": {
-        "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+        "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
         "version": 1
       },
       "code": 200,
-      "elapsedMs": 0.553,
       "output": {
-        "mode": "local",
-        "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+        "mode": "meko",
+        "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
         "question": "Which stores join the inventory pilot?",
-        "session": "78619a9f-996b-4bbe-a5fe-3d52fa602eed",
-        "readAt": "2026-12-25T08:26:52.715Z",
+        "session": "219dee2a-ebc7-4279-902e-22e484cfc73a",
+        "readAt": "2026-12-25T08:58:58.797Z",
         "version": 1,
         "total": 4,
         "records": [
           {
-            "id": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "3c10def8-93e1-4301-a6dc-5095d36092a3",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.632Z",
+            "at": "2026-12-25T08:53:34.353Z",
             "kind": "source",
             "replaces": [],
             "title": "Operations interview",
@@ -717,11 +725,11 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1"
+          "3c10def8-93e1-4301-a6dc-5095d36092a3"
         ],
         "scope": [
           "Harbor",
@@ -734,16 +742,16 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.632Z",
-            "tool": "local.append",
-            "source": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "at": "2026-12-25T08:53:34.353Z",
+            "tool": "memory_add",
+            "source": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.715Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:58:58.797Z",
+            "tool": "memory_get_all",
             "retrieved": 4,
             "through": 1
           },
@@ -751,7 +759,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1"
+              "3c10def8-93e1-4301-a6dc-5095d36092a3"
             ],
             "decision": "ready",
             "scope": [
@@ -761,31 +769,31 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 2258.67
     },
     {
-      "started": "2026-12-25T08:26:52.715+00:00",
+      "started": "2026-12-25T08:58:58.804+00:00",
       "action": "plan",
       "request": {
-        "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+        "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
         "version": 2
       },
       "code": 200,
-      "elapsedMs": 0.454,
       "output": {
-        "mode": "local",
-        "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+        "mode": "meko",
+        "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
         "question": "Which stores join the inventory pilot?",
-        "session": "97528d17-60cf-4f1d-b627-c904f894b61f",
-        "readAt": "2026-12-25T08:26:52.715Z",
+        "session": "da99b130-5ea8-47e4-b7e8-88943623507c",
+        "readAt": "2026-12-25T08:59:00.987Z",
         "version": 2,
         "total": 4,
         "records": [
           {
-            "id": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "3c10def8-93e1-4301-a6dc-5095d36092a3",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.632Z",
+            "at": "2026-12-25T08:53:34.353Z",
             "kind": "source",
             "replaces": [],
             "title": "Operations interview",
@@ -798,16 +806,16 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "22d4a900-3c0f-4620-a53d-14dfb80adf75",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.634Z",
+            "at": "2026-12-25T08:54:25.514Z",
             "kind": "correction",
             "replaces": [
-              "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1"
+              "3c10def8-93e1-4301-a6dc-5095d36092a3"
             ],
             "title": "Operations follow-up",
             "quote": "Orchard needs more training.",
@@ -818,11 +826,11 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "22d4a900-3c0f-4620-a53d-14dfb80adf75"
+          "8608b617-8c7f-46c6-bd9f-37821a7e8b33"
         ],
         "scope": [
           "Harbor",
@@ -834,27 +842,27 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.632Z",
-            "tool": "local.append",
-            "source": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "at": "2026-12-25T08:53:34.353Z",
+            "tool": "memory_add",
+            "source": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.634Z",
-            "tool": "local.append",
-            "source": "22d4a900-3c0f-4620-a53d-14dfb80adf75",
+            "at": "2026-12-25T08:54:25.514Z",
+            "tool": "memory_add",
+            "source": "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
             "revision": 2,
             "replaces": [
-              "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1"
+              "3c10def8-93e1-4301-a6dc-5095d36092a3"
             ]
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.715Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:59:00.987Z",
+            "tool": "memory_get_all",
             "retrieved": 4,
             "through": 2
           },
@@ -862,7 +870,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "22d4a900-3c0f-4620-a53d-14dfb80adf75"
+              "8608b617-8c7f-46c6-bd9f-37821a7e8b33"
             ],
             "decision": "ready",
             "scope": [
@@ -871,31 +879,31 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 2184.08
     },
     {
-      "started": "2026-12-25T08:26:52.715+00:00",
+      "started": "2026-12-25T08:59:00.998+00:00",
       "action": "plan",
       "request": {
-        "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+        "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
         "version": 3
       },
       "code": 200,
-      "elapsedMs": 0.525,
       "output": {
-        "mode": "local",
-        "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+        "mode": "meko",
+        "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
         "question": "Which stores join the inventory pilot?",
-        "session": "69ad028b-63ee-4622-9c05-a5f5a427a572",
-        "readAt": "2026-12-25T08:26:52.716Z",
+        "session": "819651d3-4dc1-42dd-9b82-bef476934d6b",
+        "readAt": "2026-12-25T08:59:02.178Z",
         "version": 3,
         "total": 4,
         "records": [
           {
-            "id": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "3c10def8-93e1-4301-a6dc-5095d36092a3",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.632Z",
+            "at": "2026-12-25T08:53:34.353Z",
             "kind": "source",
             "replaces": [],
             "title": "Operations interview",
@@ -908,16 +916,16 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "22d4a900-3c0f-4620-a53d-14dfb80adf75",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.634Z",
+            "at": "2026-12-25T08:54:25.514Z",
             "kind": "correction",
             "replaces": [
-              "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1"
+              "3c10def8-93e1-4301-a6dc-5095d36092a3"
             ],
             "title": "Operations follow-up",
             "quote": "Orchard needs more training.",
@@ -928,13 +936,13 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "db982832-a9cc-4265-af4e-1d7aa9a454bb",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "1ffd1b96-1c29-4d81-836a-b193be1b327b",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.635Z",
+            "at": "2026-12-25T08:54:29.927Z",
             "kind": "source",
             "replaces": [],
             "title": "Regional brief",
@@ -945,12 +953,12 @@
             "revision": 3,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "22d4a900-3c0f-4620-a53d-14dfb80adf75",
-          "db982832-a9cc-4265-af4e-1d7aa9a454bb"
+          "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
+          "1ffd1b96-1c29-4d81-836a-b193be1b327b"
         ],
         "scope": [],
         "status": "blocked",
@@ -959,36 +967,36 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.632Z",
-            "tool": "local.append",
-            "source": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "at": "2026-12-25T08:53:34.353Z",
+            "tool": "memory_add",
+            "source": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.634Z",
-            "tool": "local.append",
-            "source": "22d4a900-3c0f-4620-a53d-14dfb80adf75",
+            "at": "2026-12-25T08:54:25.514Z",
+            "tool": "memory_add",
+            "source": "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
             "revision": 2,
             "replaces": [
-              "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1"
+              "3c10def8-93e1-4301-a6dc-5095d36092a3"
             ]
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.635Z",
-            "tool": "local.append",
-            "source": "db982832-a9cc-4265-af4e-1d7aa9a454bb",
+            "at": "2026-12-25T08:54:29.927Z",
+            "tool": "memory_add",
+            "source": "1ffd1b96-1c29-4d81-836a-b193be1b327b",
             "revision": 3,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.716Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:59:02.178Z",
+            "tool": "memory_get_all",
             "retrieved": 4,
             "through": 3
           },
@@ -996,38 +1004,38 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "22d4a900-3c0f-4620-a53d-14dfb80adf75",
-              "db982832-a9cc-4265-af4e-1d7aa9a454bb"
+              "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
+              "1ffd1b96-1c29-4d81-836a-b193be1b327b"
             ],
             "decision": "blocked",
             "scope": []
           }
         ]
-      }
+      },
+      "elapsedMs": 1180.42
     },
     {
-      "started": "2026-12-25T08:26:52.716+00:00",
+      "started": "2026-12-25T08:59:02.185+00:00",
       "action": "plan",
       "request": {
-        "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+        "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
         "version": 4
       },
       "code": 200,
-      "elapsedMs": 0.51,
       "output": {
-        "mode": "local",
-        "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+        "mode": "meko",
+        "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
         "question": "Which stores join the inventory pilot?",
-        "session": "823158e4-1ce1-4d51-9739-9840b446a392",
-        "readAt": "2026-12-25T08:26:52.716Z",
+        "session": "a78ef47d-e028-4d81-a87f-3a68fa7d48a2",
+        "readAt": "2026-12-25T08:59:04.431Z",
         "version": 4,
         "total": 4,
         "records": [
           {
-            "id": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "3c10def8-93e1-4301-a6dc-5095d36092a3",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.632Z",
+            "at": "2026-12-25T08:53:34.353Z",
             "kind": "source",
             "replaces": [],
             "title": "Operations interview",
@@ -1040,16 +1048,16 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "22d4a900-3c0f-4620-a53d-14dfb80adf75",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.634Z",
+            "at": "2026-12-25T08:54:25.514Z",
             "kind": "correction",
             "replaces": [
-              "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1"
+              "3c10def8-93e1-4301-a6dc-5095d36092a3"
             ],
             "title": "Operations follow-up",
             "quote": "Orchard needs more training.",
@@ -1060,13 +1068,13 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "db982832-a9cc-4265-af4e-1d7aa9a454bb",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "1ffd1b96-1c29-4d81-836a-b193be1b327b",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.635Z",
+            "at": "2026-12-25T08:54:29.927Z",
             "kind": "source",
             "replaces": [],
             "title": "Regional brief",
@@ -1077,17 +1085,17 @@
             "revision": 3,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "ef610c06-8c2d-49af-86fa-71eba79b3e1e",
-            "caseId": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "id": "e7d01996-7715-4873-ae72-d6f3e7305c51",
+            "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "question": "Which stores join the inventory pilot?",
-            "at": "2026-12-25T08:26:52.713Z",
+            "at": "2026-12-25T08:54:44.608Z",
             "kind": "ruling",
             "replaces": [
-              "22d4a900-3c0f-4620-a53d-14dfb80adf75",
-              "db982832-a9cc-4265-af4e-1d7aa9a454bb"
+              "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
+              "1ffd1b96-1c29-4d81-836a-b193be1b327b"
             ],
             "title": "Pilot owner",
             "quote": "Only Harbor and Linden have trained staff.",
@@ -1098,11 +1106,11 @@
             "revision": 4,
             "actor": "project owner",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "ef610c06-8c2d-49af-86fa-71eba79b3e1e"
+          "e7d01996-7715-4873-ae72-d6f3e7305c51"
         ],
         "scope": [
           "Harbor",
@@ -1114,48 +1122,48 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.632Z",
-            "tool": "local.append",
-            "source": "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1",
+            "at": "2026-12-25T08:53:34.353Z",
+            "tool": "memory_add",
+            "source": "3c10def8-93e1-4301-a6dc-5095d36092a3",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.634Z",
-            "tool": "local.append",
-            "source": "22d4a900-3c0f-4620-a53d-14dfb80adf75",
+            "at": "2026-12-25T08:54:25.514Z",
+            "tool": "memory_add",
+            "source": "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
             "revision": 2,
             "replaces": [
-              "b1b84f18-fe5c-4c19-a989-d3d9cac1edd1"
+              "3c10def8-93e1-4301-a6dc-5095d36092a3"
             ]
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.635Z",
-            "tool": "local.append",
-            "source": "db982832-a9cc-4265-af4e-1d7aa9a454bb",
+            "at": "2026-12-25T08:54:29.927Z",
+            "tool": "memory_add",
+            "source": "1ffd1b96-1c29-4d81-836a-b193be1b327b",
             "revision": 3,
             "replaces": []
           },
           {
             "actor": "project owner",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.713Z",
-            "tool": "local.append",
-            "source": "ef610c06-8c2d-49af-86fa-71eba79b3e1e",
+            "at": "2026-12-25T08:54:44.608Z",
+            "tool": "memory_add",
+            "source": "e7d01996-7715-4873-ae72-d6f3e7305c51",
             "revision": 4,
             "replaces": [
-              "22d4a900-3c0f-4620-a53d-14dfb80adf75",
-              "db982832-a9cc-4265-af4e-1d7aa9a454bb"
+              "8608b617-8c7f-46c6-bd9f-37821a7e8b33",
+              "1ffd1b96-1c29-4d81-836a-b193be1b327b"
             ]
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.716Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:59:04.431Z",
+            "tool": "memory_get_all",
             "retrieved": 4,
             "through": 4
           },
@@ -1163,7 +1171,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "ef610c06-8c2d-49af-86fa-71eba79b3e1e"
+              "e7d01996-7715-4873-ae72-d6f3e7305c51"
             ],
             "decision": "ready",
             "scope": [
@@ -1172,7 +1180,9 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 2246.96
     }
-  ]
+  ],
+  "caseId": "3c10def8-93e1-4301-a6dc-5095d36092a3"
 }

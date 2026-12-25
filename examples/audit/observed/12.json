@@ -8,7 +8,7 @@
   ],
   "events": [
     {
-      "started": "2026-12-25T08:26:52.660+00:00",
+      "started": "2026-12-25T08:58:30.469+00:00",
       "action": "record",
       "request": {
         "kind": "source",
@@ -18,25 +18,24 @@
           "Tea",
           "Coffee"
         ],
-        "question": "Which product families belong in the sample box?",
-        "version": 0
+        "version": 0,
+        "question": "Which product families belong in the sample box?"
       },
       "code": 200,
-      "elapsedMs": 0.952,
       "output": {
-        "mode": "local",
-        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "mode": "meko",
+        "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
         "question": "Which product families belong in the sample box?",
-        "session": "873784ce-7e19-4872-b138-0a72c0605f97",
-        "readAt": "2026-12-25T08:26:52.661Z",
+        "session": "86a2d19b-6a7c-4652-b8b1-ec068017e858",
+        "readAt": "2026-12-25T08:58:34.024Z",
         "version": 1,
         "total": 1,
         "records": [
           {
-            "id": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
-            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "id": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
+            "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "question": "Which product families belong in the sample box?",
-            "at": "2026-12-25T08:26:52.660Z",
+            "at": "2026-12-25T08:58:31.717Z",
             "kind": "source",
             "replaces": [],
             "title": "Buyer note",
@@ -48,11 +47,11 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+          "e0b04b9b-bc59-411c-b5e6-0fe2755fe744"
         ],
         "scope": [
           "Tea",
@@ -64,16 +63,16 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.660Z",
-            "tool": "local.append",
-            "source": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "at": "2026-12-25T08:58:31.717Z",
+            "tool": "memory_add",
+            "source": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.661Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:58:34.024Z",
+            "tool": "memory_get_all",
             "retrieved": 1,
             "through": 1
           },
@@ -81,7 +80,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+              "e0b04b9b-bc59-411c-b5e6-0fe2755fe744"
             ],
             "decision": "ready",
             "scope": [
@@ -90,10 +89,11 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 3556.15
     },
     {
-      "started": "2026-12-25T08:26:52.661+00:00",
+      "started": "2026-12-25T08:58:34.034+00:00",
       "action": "record",
       "request": {
         "kind": "source",
@@ -103,25 +103,24 @@
           "Tea",
           "Cocoa"
         ],
-        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
-        "version": 1
+        "version": 1,
+        "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744"
       },
       "code": 200,
-      "elapsedMs": 0.64,
       "output": {
-        "mode": "local",
-        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "mode": "meko",
+        "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
         "question": "Which product families belong in the sample box?",
-        "session": "7882fa27-82e2-45b8-8cae-53dfaea5ad48",
-        "readAt": "2026-12-25T08:26:52.662Z",
+        "session": "c8b2fed6-50b3-496a-8d41-3777c308eddf",
+        "readAt": "2026-12-25T08:58:42.541Z",
         "version": 2,
         "total": 2,
         "records": [
           {
-            "id": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
-            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "id": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
+            "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "question": "Which product families belong in the sample box?",
-            "at": "2026-12-25T08:26:52.660Z",
+            "at": "2026-12-25T08:58:31.717Z",
             "kind": "source",
             "replaces": [],
             "title": "Buyer note",
@@ -133,13 +132,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
-            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "id": "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a",
+            "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "question": "Which product families belong in the sample box?",
-            "at": "2026-12-25T08:26:52.661Z",
+            "at": "2026-12-25T08:58:35.179Z",
             "kind": "source",
             "replaces": [],
             "title": "Stock count",
@@ -151,12 +150,12 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
-          "3c0c0e65-3ada-4053-87a6-a647b0c9753c"
+          "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
+          "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a"
         ],
         "scope": [],
         "status": "blocked",
@@ -165,25 +164,25 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.660Z",
-            "tool": "local.append",
-            "source": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "at": "2026-12-25T08:58:31.717Z",
+            "tool": "memory_add",
+            "source": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.661Z",
-            "tool": "local.append",
-            "source": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+            "at": "2026-12-25T08:58:35.179Z",
+            "tool": "memory_add",
+            "source": "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.662Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:58:42.541Z",
+            "tool": "memory_get_all",
             "retrieved": 2,
             "through": 2
           },
@@ -191,17 +190,18 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
-              "3c0c0e65-3ada-4053-87a6-a647b0c9753c"
+              "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
+              "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a"
             ],
             "decision": "blocked",
             "scope": []
           }
         ]
-      }
+      },
+      "elapsedMs": 8507.51
     },
     {
-      "started": "2026-12-25T08:26:52.662+00:00",
+      "started": "2026-12-25T08:58:42.548+00:00",
       "action": "record",
       "request": {
         "kind": "correction",
@@ -211,26 +211,25 @@
           "Tea",
           "Cocoa"
         ],
-        "target": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
-        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
-        "version": 2
+        "version": 2,
+        "target": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
+        "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744"
       },
       "code": 200,
-      "elapsedMs": 0.66,
       "output": {
-        "mode": "local",
-        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "mode": "meko",
+        "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
         "question": "Which product families belong in the sample box?",
-        "session": "7a9e8068-a659-48cb-b980-34fd0b7a1063",
-        "readAt": "2026-12-25T08:26:52.662Z",
+        "session": "9b147dcb-ed92-4c9e-8a26-15de1249a6ae",
+        "readAt": "2026-12-25T08:58:47.988Z",
         "version": 3,
         "total": 3,
         "records": [
           {
-            "id": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
-            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "id": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
+            "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "question": "Which product families belong in the sample box?",
-            "at": "2026-12-25T08:26:52.660Z",
+            "at": "2026-12-25T08:58:31.717Z",
             "kind": "source",
             "replaces": [],
             "title": "Buyer note",
@@ -242,13 +241,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
-            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "id": "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a",
+            "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "question": "Which product families belong in the sample box?",
-            "at": "2026-12-25T08:26:52.661Z",
+            "at": "2026-12-25T08:58:35.179Z",
             "kind": "source",
             "replaces": [],
             "title": "Stock count",
@@ -260,16 +259,16 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
-            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "id": "92cd12ad-878d-416a-8ea8-7a38f1e1971a",
+            "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "question": "Which product families belong in the sample box?",
-            "at": "2026-12-25T08:26:52.662Z",
+            "at": "2026-12-25T08:58:43.790Z",
             "kind": "correction",
             "replaces": [
-              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+              "e0b04b9b-bc59-411c-b5e6-0fe2755fe744"
             ],
             "title": "Buyer revision",
             "quote": "Coffee ran out. Tea and Cocoa are approved.",
@@ -280,12 +279,12 @@
             "revision": 3,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
-          "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44"
+          "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a",
+          "92cd12ad-878d-416a-8ea8-7a38f1e1971a"
         ],
         "scope": [
           "Tea",
@@ -297,36 +296,36 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.660Z",
-            "tool": "local.append",
-            "source": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "at": "2026-12-25T08:58:31.717Z",
+            "tool": "memory_add",
+            "source": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.661Z",
-            "tool": "local.append",
-            "source": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+            "at": "2026-12-25T08:58:35.179Z",
+            "tool": "memory_add",
+            "source": "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.662Z",
-            "tool": "local.append",
-            "source": "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
+            "at": "2026-12-25T08:58:43.790Z",
+            "tool": "memory_add",
+            "source": "92cd12ad-878d-416a-8ea8-7a38f1e1971a",
             "revision": 3,
             "replaces": [
-              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+              "e0b04b9b-bc59-411c-b5e6-0fe2755fe744"
             ]
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.662Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:58:47.988Z",
+            "tool": "memory_get_all",
             "retrieved": 3,
             "through": 3
           },
@@ -334,8 +333,8 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
-              "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44"
+              "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a",
+              "92cd12ad-878d-416a-8ea8-7a38f1e1971a"
             ],
             "decision": "ready",
             "scope": [
@@ -344,10 +343,11 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 5440.96
     },
     {
-      "started": "2026-12-25T08:26:52.663+00:00",
+      "started": "2026-12-25T08:58:47.998+00:00",
       "action": "record",
       "request": {
         "kind": "source",
@@ -357,25 +357,24 @@
           "Cocoa",
           "Tea"
         ],
-        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
-        "version": 3
+        "version": 3,
+        "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744"
       },
       "code": 200,
-      "elapsedMs": 0.615,
       "output": {
-        "mode": "local",
-        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "mode": "meko",
+        "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
         "question": "Which product families belong in the sample box?",
-        "session": "bac53318-3045-4630-9851-5ec0ab2dec20",
-        "readAt": "2026-12-25T08:26:52.663Z",
+        "session": "2a58b171-38c0-497f-af39-7d754c6956c4",
+        "readAt": "2026-12-25T08:58:56.486Z",
         "version": 4,
         "total": 4,
         "records": [
           {
-            "id": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
-            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "id": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
+            "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "question": "Which product families belong in the sample box?",
-            "at": "2026-12-25T08:26:52.660Z",
+            "at": "2026-12-25T08:58:31.717Z",
             "kind": "source",
             "replaces": [],
             "title": "Buyer note",
@@ -387,13 +386,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
-            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "id": "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a",
+            "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "question": "Which product families belong in the sample box?",
-            "at": "2026-12-25T08:26:52.661Z",
+            "at": "2026-12-25T08:58:35.179Z",
             "kind": "source",
             "replaces": [],
             "title": "Stock count",
@@ -405,16 +404,16 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
-            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "id": "92cd12ad-878d-416a-8ea8-7a38f1e1971a",
+            "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "question": "Which product families belong in the sample box?",
-            "at": "2026-12-25T08:26:52.662Z",
+            "at": "2026-12-25T08:58:43.790Z",
             "kind": "correction",
             "replaces": [
-              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+              "e0b04b9b-bc59-411c-b5e6-0fe2755fe744"
             ],
             "title": "Buyer revision",
             "quote": "Coffee ran out. Tea and Cocoa are approved.",
@@ -425,13 +424,13 @@
             "revision": 3,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "f8fc5889-0b1b-4c2d-b516-ae3310588d9e",
-            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "id": "41e5b668-34d5-4174-9076-12bf19461d88",
+            "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "question": "Which product families belong in the sample box?",
-            "at": "2026-12-25T08:26:52.663Z",
+            "at": "2026-12-25T08:58:54.176Z",
             "kind": "source",
             "replaces": [],
             "title": "Packing slip",
@@ -443,13 +442,13 @@
             "revision": 4,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
-          "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
-          "f8fc5889-0b1b-4c2d-b516-ae3310588d9e"
+          "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a",
+          "92cd12ad-878d-416a-8ea8-7a38f1e1971a",
+          "41e5b668-34d5-4174-9076-12bf19461d88"
         ],
         "scope": [
           "Cocoa",
@@ -461,45 +460,45 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.660Z",
-            "tool": "local.append",
-            "source": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "at": "2026-12-25T08:58:31.717Z",
+            "tool": "memory_add",
+            "source": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.661Z",
-            "tool": "local.append",
-            "source": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+            "at": "2026-12-25T08:58:35.179Z",
+            "tool": "memory_add",
+            "source": "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.662Z",
-            "tool": "local.append",
-            "source": "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
+            "at": "2026-12-25T08:58:43.790Z",
+            "tool": "memory_add",
+            "source": "92cd12ad-878d-416a-8ea8-7a38f1e1971a",
             "revision": 3,
             "replaces": [
-              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+              "e0b04b9b-bc59-411c-b5e6-0fe2755fe744"
             ]
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.663Z",
-            "tool": "local.append",
-            "source": "f8fc5889-0b1b-4c2d-b516-ae3310588d9e",
+            "at": "2026-12-25T08:58:54.176Z",
+            "tool": "memory_add",
+            "source": "41e5b668-34d5-4174-9076-12bf19461d88",
             "revision": 4,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.663Z",
-            "tool": "local.read",
+            "at": "2026-12-25T08:58:56.486Z",
+            "tool": "memory_get_all",
             "retrieved": 4,
             "through": 4
           },
@@ -507,9 +506,9 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
-              "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
-              "f8fc5889-0b1b-4c2d-b516-ae3310588d9e"
+              "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a",
+              "92cd12ad-878d-416a-8ea8-7a38f1e1971a",
+              "41e5b668-34d5-4174-9076-12bf19461d88"
             ],
             "decision": "ready",
             "scope": [
@@ -518,34 +517,33 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 8488.1
     }
   ],
-  "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
   "replays": [
     {
-      "started": "2026-12-25T08:26:52.732+00:00",
+      "started": "2026-12-25T09:00:43.987+00:00",
       "action": "plan",
       "request": {
-        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
         "version": 1
       },
       "code": 200,
-      "elapsedMs": 0.321,
       "output": {
-        "mode": "local",
-        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "mode": "meko",
+        "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
         "question": "Which product families belong in the sample box?",
-        "session": "a43be317-6a7a-419d-a36b-f7f18c0a3192",
-        "readAt": "2026-12-25T08:26:52.733Z",
+        "session": "859e29b7-0254-407f-b1bb-36c566d71d9a",
+        "readAt": "2026-12-25T09:00:46.135Z",
         "version": 1,
         "total": 4,
         "records": [
           {
-            "id": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
-            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "id": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
+            "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "question": "Which product families belong in the sample box?",
-            "at": "2026-12-25T08:26:52.660Z",
+            "at": "2026-12-25T08:58:31.717Z",
             "kind": "source",
             "replaces": [],
             "title": "Buyer note",
@@ -557,11 +555,11 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+          "e0b04b9b-bc59-411c-b5e6-0fe2755fe744"
         ],
         "scope": [
           "Tea",
@@ -573,16 +571,16 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.660Z",
-            "tool": "local.append",
-            "source": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "at": "2026-12-25T08:58:31.717Z",
+            "tool": "memory_add",
+            "source": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.733Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:46.135Z",
+            "tool": "memory_get_all",
             "retrieved": 4,
             "through": 1
           },
@@ -590,7 +588,7 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+              "e0b04b9b-bc59-411c-b5e6-0fe2755fe744"
             ],
             "decision": "ready",
             "scope": [
@@ -599,31 +597,31 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 2148.42
     },
     {
-      "started": "2026-12-25T08:26:52.733+00:00",
+      "started": "2026-12-25T09:00:46.142+00:00",
       "action": "plan",
       "request": {
-        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
         "version": 2
       },
       "code": 200,
-      "elapsedMs": 0.295,
       "output": {
-        "mode": "local",
-        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "mode": "meko",
+        "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
         "question": "Which product families belong in the sample box?",
-        "session": "db9e6e19-a129-4c95-bf8c-4fe4e07389d8",
-        "readAt": "2026-12-25T08:26:52.733Z",
+        "session": "159eed97-7049-4490-9fa7-4a03c654b8d6",
+        "readAt": "2026-12-25T09:00:47.322Z",
         "version": 2,
         "total": 4,
         "records": [
           {
-            "id": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
-            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "id": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
+            "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "question": "Which product families belong in the sample box?",
-            "at": "2026-12-25T08:26:52.660Z",
+            "at": "2026-12-25T08:58:31.717Z",
             "kind": "source",
             "replaces": [],
             "title": "Buyer note",
@@ -635,13 +633,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
-            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "id": "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a",
+            "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "question": "Which product families belong in the sample box?",
-            "at": "2026-12-25T08:26:52.661Z",
+            "at": "2026-12-25T08:58:35.179Z",
             "kind": "source",
             "replaces": [],
             "title": "Stock count",
@@ -653,12 +651,12 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
-          "3c0c0e65-3ada-4053-87a6-a647b0c9753c"
+          "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
+          "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a"
         ],
         "scope": [],
         "status": "blocked",
@@ -667,25 +665,25 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.660Z",
-            "tool": "local.append",
-            "source": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "at": "2026-12-25T08:58:31.717Z",
+            "tool": "memory_add",
+            "source": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.661Z",
-            "tool": "local.append",
-            "source": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+            "at": "2026-12-25T08:58:35.179Z",
+            "tool": "memory_add",
+            "source": "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.733Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:47.322Z",
+            "tool": "memory_get_all",
             "retrieved": 4,
             "through": 2
           },
@@ -693,38 +691,38 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
-              "3c0c0e65-3ada-4053-87a6-a647b0c9753c"
+              "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
+              "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a"
             ],
             "decision": "blocked",
             "scope": []
           }
         ]
-      }
+      },
+      "elapsedMs": 1180.49
     },
     {
-      "started": "2026-12-25T08:26:52.733+00:00",
+      "started": "2026-12-25T09:00:47.328+00:00",
       "action": "plan",
       "request": {
-        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
         "version": 3
       },
       "code": 200,
-      "elapsedMs": 0.266,
       "output": {
-        "mode": "local",
-        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "mode": "meko",
+        "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
         "question": "Which product families belong in the sample box?",
-        "session": "41a1c86c-4a7b-46b0-9483-9efee609375b",
-        "readAt": "2026-12-25T08:26:52.733Z",
+        "session": "bf52bb5e-23b6-4399-b30f-0af2e9e58a4b",
+        "readAt": "2026-12-25T09:00:48.522Z",
         "version": 3,
         "total": 4,
         "records": [
           {
-            "id": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
-            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "id": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
+            "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "question": "Which product families belong in the sample box?",
-            "at": "2026-12-25T08:26:52.660Z",
+            "at": "2026-12-25T08:58:31.717Z",
             "kind": "source",
             "replaces": [],
             "title": "Buyer note",
@@ -736,13 +734,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
-            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "id": "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a",
+            "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "question": "Which product families belong in the sample box?",
-            "at": "2026-12-25T08:26:52.661Z",
+            "at": "2026-12-25T08:58:35.179Z",
             "kind": "source",
             "replaces": [],
             "title": "Stock count",
@@ -754,16 +752,16 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
-            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "id": "92cd12ad-878d-416a-8ea8-7a38f1e1971a",
+            "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "question": "Which product families belong in the sample box?",
-            "at": "2026-12-25T08:26:52.662Z",
+            "at": "2026-12-25T08:58:43.790Z",
             "kind": "correction",
             "replaces": [
-              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+              "e0b04b9b-bc59-411c-b5e6-0fe2755fe744"
             ],
             "title": "Buyer revision",
             "quote": "Coffee ran out. Tea and Cocoa are approved.",
@@ -774,12 +772,12 @@
             "revision": 3,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
-          "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44"
+          "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a",
+          "92cd12ad-878d-416a-8ea8-7a38f1e1971a"
         ],
         "scope": [
           "Tea",
@@ -791,36 +789,36 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.660Z",
-            "tool": "local.append",
-            "source": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "at": "2026-12-25T08:58:31.717Z",
+            "tool": "memory_add",
+            "source": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.661Z",
-            "tool": "local.append",
-            "source": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+            "at": "2026-12-25T08:58:35.179Z",
+            "tool": "memory_add",
+            "source": "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.662Z",
-            "tool": "local.append",
-            "source": "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
+            "at": "2026-12-25T08:58:43.790Z",
+            "tool": "memory_add",
+            "source": "92cd12ad-878d-416a-8ea8-7a38f1e1971a",
             "revision": 3,
             "replaces": [
-              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+              "e0b04b9b-bc59-411c-b5e6-0fe2755fe744"
             ]
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.733Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:48.522Z",
+            "tool": "memory_get_all",
             "retrieved": 4,
             "through": 3
           },
@@ -828,8 +826,8 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
-              "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44"
+              "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a",
+              "92cd12ad-878d-416a-8ea8-7a38f1e1971a"
             ],
             "decision": "ready",
             "scope": [
@@ -838,31 +836,31 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 1193.82
     },
     {
-      "started": "2026-12-25T08:26:52.733+00:00",
+      "started": "2026-12-25T09:00:48.529+00:00",
       "action": "plan",
       "request": {
-        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
         "version": 4
       },
       "code": 200,
-      "elapsedMs": 0.248,
       "output": {
-        "mode": "local",
-        "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+        "mode": "meko",
+        "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
         "question": "Which product families belong in the sample box?",
-        "session": "bd9c67f0-7dd9-4d50-91bf-7efa8655d81c",
-        "readAt": "2026-12-25T08:26:52.734Z",
+        "session": "473b6561-0011-493b-9e57-6f32fc612dab",
+        "readAt": "2026-12-25T09:00:51.713Z",
         "version": 4,
         "total": 4,
         "records": [
           {
-            "id": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
-            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "id": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
+            "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "question": "Which product families belong in the sample box?",
-            "at": "2026-12-25T08:26:52.660Z",
+            "at": "2026-12-25T08:58:31.717Z",
             "kind": "source",
             "replaces": [],
             "title": "Buyer note",
@@ -874,13 +872,13 @@
             "revision": 1,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
-            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "id": "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a",
+            "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "question": "Which product families belong in the sample box?",
-            "at": "2026-12-25T08:26:52.661Z",
+            "at": "2026-12-25T08:58:35.179Z",
             "kind": "source",
             "replaces": [],
             "title": "Stock count",
@@ -892,16 +890,16 @@
             "revision": 2,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
-            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "id": "92cd12ad-878d-416a-8ea8-7a38f1e1971a",
+            "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "question": "Which product families belong in the sample box?",
-            "at": "2026-12-25T08:26:52.662Z",
+            "at": "2026-12-25T08:58:43.790Z",
             "kind": "correction",
             "replaces": [
-              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+              "e0b04b9b-bc59-411c-b5e6-0fe2755fe744"
             ],
             "title": "Buyer revision",
             "quote": "Coffee ran out. Tea and Cocoa are approved.",
@@ -912,13 +910,13 @@
             "revision": 3,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           },
           {
-            "id": "f8fc5889-0b1b-4c2d-b516-ae3310588d9e",
-            "caseId": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "id": "41e5b668-34d5-4174-9076-12bf19461d88",
+            "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "question": "Which product families belong in the sample box?",
-            "at": "2026-12-25T08:26:52.663Z",
+            "at": "2026-12-25T08:58:54.176Z",
             "kind": "source",
             "replaces": [],
             "title": "Packing slip",
@@ -930,13 +928,13 @@
             "revision": 4,
             "actor": "researcher",
             "writer": "margin-researcher",
-            "tool": "local.append"
+            "tool": "memory_add"
           }
         ],
         "current": [
-          "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
-          "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
-          "f8fc5889-0b1b-4c2d-b516-ae3310588d9e"
+          "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a",
+          "92cd12ad-878d-416a-8ea8-7a38f1e1971a",
+          "41e5b668-34d5-4174-9076-12bf19461d88"
         ],
         "scope": [
           "Cocoa",
@@ -948,45 +946,45 @@
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.660Z",
-            "tool": "local.append",
-            "source": "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8",
+            "at": "2026-12-25T08:58:31.717Z",
+            "tool": "memory_add",
+            "source": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744",
             "revision": 1,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.661Z",
-            "tool": "local.append",
-            "source": "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
+            "at": "2026-12-25T08:58:35.179Z",
+            "tool": "memory_add",
+            "source": "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a",
             "revision": 2,
             "replaces": []
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.662Z",
-            "tool": "local.append",
-            "source": "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
+            "at": "2026-12-25T08:58:43.790Z",
+            "tool": "memory_add",
+            "source": "92cd12ad-878d-416a-8ea8-7a38f1e1971a",
             "revision": 3,
             "replaces": [
-              "7ea5cbdd-bd91-4192-98ce-fce4a04c1ca8"
+              "e0b04b9b-bc59-411c-b5e6-0fe2755fe744"
             ]
           },
           {
             "actor": "researcher",
             "writer": "margin-researcher",
-            "at": "2026-12-25T08:26:52.663Z",
-            "tool": "local.append",
-            "source": "f8fc5889-0b1b-4c2d-b516-ae3310588d9e",
+            "at": "2026-12-25T08:58:54.176Z",
+            "tool": "memory_add",
+            "source": "41e5b668-34d5-4174-9076-12bf19461d88",
             "revision": 4,
             "replaces": []
           },
           {
             "actor": "margin-planner",
-            "at": "2026-12-25T08:26:52.734Z",
-            "tool": "local.read",
+            "at": "2026-12-25T09:00:51.713Z",
+            "tool": "memory_get_all",
             "retrieved": 4,
             "through": 4
           },
@@ -994,9 +992,9 @@
             "actor": "margin-planner",
             "rule": "explicit supersession, then compare active sets",
             "active": [
-              "3c0c0e65-3ada-4053-87a6-a647b0c9753c",
-              "a7d0e84f-bbd1-4f5a-8b81-598b1de51b44",
-              "f8fc5889-0b1b-4c2d-b516-ae3310588d9e"
+              "8e7984a4-4586-4c58-ba60-1fbdff8d8c9a",
+              "92cd12ad-878d-416a-8ea8-7a38f1e1971a",
+              "41e5b668-34d5-4174-9076-12bf19461d88"
             ],
             "decision": "ready",
             "scope": [
@@ -1005,7 +1003,9 @@
             ]
           }
         ]
-      }
+      },
+      "elapsedMs": 3185.37
     }
-  ]
+  ],
+  "caseId": "e0b04b9b-bc59-411c-b5e6-0fe2755fe744"
 }
