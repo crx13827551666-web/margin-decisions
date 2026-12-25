@@ -4,9 +4,25 @@ Margin answers a practical research question. Which people, sites or features be
 
 Keep a separate journal for each question. A correction retires a specific source. Independent sources that disagree put the decision on hold. An owner can resolve the conflict without losing the earlier record. Open a new planning session or replay any revision to see why the scope changed.
 
-## Start on your computer
+## Why did Orchard drop out?
 
-Use Node.js 24. No package installation is needed. In this directory run:
+Read [the two active claims at revision 3](examples/v3-replayed.json) and [the owner’s ruling at revision 4](examples/v4-restored.json). Both examples come from the same fictional SQLite case, after a restart. In v3 the pilot is on hold. In v4 only Harbor and Linden proceed. [Follow the evidence through both restarts](examples/README.md).
+
+## Replay the inventory pilot
+
+Use Node.js 24. No package installation is needed. In this directory run
+
+```sh
+node demo.mjs
+```
+
+Open the address printed in the terminal. **Replay** revision 3 to inspect the two active recommendations. Operations recommends Harbor and Linden. The regional brief names only Orchard. Select **Back to latest** to read the owner's reason for choosing Harbor and Linden at revision 4.
+
+The demo submits [four fictional statements](inventory.json) through the local service. It creates an isolated, temporary SQLite journal even when the shell is configured for Meko. Press Control+C to discard the demo session. For a noninteractive check run `node demo.mjs --check`.
+
+## Keep a journal between sessions
+
+Run the following command with the default local configuration
 
 ```sh
 node server.mjs
@@ -27,14 +43,14 @@ Use Margin on a trusted personal computer. The server accepts connections on num
 
 ### Example for a test account
 
-Use these fictional inputs to check the rule. Start with the question "Which branches should join the pilot?"
+Use these fictional inputs to check the rule. Start with the question "Which stores join the inventory pilot?"
 
 | Entry | Source | Evidence | Scope |
 | --- | --- | --- | --- |
-| First source | Operations | All three sites should participate. | Harbor, Linden, Orchard |
-| Correct v1 | Budget review | Travel funding reaches two sites. | Harbor, Linden |
-| Independent source | Regional lead | Only Orchard received approval. | Orchard |
-| Owner ruling | Program lead | The two funded sites now have permits. | Harbor, Linden |
+| First source | Operations interview | Start at all three stores. | Harbor, Linden, Orchard |
+| Correct v1 | Operations follow-up | Orchard needs more training. | Harbor, Linden |
+| Independent source | Regional brief | Start with Orchard only. | Orchard |
+| Owner ruling | Pilot owner | Only Harbor and Linden have trained staff. | Harbor, Linden |
 
 At v3, inspect the conflict between v2 and v3. After v4, the latest plan contains Harbor and Linden. Replaying v3 still shows a hold. Stop and restart the service to check that a fresh session recovers v4.
 
@@ -43,7 +59,7 @@ At v3, inspect the conflict between v2 and v3. After v4, the latest plan contain
 Use an authorized, dedicated, empty [Meko Cloud datapack](https://cloud.mekodata.ai/). Use only approved synthetic test entries. Reserve each datapack for one Margin server. A SQLite lock in the OS temporary directory prevents two local servers sharing that directory from writing to the same datapack ID. It releases when the process exits, even after a crash. It cannot coordinate across computers, containers, separate temporary directories or other Meko clients. Keep all other writers out. Two independent writers can append the same sequence number and make the journal unreadable. Meko calls consume account allowances. The local and cloud stores are separate and the app never transfers a local journal into Meko.
 
 1. Supply `MEKO_KEY` and `MEKO_DATAPACK_ID` to the server process through your secret manager. Keep the key out of source code, screenshots and recording scripts. See [Meko's connection guide](https://docs.mekodata.ai/use-meko/connect/).
-2. Stop the local instance. Run the command below in a shell with those variables. The shared offline launcher always uses local memory.
+2. Stop the local instance. Run the command below in a shell with those variables. The demo launcher always uses local memory.
 3. Open [Margin](http://127.0.0.1:8660/). Wait for **Meko MCP**. An unavailable store blocks planning. No automatic fallback writes to local storage.
 4. Run the example above. Restart the process after v2, reopen the page, and check that the fresh session recovers both records. Compare the v3 and v4 traces with the entries in the dedicated datapack.
 5. Select **Archive & verify in Meko** only if you want to write a separate trace artifact. The planner uploads the selected decision. The auditor retrieves it and checks every byte. The displayed SHA-256 digest identifies the verified file. **Export trace** then downloads that same payload. Verification requires a JSON artifact below 1,000,000 bytes.
@@ -52,14 +68,14 @@ Use an authorized, dedicated, empty [Meko Cloud datapack](https://cloud.mekodata
 MEMORY_MODE=meko node server.mjs
 ```
 
-Margin uses the [Meko MCP tools](https://docs.mekodata.ai/reference/mcp-server/). The server negotiates a session, reads the tool schemas and rejects incompatible requests. The researcher calls `memory_add`. The planner pages through `memory_get_all` to retain corrections and conflicting evidence that might fall outside a ranked search. It checks pagination consistency, entry order and replacement links. After each write the planner rereads and compares every saved field, including the quote and scope. The optional archive uses `artifact_put` and `artifact_get`.
+Margin uses the [Meko MCP tools](https://docs.mekodata.ai/reference/mcp-server/). The adapter requests MCP version `2025-06-18` and stops before tool discovery if the server returns another version. It reads the tool schemas and rejects incompatible requests. The researcher calls `memory_add`. The planner pages through `memory_get_all` to retain corrections and conflicting evidence that might fall outside a ranked search. It checks pagination consistency, entry order and replacement links. Every response page must contain `total_pages` and a memory count in `total` or `total_memories`. The planner rejects missing or conflicting counts and any returned `page` that differs from the requested page. An empty first page with zero memories can report zero or one page. This protects an existing journal from being treated as empty. A provider that returns a consistently truncated history and count cannot be detected by these checks alone. After each write the planner rereads and compares every saved field, including the quote and scope. The optional archive uses `artifact_put` and `artifact_get`.
 
 A timeout after sending an entry can leave its write status uncertain. Refresh and inspect the latest version before retrying. An unexpected record, missing sequence number, inconsistent page or failed response stops the planner. Check the datapack and restore a consistent record before continuing. Margin never deletes remote memories.
 
 ## Storage and verification
 
 - The local ledger uses SQLite in `.store/margin.sqlite`. Set `DATA_DIR` to an absolute private directory to store it elsewhere. Use the same directory on restart. Stop the server before copying the directory for backup. Keep the whole directory out of public repositories and shared archives.
-- An empty database imports the earlier four-step journal from `memory.json` in the same directory, if present. The original file stays intact. New entries append to SQLite.
+- An empty database can import the legacy nightly export example from `memory.json` in the same directory. The inventory example uses `demo.mjs` and the normal recording API. A downloaded trace is evidence, not an import file. The original file stays intact. New entries append to SQLite.
 - The researcher and planner use deterministic rules. Their trace records the source, actor, write tool, replacement links, session and final scope. User-entered claims still require human verification.
 - Run `node --test test.mjs` for the local HTTP, restart, concurrent-write, legacy, access-control and MCP transport tests. The transport test uses a local protocol fixture. A live Meko session must be verified independently.
 

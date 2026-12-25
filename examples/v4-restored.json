@@ -1,0 +1,159 @@
+{
+  "mode": "local",
+  "caseId": "76a428dd-898a-4843-84c2-d803531612f2",
+  "question": "Which stores join the inventory pilot?",
+  "session": "0fc2e8a9-5a59-42fd-912c-a944181b7779",
+  "readAt": "2026-12-17T05:55:07.694Z",
+  "version": 4,
+  "total": 4,
+  "records": [
+    {
+      "id": "76a428dd-898a-4843-84c2-d803531612f2",
+      "caseId": "76a428dd-898a-4843-84c2-d803531612f2",
+      "question": "Which stores join the inventory pilot?",
+      "at": "2026-12-17T05:55:07.586Z",
+      "kind": "source",
+      "replaces": [],
+      "title": "Operations interview",
+      "quote": "Start at all three stores.",
+      "scope": [
+        "Harbor",
+        "Linden",
+        "Orchard"
+      ],
+      "revision": 1,
+      "actor": "researcher",
+      "writer": "margin-researcher",
+      "tool": "local.append"
+    },
+    {
+      "id": "a3552c8a-433f-4da2-a082-becb5afda901",
+      "caseId": "76a428dd-898a-4843-84c2-d803531612f2",
+      "question": "Which stores join the inventory pilot?",
+      "at": "2026-12-17T05:55:07.592Z",
+      "kind": "correction",
+      "replaces": [
+        "76a428dd-898a-4843-84c2-d803531612f2"
+      ],
+      "title": "Operations follow-up",
+      "quote": "Orchard needs more training.",
+      "scope": [
+        "Harbor",
+        "Linden"
+      ],
+      "revision": 2,
+      "actor": "researcher",
+      "writer": "margin-researcher",
+      "tool": "local.append"
+    },
+    {
+      "id": "3c8ce4d5-04e3-4495-8651-61c861295d36",
+      "caseId": "76a428dd-898a-4843-84c2-d803531612f2",
+      "question": "Which stores join the inventory pilot?",
+      "at": "2026-12-17T05:55:07.645Z",
+      "kind": "source",
+      "replaces": [],
+      "title": "Regional brief",
+      "quote": "Start with Orchard only.",
+      "scope": [
+        "Orchard"
+      ],
+      "revision": 3,
+      "actor": "researcher",
+      "writer": "margin-researcher",
+      "tool": "local.append"
+    },
+    {
+      "id": "ac1139a1-d576-438b-b705-0ca826858229",
+      "caseId": "76a428dd-898a-4843-84c2-d803531612f2",
+      "question": "Which stores join the inventory pilot?",
+      "at": "2026-12-17T05:55:07.647Z",
+      "kind": "ruling",
+      "replaces": [
+        "a3552c8a-433f-4da2-a082-becb5afda901",
+        "3c8ce4d5-04e3-4495-8651-61c861295d36"
+      ],
+      "title": "Pilot owner",
+      "quote": "Only Harbor and Linden have trained staff.",
+      "scope": [
+        "Harbor",
+        "Linden"
+      ],
+      "revision": 4,
+      "actor": "project owner",
+      "writer": "margin-researcher",
+      "tool": "local.append"
+    }
+  ],
+  "current": [
+    "ac1139a1-d576-438b-b705-0ca826858229"
+  ],
+  "scope": [
+    "Harbor",
+    "Linden"
+  ],
+  "status": "ready",
+  "reason": "The owner settled the conflict and replaced all disputed sources.",
+  "trace": [
+    {
+      "actor": "researcher",
+      "writer": "margin-researcher",
+      "at": "2026-12-17T05:55:07.586Z",
+      "tool": "local.append",
+      "source": "76a428dd-898a-4843-84c2-d803531612f2",
+      "revision": 1,
+      "replaces": []
+    },
+    {
+      "actor": "researcher",
+      "writer": "margin-researcher",
+      "at": "2026-12-17T05:55:07.592Z",
+      "tool": "local.append",
+      "source": "a3552c8a-433f-4da2-a082-becb5afda901",
+      "revision": 2,
+      "replaces": [
+        "76a428dd-898a-4843-84c2-d803531612f2"
+      ]
+    },
+    {
+      "actor": "researcher",
+      "writer": "margin-researcher",
+      "at": "2026-12-17T05:55:07.645Z",
+      "tool": "local.append",
+      "source": "3c8ce4d5-04e3-4495-8651-61c861295d36",
+      "revision": 3,
+      "replaces": []
+    },
+    {
+      "actor": "project owner",
+      "writer": "margin-researcher",
+      "at": "2026-12-17T05:55:07.647Z",
+      "tool": "local.append",
+      "source": "ac1139a1-d576-438b-b705-0ca826858229",
+      "revision": 4,
+      "replaces": [
+        "a3552c8a-433f-4da2-a082-becb5afda901",
+        "3c8ce4d5-04e3-4495-8651-61c861295d36"
+      ]
+    },
+    {
+      "actor": "margin-planner",
+      "at": "2026-12-17T05:55:07.694Z",
+      "tool": "local.read",
+      "retrieved": 4,
+      "through": 4
+    },
+    {
+      "actor": "margin-planner",
+      "rule": "explicit supersession, then compare active sets",
+      "active": [
+        "ac1139a1-d576-438b-b705-0ca826858229"
+      ],
+      "decision": "ready",
+      "scope": [
+        "Harbor",
+        "Linden"
+      ]
+    }
+  ]
+}

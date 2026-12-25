@@ -3,17 +3,21 @@ import { upgradeLegacy } from './decisions.mjs'
 
 const marker='Margin/decision/v2 '
 const oldMarker='Margin/nightly-export/v1 '
+const protocolVersion='2025-06-18'
 function fail() { throw Error('Unverified Meko response') }
 
 async function packetFor(response,id) {
-  if (!response.headers.get('content-type')?.includes('text/event-stream')) return response.json()
-  let buffer=''
+  const type=response.headers.get('content-type')?.split(';')[0].trim().toLowerCase()
+  if (type!=='text/event-stream') return response.json()
+  let buffer='',lastCR=false
   for await (const chunk of response.body.pipeThrough(new TextDecoderStream())) {
-    buffer+=chunk
-    const events=buffer.split(/\r?\n\r?\n/)
+    const part=lastCR && chunk.startsWith('\n')?chunk.slice(1):chunk
+    lastCR=chunk.endsWith('\r')
+    buffer+=part.replace(/\r\n?/g,'\n')
+    const events=buffer.split('\n\n')
     buffer=events.pop()
     for (const event of events) {
-      const payload=event.split(/\r?\n/).filter(line=>line.startsWith('data:')).map(line=>line.slice(5)).join('\n')
+      const payload=event.split('\n').filter(line=>line.startsWith('data:')).map(line=>line.slice(5)).join('\n')
       if (!payload) continue
       const packet=JSON.parse(payload)
       if (packet.id===id) return packet
@@ -32,12 +36,17 @@ function pageData(result,number) {
   if (!Array.isArray(entries)) fail()
   const pages=body.total_pages??page.total_pages
   const total=body.total??body.total_memories??page.total??page.total_memories
-  if (pages===undefined && entries.length>=100) fail()
+  if (!Number.isSafeInteger(total) || total<0 || !Number.isSafeInteger(pages) || pages<0) fail()
+  if (pages===0 && (number!==1 || total!==0 || entries.length)) fail()
+  for (const obj of [body,page]) {
+    if (obj.page!==undefined && obj.page!==number) fail()
+    if (obj.total_pages!==undefined && obj.total_pages!==pages) fail()
+    if (obj.total!==undefined && obj.total!==total) fail()
+    if (obj.total_memories!==undefined && obj.total_memories!==total) fail()
+  }
   for (const flag of [page.has_more,body.has_more]) {
     if (flag!==undefined && flag!==(number<pages)) fail()
   }
-  if (pages!==undefined && (!Number.isSafeInteger(pages) || pages<0 || (pages===0 && entries.length))) fail()
-  if (total!==undefined && (!Number.isSafeInteger(total) || total<0)) fail()
   return {entries,pages:pages||1,total}
 }
 function unpack(item) {
@@ -62,14 +71,18 @@ export function meko({MEKO_DATAPACK_ID:datapack_id,MEKO_KEY:key},send=fetch) {
     if (!res.ok) { await res.body?.cancel(); fail() }
     const sid=res.headers.get('mcp-session-id')
     if (sid) headers['Mcp-Session-Id']=sid
-    if (notify) { await res.body?.cancel(); return }
+    if (notify) {
+      const body=await res.text()
+      if (res.status!==202 || body.length) fail()
+      return
+    }
     const packet=await packetFor(res,request.id)
-    if (packet?.id!==request.id || packet.error || !packet.result || packet.result.isError) fail()
+    if (packet?.jsonrpc!=='2.0' || packet.id!==request.id || packet.error || !packet.result || packet.result.isError) fail()
     return packet.result
   }
   async function discover() {
-    const server=await rpc('initialize',{protocolVersion:'2025-06-18',capabilities:{},clientInfo:{name:'margin',version:'2.0'}})
-    if (!server.protocolVersion) fail()
+    const server=await rpc('initialize',{protocolVersion,capabilities:{},clientInfo:{name:'margin',version:'2.0'}})
+    if (server.protocolVersion!==protocolVersion) fail()
     headers['MCP-Protocol-Version']=server.protocolVersion
     await rpc('notifications/initialized',{},true)
     const tools=new Map(),seen=new Set()
@@ -114,7 +127,7 @@ export function meko({MEKO_DATAPACK_ID:datapack_id,MEKO_KEY:key},send=fetch) {
         rows.push(...data.entries.map(unpack))
       }
       rows.sort((a,b)=>a.position-b.position)
-      if ((total!==undefined && rows.length!==total) || rows.some((r,i)=>r.position!==i+1)) fail()
+      if (rows.length!==total || rows.some((r,i)=>r.position!==i+1)) fail()
       return rows
     },
     async add(saved,record) {

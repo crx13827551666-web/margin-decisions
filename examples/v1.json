@@ -1,0 +1,71 @@
+{
+  "mode": "local",
+  "caseId": "76a428dd-898a-4843-84c2-d803531612f2",
+  "question": "Which stores join the inventory pilot?",
+  "session": "52b11382-4a61-4bb3-a66f-9df8a6567f59",
+  "readAt": "2026-12-17T05:55:07.588Z",
+  "version": 1,
+  "total": 1,
+  "records": [
+    {
+      "id": "76a428dd-898a-4843-84c2-d803531612f2",
+      "caseId": "76a428dd-898a-4843-84c2-d803531612f2",
+      "question": "Which stores join the inventory pilot?",
+      "at": "2026-12-17T05:55:07.586Z",
+      "kind": "source",
+      "replaces": [],
+      "title": "Operations interview",
+      "quote": "Start at all three stores.",
+      "scope": [
+        "Harbor",
+        "Linden",
+        "Orchard"
+      ],
+      "revision": 1,
+      "actor": "researcher",
+      "writer": "margin-researcher",
+      "tool": "local.append"
+    }
+  ],
+  "current": [
+    "76a428dd-898a-4843-84c2-d803531612f2"
+  ],
+  "scope": [
+    "Harbor",
+    "Linden",
+    "Orchard"
+  ],
+  "status": "ready",
+  "reason": "One active source defines the current scope.",
+  "trace": [
+    {
+      "actor": "researcher",
+      "writer": "margin-researcher",
+      "at": "2026-12-17T05:55:07.586Z",
+      "tool": "local.append",
+      "source": "76a428dd-898a-4843-84c2-d803531612f2",
+      "revision": 1,
+      "replaces": []
+    },
+    {
+      "actor": "margin-planner",
+      "at": "2026-12-17T05:55:07.588Z",
+      "tool": "local.read",
+      "retrieved": 1,
+      "through": 1
+    },
+    {
+      "actor": "margin-planner",
+      "rule": "explicit supersession, then compare active sets",
+      "active": [
+        "76a428dd-898a-4843-84c2-d803531612f2"
+      ],
+      "decision": "ready",
+      "scope": [
+        "Harbor",
+        "Linden",
+        "Orchard"
+      ]
+    }
+  ]
+}

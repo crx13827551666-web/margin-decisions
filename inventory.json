@@ -1,0 +1,41 @@
+{
+  "question": "Which stores join the inventory pilot?",
+  "steps": [
+    {
+      "kind": "source",
+      "title": "Operations interview",
+      "quote": "Start at all three stores.",
+      "scope": [
+        "Harbor",
+        "Linden",
+        "Orchard"
+      ]
+    },
+    {
+      "kind": "correction",
+      "title": "Operations follow-up",
+      "quote": "Orchard needs more training.",
+      "scope": [
+        "Harbor",
+        "Linden"
+      ]
+    },
+    {
+      "kind": "source",
+      "title": "Regional brief",
+      "quote": "Start with Orchard only.",
+      "scope": [
+        "Orchard"
+      ]
+    },
+    {
+      "kind": "ruling",
+      "title": "Pilot owner",
+      "quote": "Only Harbor and Linden have trained staff.",
+      "scope": [
+        "Harbor",
+        "Linden"
+      ]
+    }
+  ]
+}

@@ -143,7 +143,7 @@ test('a dedicated Meko datapack has one local writer and a crash releases its lo
 })
 test('loopback MCP contract covers session headers, SSE, paging, archive verification and incomplete history',async t=>{
   const rows=[]
-  let artifact,corrupt=false,omit=false,contradiction=false,change=''
+  let artifact,corrupt=false,omit=false,contradiction=false,change='',fault=''
   const inputs={
     memory_add:['text'],memory_get_all:['page','page_size'],artifact_put:['filename','content_base64','content_type'],artifact_get:['content_hash']
   }
@@ -153,18 +153,25 @@ test('loopback MCP contract covers session headers, SSE, paging, archive verific
     for await (const chunk of req) text+=chunk
     const {id,method,params}=JSON.parse(text)
     const ok=(result,sse=false)=>{
-      const msg=JSON.stringify({jsonrpc:'2.0',id,result})
-      res.setHeader('content-type',sse?'text/event-stream':'application/json')
-      res.end(sse?'event: message\r\ndata: '+msg+'\r\n\r\n':msg)
+      const jsonrpc=fault==='missingJsonrpc'?undefined:fault==='oldJsonrpc'?'1.0':'2.0'
+      const msg=JSON.stringify({jsonrpc,id,result})
+      const nl=fault==='cr'?'\r':'\r\n'
+      res.setHeader('content-type',sse?'Text/Event-Stream; charset=utf-8':'application/json')
+      res.end(sse?'event: message'+nl+'data: '+msg+nl+nl:msg)
     }
     assert.equal(req.headers.authorization,'Bearer fake-test')
     if (method==='initialize') {
       res.setHeader('Mcp-Session-Id','test-session')
-      return ok({protocolVersion:'2025-06-18'})
+      return ok({protocolVersion:fault==='version'?{}:'2025-06-18'})
     }
     assert.equal(req.headers['mcp-session-id'],'test-session')
     assert.equal(req.headers['mcp-protocol-version'],'2025-06-18')
-    if (method==='notifications/initialized') return res.writeHead(202).end()
+    if (method==='notifications/initialized') {
+      if (fault==='notification') return res.writeHead(202).end(JSON.stringify({error:{code:-32600}}))
+      if (fault==='empty200') return res.writeHead(200).end()
+      if (fault==='empty204') return res.writeHead(204).end()
+      return res.writeHead(202).end()
+    }
     if (method==='tools/list') return ok({tools},true)
     assert.equal(method,'tools/call')
     const {name,arguments:a}=params
@@ -179,6 +186,8 @@ test('loopback MCP contract covers session headers, SSE, paging, archive verific
     if (name==='memory_get_all') {
       assert.equal(a.agent_id,'margin-planner')
       const body={total:rows.length,total_pages:rows.length,memories:omit?[]:rows.slice(a.page-1,a.page)}
+      if (fault==='missing') delete body.total
+      if (fault==='inconsistent') body.data={memories:[],total:0,total_pages:0}
       if (contradiction) { delete body.total; body.has_more=true; body.total_pages=1 }
       return ok({content:[{type:'text',text:JSON.stringify(body)}]},true)
     }
@@ -199,6 +208,13 @@ test('loopback MCP contract covers session headers, SSE, paging, archive verific
   await adapter.add([],{id:'source-1'})
   await adapter.add(await adapter.read(),{id:'source-2'})
   assert.deepEqual((await adapter.read()).map(r=>r.id),['source-1','source-2'])
+  for (fault of ['inconsistent','missing','notification','version','oldJsonrpc','missingJsonrpc','empty200','empty204']) {
+    const client=meko({MEKO_KEY:'fake-test',MEKO_DATAPACK_ID:'dedicated-test'},(_,params)=>fetch(url,params))
+    await assert.rejects(client.read(),/Unverified Meko response/,fault)
+  }
+  fault='cr'
+  assert.equal((await adapter.read()).length,2)
+  fault=''
   const trace={caseId:'test',version:2,trace:['Synthetic trace']}
   assert.equal((await adapter.archive(trace)).filename,'margin-test-v2.json')
   corrupt=true
@@ -226,4 +242,38 @@ test('loopback MCP contract covers session headers, SSE, paging, archive verific
   await stop(live.child)
   contradiction=true
   await assert.rejects(adapter.read())
+})
+
+test('Meko only accepts the supported protocol and complete pagination metadata',async t=>{
+  const empty={memories:[],total:0,total_pages:1}
+  async function read(body,protocolVersion='2025-06-18',methods=[]) {
+    const client=meko({MEKO_KEY:'fake-test',MEKO_DATAPACK_ID:'dedicated-test'},async (_,options)=>{
+      const {id,method}=JSON.parse(options.body)
+      methods.push(method)
+      const ok=result=>Response.json({jsonrpc:'2.0',id,result})
+      if (method==='initialize') return ok({protocolVersion})
+      if (method==='notifications/initialized') return new Response(null,{status:202})
+      if (method==='tools/list') return ok({tools:[{name:'memory_get_all',inputSchema:{
+        properties:{agent_id:{},datapack_id:{},page:{},page_size:{}}
+      }}]})
+      return ok({structuredContent:body})
+    })
+    return client.read()
+  }
+  await t.test('empty first page may declare zero or one pages',async()=>{
+    for (const body of [empty,{...empty,total_pages:0},{page:1,data:empty},{...empty,page:1,has_more:false}]) {
+      assert.deepEqual(await read(body),[])
+    }
+  })
+  for (const [name,body] of [
+    ['wrong page',{...empty,page:2}],
+    ['missing page count',{total:0,memories:[]}],
+    ['contradictory page numbers',{page:1,data:{...empty,page:2}}],
+    ['wrong outer page',{page:2,data:{...empty,page:1}}]
+  ]) await t.test(name,async()=>{await assert.rejects(read(body),/Unverified Meko response/)})
+  await t.test('unsupported protocol stops before initialization notice',async()=>{
+    const methods=[]
+    await assert.rejects(read(empty,'garbage',methods),/Unverified Meko response/)
+    assert.deepEqual(methods,['initialize'])
+  })
 })
